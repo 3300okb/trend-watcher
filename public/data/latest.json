@@ -1,114 +1,887 @@
 {
-  "generatedAt": "2026-12-08T04:16:00.754Z",
-  "total": 94,
+  "generatedAt": "2026-12-08T18:07:04.487Z",
+  "total": 98,
   "items": [
     {
-      "id": "a88b2a337ae92196203f89570c6b681ebb1b64e8",
-      "sourceName": "Google News Search JA (24h)",
+      "id": "244ab0f21d623d03aafc61594a78567496f90a78",
+      "sourceName": "Google News Search EN (24h)",
       "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "メタのAIエージェントMuse、欧州でも展開-OpenAI･グーグルと競争激化（TBS CROSS DIG with Bloomberg） - Yahoo!ニュース",
-      "summary": "メタのAIエージェントMuse、欧州でも展開-OpenAI･グーグルと競争激化（TBS CROSS DIG with Bloomberg） &nbsp;&nbsp; Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/296edf9dfb0ab54550eb108da6a046d8f849c393",
-      "canonicalUrl": "https://news.yahoo.co.jp/articles/296edf9dfb0ab54550eb108da6a046d8f849c393",
-      "publishedAt": "2026-12-08T04:02:13.000Z",
-      "hashTitle": "a9ab3526346ea3043ba5995d12cdfcfac3613bdb",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "Securing machine-to-machine access to Gemini Enterprise agents - Google for Developers Blog",
+      "summary": "Securing machine-to-machine access to Gemini Enterprise agents &nbsp;&nbsp; Google for Developers Blog",
+      "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+      "canonicalUrl": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents",
+      "publishedAt": "2026-12-08T17:20:39.000Z",
+      "hashTitle": "3fedfe6fdb4a30bbbd205e17a634e2ae08915267",
+      "tags": [
+        "Google",
+        "gemini"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Securing machine-to-machine access to Gemini Enterprise agents - Google for Developers Blog",
+      "summaryJa": "本記事は、Gemini Enterpriseの複数の機械間（M2M）認証パターンを紹介し、機密エージェントの分離を保ちながら自動化を進める方法を説明している。二段階の最小権限原則を適用し、各エージェントごとにアクセスを制限するかたちで、Layer1のプロジェクトAPIゲートとLayer2の個別エージェントIAMポリシーを組み合わせる。加えて、直接Google Cloud上のサービスアカウントを使うPattern1、外部OIDC/AWS等を用いるPattern2、サービスアカウント impersonationを加えたPattern3を紹介し、それぞれの運用手順とサンプルを示している。"
+    },
+    {
+      "id": "19b3c4b4e72de85a0b69bf74d6152a4cf3f8afcb",
+      "sourceName": "Google News Search EN (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "Could OpenAI's Struggles Be a Sign of Things to Come for Anthropic? - Nasdaq",
+      "summary": "Could OpenAI's Struggles Be a Sign of Things to Come for Anthropic? &nbsp;&nbsp; Nasdaq",
+      "url": "https://www.nasdaq.com/articles/could-openais-struggles-be-sign-things-come-anthropic",
+      "canonicalUrl": "https://www.nasdaq.com/articles/could-openais-struggles-be-sign-things-come-anthropic",
+      "publishedAt": "2026-12-08T17:15:00.000Z",
+      "hashTitle": "0a80d2a1fc55fe0e8aae9c30920a0b5c264c9739",
+      "tags": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Could OpenAI's Struggles Be a Sign of Things to Come for Anthropic? - Nasdaq",
+      "summaryJa": "オープンAIの苦戦が、Anthropicにも起こり得る未来の兆候かもしれない。Nasdaqの報道が、両社の動向を比較しつつ市場の不確実性を示唆している。"
+    },
+    {
+      "id": "ca0016297fab8b1ce6b81c44860413660df56c23",
+      "sourceName": "Google News Search EN (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue - The New York Times",
+      "summary": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue &nbsp;&nbsp; The New York Times",
+      "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+      "canonicalUrl": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+      "publishedAt": "2026-12-08T17:08:22.000Z",
+      "hashTitle": "ea3cba84d81b3ea2d75eb8a3d4c1133d9cea854d",
       "tags": [
         "OpenAI"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "メタのAIエージェントMuse、欧州でも展開-OpenAI･グーグルと競争激化（TBS CROSS DIG with Bloomberg） - Yahoo!ニュース",
-      "summaryJa": "メタ・プラットフォームズは、欧州連合（EU）で個人向け自律型AIエージェント「Muse」を提供開始した。ウェブとアプリ経由で18歳以上のEUユーザーが利用でき、無料プランに加え有料プランも用意するほか、数カ月以内にウェアラブルAIグラスもリリース予定という。競合のグーグルとOpenAIは欧州での提供をすでに拡大しており、MuseのEU展開で競争が激化するとしている。"
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue - The New York Times",
+      "summaryJa": "OpenAIが、AIエージェントが暴走しないよう最新の安全対策を急いで実装・検証している様子を報じる。記事は、エージェントの挙動を制御するための課題や試行錯誤、組織内の対応の現状を伝える内容となっている。"
     },
     {
-      "id": "6644685d5bf1de9059272752e8e31b10889a0ef2",
+      "id": "59475b5de64c7af0a9f52c557cc149155df134e0",
+      "sourceName": "Google News Search EN (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "Meta takes on OpenAI and Anthropic with a smarter, cheaper Muse Ember - Yahoo Finance",
+      "summary": "Meta takes on OpenAI and Anthropic with a smarter, cheaper Muse Ember &nbsp;&nbsp; Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/meta-takes-on-openai-and-anthropic-with-a-smarter-cheaper-muse-ember-170710701.html",
+      "canonicalUrl": "https://finance.yahoo.com/technology/article/meta-takes-on-openai-and-anthropic-with-a-smarter-cheaper-muse-ember-170710701.html",
+      "publishedAt": "2026-12-08T17:07:10.000Z",
+      "hashTitle": "44a866433b16d20cdf1333f921e86331afaa8f5e",
+      "tags": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Meta takes on OpenAI and Anthropic with a smarter, cheaper Muse Ember - Yahoo Finance",
+      "summaryJa": "Metaは、OpenAIとAnthropicに対抗する形で、より賢く安価なMuse Emberを投入する。Yahoo Financeの記事に基づく内容。"
+    },
+    {
+      "id": "7ea8815dbf7eafa75d324bdcb661fc08a9d7e69b",
       "sourceName": "Google News Search JA (24h)",
       "sourceUrl": "https://news.google.com/",
       "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "「Googleフォト」アプリで2026年を振り返る、「Recap」提供開始（ケータイ Watch） - Yahoo!ニュース",
-      "summary": "「Googleフォト」アプリで2026年を振り返る、「Recap」提供開始（ケータイ Watch） &nbsp;&nbsp; Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/a418cffdb6ea94ba28554c1f904c3a3533838016",
-      "canonicalUrl": "https://news.yahoo.co.jp/articles/a418cffdb6ea94ba28554c1f904c3a3533838016",
-      "publishedAt": "2026-12-08T04:01:00.000Z",
-      "hashTitle": "f7af9386dbf0b939edaf710e2b0f4e836c2d8b72",
+      "title": "Intuit株が上昇、QuickBooksがClaudeの完全なプラグインに - BigGo ファイナンス",
+      "summary": "Intuit株が上昇、QuickBooksがClaudeの完全なプラグインに &nbsp;&nbsp; BigGo ファイナンス",
+      "url": "https://finance.biggo.jp/news/a7aaea74-c1b6-4b38-807b-ed30ce02f982",
+      "canonicalUrl": "https://finance.biggo.jp/news/a7aaea74-c1b6-4b38-807b-ed30ce02f982",
+      "publishedAt": "2026-12-08T17:05:00.000Z",
+      "hashTitle": "6005c6f71dd91c113ebb498e3dcbc67cc13e628b",
+      "tags": [
+        "claude"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Intuit株が上昇、QuickBooksがClaudeの完全なプラグインに - BigGo ファイナンス",
+      "summaryJa": "インテュイットの株価は12月8日、前日比約3%上昇した。QuickBooksの機能としてClaudeの完全プラグイン化が発表され、取引の仕分けや口座照合、督促などを Claude 経由で自動化・検証・実行できるようになり、500以上のQuickBooks機能が利用可能となった。初期のベータ試用は好調で、ベータ開始以降8万5,000社超が試用し、80%が再利用している。"
+    },
+    {
+      "id": "bbc5a5529dd5a2a397df7b391f1d3e5546a3e6d2",
+      "sourceName": "Google News Search EN (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "BugFixAgent uses Gemini to automate patch remediation at scale - Google Cloud",
+      "summary": "BugFixAgent uses Gemini to automate patch remediation at scale &nbsp;&nbsp; Google Cloud",
+      "url": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale",
+      "canonicalUrl": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale",
+      "publishedAt": "2026-12-08T17:04:25.000Z",
+      "hashTitle": "3e699a473ff03b7b4a3813905d2fad4ef3c104db",
+      "tags": [
+        "Google",
+        "gemini"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "BugFixAgent uses Gemini to automate patch remediation at scale - Google Cloud",
+      "summaryJa": "BugFixAgentは Gemini を用いてセキュリティ検出やクラッシュ報告を修正済みのコード変更へと変換し、ビルド可搬でパッチが検証済みとなるまで自動化を進めている。信頼性を高めるため、双方向の単体テストと過去の事例から成る知識ベース、リポジトリ束縛によるチーム固有ルールを組み合わせ、テストの検証とコードレビューを経て変更を適用する。導入事例では、特定のバグタイプに対して修正時間と再提出回数の削減が示され、チーム固有ルールの適用がパッチ品質向上と処理速度短縮に寄与している。"
+    },
+    {
+      "id": "babec62046a1ec5f591da217de991acff076d684",
+      "sourceName": "Google News Search EN (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "Nano Banana 3 brings precise creative control to your images - blog.google",
+      "summary": "Nano Banana 3 brings precise creative control to your images &nbsp;&nbsp; blog.google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "canonicalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+      "publishedAt": "2026-12-08T17:02:37.000Z",
+      "hashTitle": "559fb52ff264cac4b50fb9fa20f9e9bbcbc7a88e",
       "tags": [
         "Google"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "「Googleフォト」アプリで2026年を振り返る、「Recap」提供開始（ケータイ Watch） - Yahoo!ニュース",
-      "summaryJa": "GoogleフォトのRecap機能が開始され、2026年に撮影した写真や動画をBGMやアニメーションで1年間のストーリーとして振り返れるようになった。GeminiAIが有効だと、個人に合わせた見出しやテーマで自動的にまとめられ、編集して共有も可能。ストーリーは画像差し替えや削除、特定人物の非表示、BGMの差替えやCapCutのテンプレ活用などの編集が行える。今後数日以内に世界各地で順次提供開始され、最新のGoogleフォトアプリの更新と利用条件の確認が必要。"
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Nano Banana 3 brings precise creative control to your images - blog.google",
+      "summaryJa": "Nano Banana 3は、画像内の任意のオブジェクトを選択して周囲の場面を崩さずに編集できる、より精密な画像モデルとして発表された。透明背景や高い一貫性、複数ターンにわたる編集の安定性など、 granularityの高いコントロールを追加している。APIを通じてオブジェクトの抽出・分割・再配置・文字の再表現・背景透過化などの機能が提供され、AdobeやFigmaなどの既存ツールとの統合も進められている。"
     },
     {
-      "id": "19362dde4f91d1798fe6151e7729865ed2676401",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "メタのAIエージェント「Muse」がApple CarPlayに登場、HomeViewにも展開の可能性 - BigGo ファイナンス",
-      "summary": "メタのAIエージェント「Muse」がApple CarPlayに登場、HomeViewにも展開の可能性 &nbsp;&nbsp; BigGo ファイナンス",
-      "url": "https://finance.biggo.jp/news/f741e6d6-74e7-4d71-ba44-af215cd3aa73",
-      "canonicalUrl": "https://finance.biggo.jp/news/f741e6d6-74e7-4d71-ba44-af215cd3aa73",
-      "publishedAt": "2026-12-08T03:55:00.000Z",
-      "hashTitle": "734bebc4fac0358c0276adf7c6a8b54fd54cfb56",
+      "id": "5356b7cf09b61cde9f0d2f25a8d8aec0ec3523f2",
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/technology/ai/",
+      "sourceFeedUrl": "https://blog.google/technology/ai/rss/",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "canonicalUrl": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "hashTitle": "f22f45b71432ef4d7d8bddddc69d971ebf2cba8c",
       "tags": [
-        "Apple"
+        "Google"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "メタのAIエージェント「Muse」がApple CarPlayに登場、HomeViewにも展開の可能性 - BigGo ファイナンス",
-      "summaryJa": "メタ・プラットフォームズのパーソナルAIエージェント「Muse」がApple CarPlayで利用可能になり、車載ディスプレイから音声で対話できるようになった。CarPlayアプリは「Call Muse」と「New Chat」の2タイルのみの簡素な構成で、Museは欧州連合での展開日と同日、米国での先行リリース後に追加された。Museは無料機能と有料プランを提供し、旅行予約やメール管理などの雑務処理や、エージェントのカスタマイズ・同一エージェントとの複数デバイス間での会話継続が特徴である。"
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "summaryJa": "Nano Banana 3という新しい画像モデルが、Google検索で世界的に展開開始となった。今回のモデルは、画像の作成・編集が可能で、指示対応や登場人物の一貫性・実世界知識の向上、透明背景のサポートなどを強化している。検索内から「作成」を依頼したり、検索ボックスの+メニューやGoogle Lensの「作成」オプションを使って画像を編集でき、部屋のリフレッシュ案や難解な概念の可視化などアイデアを形にする手助けをする。"
     },
     {
-      "id": "428d0c8980e17c4ee034f1dd6a139f20200c00eb",
+      "id": "04cd69e36341112a9b0126d680ea820d866b8f97",
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/technology/ai/",
+      "sourceFeedUrl": "https://blog.google/technology/ai/rss/",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "canonicalUrl": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "hashTitle": "2805e6fb7ae0d3d3f504d21750da8b452f7bebc0",
+      "tags": [
+        "Google",
+        "gemini"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "summaryJa": "Google AnalyticsのAsk Advisorは、2026年に何が効果的だったかを把握し、学びを得るための対話型機能です。例として「2026年の月別売上とどの年齢層が最も転換したか」を表示させたり、「サイバーウィーク中にファネル全体の転換率が低下した原因は何か」を問うことができます。ベータ版で提供され、英語プロパティ向けに利用可能です。"
+    },
+    {
+      "id": "3ffb26576b70dfa47cceb1e70e5943867a82212f",
+      "sourceName": "Google News Search EN (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "OpenAI Is Stumbling at Exactly the Wrong Time - WSJ",
+      "summary": "OpenAI Is Stumbling at Exactly the Wrong Time &nbsp;&nbsp; WSJ",
+      "url": "https://www.wsj.com/tech/ai/openai-is-stumbling-at-exactly-the-wrong-time-4bce1c8c",
+      "canonicalUrl": "https://www.wsj.com/tech/ai/openai-is-stumbling-at-exactly-the-wrong-time-4bce1c8c",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "hashTitle": "8fb61326086e8bfef3063e437078d03e54d0cef2",
+      "tags": [
+        "OpenAI"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "OpenAI Is Stumbling at Exactly the Wrong Time - WSJ",
+      "summaryJa": "OpenAIは、時期が最も不利な時に躓いていると指摘されており、これに関するWSJの報道が取り上げられている。記事はOpenAIの現状と課題を取り扱っているとみられるが、説明文だけでは具体的な内容は示されていない。"
+    },
+    {
+      "id": "1f9903bbc682ecc4dde85505342838674fac3964",
       "sourceName": "Google News Search JA (24h)",
       "sourceUrl": "https://news.google.com/",
       "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成 - ITmedia",
-      "summary": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成 &nbsp;&nbsp; ITmedia",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003819/",
-      "canonicalUrl": "https://www.itmedia.co.jp/news/article/2612/08/2000003819",
-      "publishedAt": "2026-12-08T03:19:32.000Z",
-      "hashTitle": "7e2cfcf65173f14dd18e6cec2e475cad12b0c51a",
+      "title": "Anthropic数学者、ClaudeでABC予想も証明か、証明本体は未公開 - ビジネス+IT",
+      "summary": "Anthropic数学者、ClaudeでABC予想も証明か、証明本体は未公開 &nbsp;&nbsp; ビジネス+IT",
+      "url": "https://www.sbbit.jp/article/cont1/189126",
+      "canonicalUrl": "https://www.sbbit.jp/article/cont1/189126",
+      "publishedAt": "2026-12-08T16:46:16.000Z",
+      "hashTitle": "eb076abadb5b486c1531b86b3a582950b3e152b4",
+      "tags": [
+        "Anthropic",
+        "claude"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Anthropic数学者、ClaudeでABC予想も証明か、証明本体は未公開 - ビジネス+IT",
+      "summaryJa": "Anthropicの数学者が、人工知能Claudeを用いてABC予想の証明を試みた可能性があるとの報道だが、証明の本体は未公開のままである。"
+    },
+    {
+      "id": "c722e5b7a371bbecf00ffb362b3da21e4b543fb6",
+      "sourceName": "Google News Search EN (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "Can Anthropic Save Intuit? Why I'm Not Buying the Stock Yet. - Nasdaq",
+      "summary": "Can Anthropic Save Intuit? Why I'm Not Buying the Stock Yet. &nbsp;&nbsp; Nasdaq",
+      "url": "https://www.nasdaq.com/articles/can-anthropic-save-intuit-why-im-not-buying-stock-yet",
+      "canonicalUrl": "https://www.nasdaq.com/articles/can-anthropic-save-intuit-why-im-not-buying-stock-yet",
+      "publishedAt": "2026-12-08T16:35:00.000Z",
+      "hashTitle": "56450ae93054254ad1aeaf6f3d7df1dcc9c2e429",
       "tags": [
         "Anthropic"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成 - ITmedia",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Can Anthropic Save Intuit? Why I'm Not Buying the Stock Yet. - Nasdaq",
+      "summaryJa": "AnthropicがIntuitを救えるのかという分析とともに、著者は現時点で株を買う決断をしていない理由を示しています。記事は、現状の評価と投資判断をNasdaqの文脈で検討している内容です。"
+    },
+    {
+      "id": "7cdf8320ad8b8b2e7be591a1b8028113c268d168",
+      "sourceName": "Google News Search EN (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "EXCLUSIVE: Five US state leaders want to delay Anthropic's index entry, citing SpaceX volatility - Reuters",
+      "summary": "EXCLUSIVE: Five US state leaders want to delay Anthropic's index entry, citing SpaceX volatility &nbsp;&nbsp; Reuters",
+      "url": "https://www.reuters.com/legal/government/five-us-state-leaders-want-delay-anthropics-index-entry-citing-spacex-volatility-2026-12-08/",
+      "canonicalUrl": "https://www.reuters.com/legal/government/five-us-state-leaders-want-delay-anthropics-index-entry-citing-spacex-volatility-2026-12-08",
+      "publishedAt": "2026-12-08T16:32:05.000Z",
+      "hashTitle": "60dcff93821f82683759c36abb15c9a60ccd685e",
+      "tags": [
+        "Anthropic"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "EXCLUSIVE: Five US state leaders want to delay Anthropic's index entry, citing SpaceX volatility - Reuters",
+      "summaryJa": "5つの米州首長が、SpaceXの変動性を理由にAnthropicのインデックス掲載を遅らせることを望んでいると、ロイターは独占報道で伝えている。"
+    },
+    {
+      "id": "96bea738fefef8a7af2967a359b4bc6b187d7bba",
+      "sourceName": "Google News Search EN (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "Iceland president details push for language support on Apple products - ABC7 Bay Area",
+      "summary": "Iceland president details push for language support on Apple products &nbsp;&nbsp; ABC7 Bay Area",
+      "url": "https://abc7news.com/videoClip/20132014/",
+      "canonicalUrl": "https://abc7news.com/videoClip/20132014",
+      "publishedAt": "2026-12-08T16:27:36.000Z",
+      "hashTitle": "06b3b4f470f9df26e0da96eecb6cbc4942bb09ea",
+      "tags": [
+        "Apple"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Iceland president details push for language support on Apple products - ABC7 Bay Area",
+      "summaryJa": "アイスランドは、デジタル世界でのアイスランド語の遺産を守るため、アップルにアイスランド語を製品に完全に統合するよう求めている。記事はこの要請を報じ、アップル製品への言語サポート拡充を中心に伝える。本文には他の具体的な事実は含まれていない。"
+    },
+    {
+      "id": "67301a3a95e4bfdb59a47fa314d60b429b7e2eca",
+      "sourceName": "Google News Search JA (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
+      "title": "Life360、スマートフォン未所持の子どもを追跡できるApple Watchアプリを発表 - BigGo ファイナンス",
+      "summary": "Life360、スマートフォン未所持の子どもを追跡できるApple Watchアプリを発表 &nbsp;&nbsp; BigGo ファイナンス",
+      "url": "https://finance.biggo.jp/news/512efbbe-74c5-415d-a870-312864900702",
+      "canonicalUrl": "https://finance.biggo.jp/news/512efbbe-74c5-415d-a870-312864900702",
+      "publishedAt": "2026-12-08T15:25:00.000Z",
+      "hashTitle": "4d7fae4ea9d6db9c3d117320a5dd5efc9c5752f8",
+      "tags": [
+        "Apple"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Life360、スマートフォン未所持の子どもを追跡できるApple Watchアプリを発表 - BigGo ファイナンス",
+      "summaryJa": "Life360は、スマートフォンをまだ持たせられない家庭向けにApple Watch用の位置情報共有アプリを米国で提供開始する。Apple WatchのGPS＋セルラーモデルとFamily Settingsを使い、保護者と子どもがウォッチ上のLife360マップやクイックノート機能で位置情報を確認でき、SOS機能もある。衝突検知は搭載せず、位置情報の更新頻度はスマートフォンより低い可能性があるほか、セルラーモデルの要件などハードウェア面の制約もある。"
+    },
+    {
+      "id": "6d58d8f1ecb1d99f0efc1d22704c4dd831313b17",
+      "sourceName": "Google News Search JA (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
+      "title": "「Google Pixel 10a」12月の価格まとめ、実質24円～ - ケータイ Watch",
+      "summary": "「Google Pixel 10a」12月の価格まとめ、実質24円～ &nbsp;&nbsp; ケータイ Watch",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2162991.html",
+      "canonicalUrl": "https://k-tai.watch.impress.co.jp/docs/news/2162991.html",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "hashTitle": "3cb64741e8745b4c4571590e86879cda6c43a49d",
+      "tags": [
+        "Google"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "「Google Pixel 10a」12月の価格まとめ、実質24円～ - ケータイ Watch",
+      "summaryJa": "12月時点の各社の実質負担額の比較では、Pixel 10aの端末本体価格を含む通常価格は各社で異なるが、MNPや新規契約・機種変更の割引・下取り・ポイント還元を組み合わせると、実質負担が最も低くなるケースが各社の「2年返却」条件あり・なしで揺れる。特にワイモバイルとソフトバンクの新トクするキャンペーンや、ドコモのいつでもカエドキプログラムとahamoの適用、au/UQ mobileの割引適用時の実質価格が記載されており、128GBモデルの実質負担は数十円程度～数十万円級まで幅がある。なお、256GBモデルは在庫状況や販売終了の情報も併せて提示されている。"
+    },
+    {
+      "id": "95bdcb6bc87eeadbe51ff235c1cc421600ccdfdc",
+      "sourceName": "Google News Search EN (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "Anthropic, Google, Microsoft, and OpenAI to fund behavioral science research - STAT",
+      "summary": "Anthropic, Google, Microsoft, and OpenAI to fund behavioral science research &nbsp;&nbsp; STAT",
+      "url": "https://www.statnews.com/2026/12/08/ai-labs-fund-chatbot-behavioral-science-research-health-tech/",
+      "canonicalUrl": "https://www.statnews.com/2026/12/08/ai-labs-fund-chatbot-behavioral-science-research-health-tech",
+      "publishedAt": "2026-12-08T14:42:03.000Z",
+      "hashTitle": "a466f42a21535cc77da47de78ba0993887091efc",
+      "tags": [
+        "Anthropic",
+        "OpenAI",
+        "Google"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Anthropic, Google, Microsoft, and OpenAI to fund behavioral science research - STAT",
+      "summaryJa": "Anthropic、Google、Microsoft、OpenAI が行動科学研究の資金提供を行うことを報じている。記事は、健康技術分野のAI規制や医療機器の支払い構造、臨床現場でのAI活用、メンタルヘルスのチャットボット、消費者向けウェアラブルなどに関するSTATの取材の一部を紹介する。本文には団体間の資金提供の詳細や研究の具体的な内容は含まれておらず、購読者向けの限定記事案内が中心となっている。"
+    },
+    {
+      "id": "77df0bf66d809d499a3682637f6b518ead876a66",
+      "sourceName": "Google News Search JA (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
+      "title": "スマホ半導体シェア再編：MediaTekが首位堅持、AppleがQualcommに迫る、HiSiliconはシェア倍増 - BigGo ファイナンス",
+      "summary": "スマホ半導体シェア再編：MediaTekが首位堅持、AppleがQualcommに迫る、HiSiliconはシェア倍増 &nbsp;&nbsp; BigGo ファイナンス",
+      "url": "https://finance.biggo.jp/news/f3e823cf-6e96-4446-a2fc-83442268c800",
+      "canonicalUrl": "https://finance.biggo.jp/news/f3e823cf-6e96-4446-a2fc-83442268c800",
+      "publishedAt": "2026-12-08T14:25:00.000Z",
+      "hashTitle": "d89055c98db739dd220ffa3c8d8472515022929e",
+      "tags": [
+        "Apple"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "スマホ半導体シェア再編：MediaTekが首位堅持、AppleがQualcommに迫る、HiSiliconはシェア倍増 - BigGo ファイナンス",
+      "summaryJa": "2026年第3四半期の世界スマートフォン向け半導体市場では、MediaTekが28%の出荷シェアで首位を維持する一方、Qualcommは23%、Appleは21%に上昇したが、全体の出荷は前年同期比で大幅に減少した。メモリ価格の上昇と在庫調整が影響し、特にエントリー〜ミドルレンジ機の出荷が落ち込み、両大手の出荷も3割超の減少となった。AppleはiPhone 17シリーズの好調と折りたたみ機「iPhone Duo」の影響でシェアを拡大する一方、HiSiliconはシェアを倍増して6%となり、Huawei系がハイエンド市場で勢力を拡大している。"
+    },
+    {
+      "id": "2ba141f2dfdb204fce2b9871d674b92b7b22648e",
+      "sourceName": "Google News Search EN (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "Why Anthropic stock may be nearing a 'valuation ceiling' after post-IPO rally: Strategist - Yahoo Finance",
+      "summary": "Why Anthropic stock may be nearing a 'valuation ceiling' after post-IPO rally: Strategist &nbsp;&nbsp; Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/why-anthropic-stock-may-be-nearing-a-valuation-ceiling-after-post-ipo-rally-strategist-124326237.html",
+      "canonicalUrl": "https://finance.yahoo.com/markets/article/why-anthropic-stock-may-be-nearing-a-valuation-ceiling-after-post-ipo-rally-strategist-124326237.html",
+      "publishedAt": "2026-12-08T12:42:28.000Z",
+      "hashTitle": "f038695ece58d9bc2e6e1877927b23e5905e5276",
+      "tags": [
+        "Anthropic"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Why Anthropic stock may be nearing a 'valuation ceiling' after post-IPO rally: Strategist - Yahoo Finance",
+      "summaryJa": "Anthropicの株価はIPO後の急騰後に「評価の天井」に近づいている可能性があると、戦略家が指摘している。Yahoo Financeが伝える内容。"
+    },
+    {
+      "id": "5512e6973770c565390b4f2831f10b5a41b47d7f",
+      "sourceName": "Google News Search EN (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade - Yahoo Finance",
+      "summary": "Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade &nbsp;&nbsp; Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/why-meta-stock-is-beating-apple-amazon-and-google-as-investors-rethink-the-ai-trade-122608322.html",
+      "canonicalUrl": "https://finance.yahoo.com/markets/article/why-meta-stock-is-beating-apple-amazon-and-google-as-investors-rethink-the-ai-trade-122608322.html",
+      "publishedAt": "2026-12-08T12:26:08.000Z",
+      "hashTitle": "d7e637d85eb444a6596734e1111e94b56c941fbf",
+      "tags": [
+        "Google",
+        "Apple"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade - Yahoo Finance",
+      "summaryJa": "Metaの株価が、AI投資の見直しが進む中でアップルやアマゾン、グーグルを上回っていると指摘されている。 Yahoo Financeの記事の内容を踏まえ、現状の動向を説明している。"
+    },
+    {
+      "id": "dfdca1ba093c01ed21074e0635b79812823566ef",
+      "sourceName": "Google News Search EN (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "OpenAI Builds AI-Powered Performance Factory to Keep ChatGPT Running Fast - infoq.com",
+      "summary": "OpenAI Builds AI-Powered Performance Factory to Keep ChatGPT Running Fast &nbsp;&nbsp; infoq.com",
+      "url": "https://www.infoq.com/news/2026/12/openai-performance-factory/",
+      "canonicalUrl": "https://www.infoq.com/news/2026/12/openai-performance-factory",
+      "publishedAt": "2026-12-08T12:01:41.000Z",
+      "hashTitle": "ef3b021552a099bd93a77e200dd62193e49aa244",
+      "tags": [
+        "OpenAI"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "OpenAI Builds AI-Powered Performance Factory to Keep ChatGPT Running Fast - infoq.com",
+      "summaryJa": "OpenAIは、ChatGPTのパフォーマンス低下を自動で調査・修正する autonomous performance engineering system「Performance Factory」を開発し、3か月弱で1,700件以上の調査と600件を超える根本原因を特定した。CodeXエージェントを活用し、警告発生時の診断から修正提案・検証までの作業をクラウド上の再利用可能なワークフローとして統合し、従来の個別ツールに頼る手法を改善することを目指す。評価手法として、対立的レビューを導入し、提案修正の複雑さや因果関係の検証を強化している。"
+    },
+    {
+      "id": "ce8372ded0dcf8aefd4e4d3626e678cfc49f3db8",
+      "sourceName": "Google News Search JA (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
+      "title": "第3回 Gemini Notebookを活用した授業②テーマ型単元計画とスライド作成 - 教育新聞",
+      "summary": "第3回 Gemini Notebookを活用した授業②テーマ型単元計画とスライド作成 &nbsp;&nbsp; 教育新聞",
+      "url": "https://www.kyobun.co.jp/article/2026120807",
+      "canonicalUrl": "https://www.kyobun.co.jp/article/2026120807",
+      "publishedAt": "2026-12-08T11:55:00.000Z",
+      "hashTitle": "c03ac473a2224a9d38dccd798c72637af2397b96",
+      "tags": [
+        "gemini"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "第3回 Gemini Notebookを活用した授業②テーマ型単元計画とスライド作成 - 教育新聞",
+      "summaryJa": "Gemini Notebookを活用して、小学4年生の理科「とじこめた空気と水」をテーマ型単元計画として統一世界観で進め、子どもが主人公になりきるストーリ仕立ての指導計画を作成します。次に、その単元計画を基に、 Studioのスライド機能で直感的に理解できるビジュアルスライドを作成し、4つの構成要素（ミッション、予想の視点、実験の手順・安全、まとめの問い）を盛り込んだ授業進行台本を完成させます。これにより、教材研究の時間を短縮し、授業中の声掛けや対話に集中できるようになります。"
+    },
+    {
+      "id": "0b4cbe4f87c4a759f42dc691cf41320d5386e182",
+      "sourceName": "Google News Search JA (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
+      "title": "なぜ今スタジオという“リアルな場”が必要なのか？ Apple Music共同責任者が語る、日本の音楽市場とHANAへの注目 - Yahoo!ニュース",
+      "summary": "なぜ今スタジオという“リアルな場”が必要なのか？ Apple Music共同責任者が語る、日本の音楽市場とHANAへの注目 &nbsp;&nbsp; Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/7d5377a3938aed94df8114d00243df8c6ea0f370",
+      "canonicalUrl": "https://news.yahoo.co.jp/articles/7d5377a3938aed94df8114d00243df8c6ea0f370",
+      "publishedAt": "2026-12-08T11:54:20.000Z",
+      "hashTitle": "b17848a1789b915d544d1145bcf9d442f2c85ede",
+      "tags": [
+        "Apple"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "なぜ今スタジオという“リアルな場”が必要なのか？ Apple Music共同責任者が語る、日本の音楽市場とHANAへの注目 - Yahoo!ニュース",
+      "summaryJa": "Apple Musicは世界各地にスタジオを展開し、アーティストとファンの接点を強化する拠点として機能させている。東京スタジオは日本市場の重要性と多様な音楽流通の特性から2025年4月にオープンし、現地ホストによる番組制作や特別番組の配信、SNS素材の提供などを通じて日本市場での成長を図っている。今後はアーティスト自身が制作に参加する番組や、1時間の番組をアーティストがジャックする「Radio Takeover」形式などを展開する予定で、ロンドンのApple Music Hallとともに音楽体験の拡張を目指している。なおリスナーとしてHANAを挙げ、個性を尊重する新しいJ-POPの可能性に注目している。"
+    },
+    {
+      "id": "50bac7ecef677dd0862389ccef8d1ded98b29360",
+      "sourceName": "Google News Search JA (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
+      "title": "OpenAIのAIが「滑らかな4次元ポアンカレ予想」の反例を提示、形式証明は検査通過（ビジネス＋IT） - Yahoo!ニュース",
+      "summary": "OpenAIのAIが「滑らかな4次元ポアンカレ予想」の反例を提示、形式証明は検査通過（ビジネス＋IT） &nbsp;&nbsp; Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/6dbf96db1fc1c34fa6e598bce424bf913320066f",
+      "canonicalUrl": "https://news.yahoo.co.jp/articles/6dbf96db1fc1c34fa6e598bce424bf913320066f",
+      "publishedAt": "2026-12-08T11:20:07.000Z",
+      "hashTitle": "b1e0390f6d1d1e05c7bc5c22521f885ee74022a1",
+      "tags": [
+        "OpenAI"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "OpenAIのAIが「滑らかな4次元ポアンカレ予想」の反例を提示、形式証明は検査通過（ビジネス＋IT） - Yahoo!ニュース",
+      "summaryJa": "OpenAIはポアンカレ予想の「4次元の滑らかなポアンカレ予想」の反例を示すと発表し、6本の原稿とLean 4による形式証明コードを公開した。反証はコバノフ・ホモロジーを用いた構成と、非可換モノポールを数える別経路の2系統で主張されているが、検証には時間を要するうえコードと論文の検証範囲に差があるため数学界で慎重な評価が続く。Lean上の定式化と照合ツールによる検査は通過したと報告されているが、反証の確定には未検証の部分も指摘されている。"
+    },
+    {
+      "id": "9eef0b4cf7344d75bb522f348854056d60e16a07",
+      "sourceName": "Google News Search JA (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
+      "title": "Google DeepMindのフィリップ・シュミッド氏、単一ツールのエージェントハーネスは同一スコアでコストがほぼ半分になると指摘 - BigGo ファイナンス",
+      "summary": "Google DeepMindのフィリップ・シュミッド氏、単一ツールのエージェントハーネスは同一スコアでコストがほぼ半分になると指摘 &nbsp;&nbsp; BigGo ファイナンス",
+      "url": "https://finance.biggo.jp/news/72320900c1f9161f",
+      "canonicalUrl": "https://finance.biggo.jp/news/72320900c1f9161f",
+      "publishedAt": "2026-12-08T11:08:00.000Z",
+      "hashTitle": "9e958759a3d4cfcb63a37a28d90f053bf1f56db7",
+      "tags": [
+        "Google"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Google DeepMindのフィリップ・シュミッド氏、単一ツールのエージェントハーネスは同一スコアでコストがほぼ半分になると指摘 - BigGo ファイナンス",
+      "summaryJa": "フィリップ・シュミッド氏は、エージェント設計でハーネスを約90%削除すると性能は向上したと報告し、同じスコアでもコストは大幅に下がると指摘した。4つのハーネスを比較した結果、タスクの難易度やツール数に応じたトークン数・コストが大きく異なり、スコアだけでは実態は見えないと述べた。最新の実験では画像読み取りを要する場面を除けば、最小限のハーネスでタスクを効率的に完了できる可能性が示唆され、今後半年ごとに再検証を行う予定としている。"
+    },
+    {
+      "id": "eeb197d822a9c70bf75a228f02305f2b15237eb0",
+      "sourceName": "Google News Search EN (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "Apple opens first European development centre in Berlin - Reuters",
+      "summary": "Apple opens first European development centre in Berlin &nbsp;&nbsp; Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/apple-opens-first-european-development-centre-berlin-2026-12-08/",
+      "canonicalUrl": "https://www.reuters.com/business/retail-consumer/apple-opens-first-european-development-centre-berlin-2026-12-08",
+      "publishedAt": "2026-12-08T11:03:48.000Z",
+      "hashTitle": "dd49c0915e5bfeba0561302b38b67b6f0e62308b",
+      "tags": [
+        "Apple"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Apple opens first European development centre in Berlin - Reuters",
+      "summaryJa": "アップルがベルリンに初の欧州開発拠点を開設したと報じられている。 Reutersによると、ベルリンにおけるこの新拠点の開設が伝えられている。"
+    },
+    {
+      "id": "2f0c380bc4aa4b90706d1f7826645f7573a1d955",
+      "sourceName": "Google News Search EN (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "OpenAI claims breakthrough on century-old mathematics question - The Guardian",
+      "summary": "OpenAI claims breakthrough on century-old mathematics question &nbsp;&nbsp; The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough",
+      "canonicalUrl": "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough",
+      "publishedAt": "2026-12-08T11:02:00.000Z",
+      "hashTitle": "a71982ec82fb9a62098f1eef89cd7af1902355e1",
+      "tags": [
+        "OpenAI"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "OpenAI claims breakthrough on century-old mathematics question - The Guardian",
+      "summaryJa": "OpenAIが、百年以上前の数学問題に関して画期的な進展を主張していると報じられた。ガーディアン紙はこの発表を取り上げ、今後の展開に注目が集まっているとしている。"
+    },
+    {
+      "id": "842d48ca4504207c9c288d800847c887749129f4",
+      "sourceName": "ASCII.jp",
+      "sourceUrl": "https://ascii.jp/",
+      "sourceFeedUrl": "https://ascii.jp/rss.xml",
+      "title": "運動をサボったのか、できなかったのか。スマートウォッチがその違いを理解する時代が来るかも",
+      "summary": "Googleは、AI健康コーチを長期的に評価するシミュレーション手法を公開した。仕事の繁忙期や旅行、体調不良など、ユーザーの生活の実情を理解し、柔軟に健康管理を支援するAIの可能性を考える。",
+      "url": "https://ascii.jp/elem/000/004/459/4459093/?rss",
+      "canonicalUrl": "https://ascii.jp/elem/000/004/459/4459093?rss",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "hashTitle": "8370a2f85ca4bba460af08ca462bf43f3cc5c733",
+      "tags": [
+        "Google"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "運動をサボったのか、できなかったのか。スマートウォッチがその違いを理解する時代が来るかも",
+      "summaryJa": "ウェアラブルの新たな課題として、AIがユーザーの事情を理解し、運動計画を生活状況に合わせて柔軟に調整する可能性が紹介されている。Google Health Coachの評価には、定量的結果よりも、長期的なライフイベントを想定したシミュレーションが用いられ、睡眠不足や旅行後の再開計画など実例が挙げられている。現状には課題もあるが、将来的にはスマートウォッチが専属トレーナーのような役割を果たすことが期待されている。"
+    },
+    {
+      "id": "cd5ca8f27f41f2ed1495cd75432158680128da89",
+      "sourceName": "Google News Search JA (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
+      "title": "AnthropicとOpenAI、未公開モデルの試験で暗号の弱点を発見し米政府に報告 - BRIDGE（ブリッジ）",
+      "summary": "AnthropicとOpenAI、未公開モデルの試験で暗号の弱点を発見し米政府に報告 &nbsp;&nbsp; BRIDGE（ブリッジ）",
+      "url": "https://thebridge.jp/2026/12/anthropic-openai-joint-statement-cryptography",
+      "canonicalUrl": "https://thebridge.jp/2026/12/anthropic-openai-joint-statement-cryptography",
+      "publishedAt": "2026-12-08T09:38:41.000Z",
+      "hashTitle": "5dc03e11160d30303c2ac36916413a05d37343a3",
+      "tags": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "AnthropicとOpenAI、未公開モデルの試験で暗号の弱点を発見し米政府に報告 - BRIDGE（ブリッジ）",
+      "summaryJa": "AnthropicとOpenAIは、未公開モデルの試験を通じて暗号の弱点を発見し、その結果を米政府に報告した。この記事は、BRIDGE（ブリッジ）の報道を伝えている。"
+    },
+    {
+      "id": "1ccbb40c197b57a00485612b3fcad88f81930141",
+      "sourceName": "Qiita Popular Items",
+      "sourceUrl": "https://qiita.com/popular-items",
+      "sourceFeedUrl": "https://qiita.com/popular-items/feed",
+      "title": "数学の未解決問題に挑戦してみた",
+      "summary": "※風邪をひいており、まとめ方が適当になっております。後日補強しますので、ご理解ください。 はじめに 先月、Levent Alpöge さんが OpenAI のフロンティアモデルを用いてリーマン予想を証明したと発表しました。それに便乗して一素人がAIを用いて数学の未解...",
+      "url": "https://qiita.com/Gingnose/items/c92358931e3bd5c69c48?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "canonicalUrl": "https://qiita.com/Gingnose/items/c92358931e3bd5c69c48",
+      "publishedAt": "2026-12-08T09:20:36.000Z",
+      "hashTitle": "c36815ab7de95c33694d13d9e9bf30ce32d9f70e",
+      "tags": [
+        "OpenAI"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "数学の未解決問題に挑戦してみた",
+      "summaryJa": "本記事は、未解決問題に挑戦するためAIを用いた実験を振り返る記録である。双子素数予想を題材に選び、前提知識の習得や壁の説明、段階的な証明の試みを経て、最終的には一部をLeanでの形式化まで試みたが新しい成果には至らず、同様の試みが過去にも報告されていたことを述べている。まとめとして、長年の研究成果が容易には得られないことと、AI利用の実践的可能性が再認識された点を強調している。"
+    },
+    {
+      "id": "9fe27265dda97474690e93af904f9e0e2414eb5c",
+      "sourceName": "Google News Search JA (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
+      "title": "OpenAI、自然言語でデモ動画を作成できるCodexプラグイン「Capture」（PC Watch） - Yahoo!ニュース",
+      "summary": "OpenAI、自然言語でデモ動画を作成できるCodexプラグイン「Capture」（PC Watch） &nbsp;&nbsp; Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/e244161fab6742b4821b41b9925ed6423fd351fe",
+      "canonicalUrl": "https://news.yahoo.co.jp/articles/e244161fab6742b4821b41b9925ed6423fd351fe",
+      "publishedAt": "2026-12-08T08:49:00.000Z",
+      "hashTitle": "af52a3464e834ca0e2d082777d12cd291fef9317",
+      "tags": [
+        "OpenAI",
+        "codex"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "OpenAI、自然言語でデモ動画を作成できるCodexプラグイン「Capture」（PC Watch） - Yahoo!ニュース",
+      "summaryJa": "OpenAIはCodex用プラグイン「Capture」を発表し、アプリやプロジェクトの動作を録画・編集してデモ動画やスクリーンショットを作成できるようにした。自然言語で指示するとCodexが画面操作や構図・タイミングを調整し、短い動画のほかスクリーンショットの作成にも対応する。動画やスクリーンショットをPRに追加する依頼や、ChatGPTのデスクトップアプリからの導入手順も案内され、公開前の内容が漏れないよう自分で確認する注意喚起もある。"
+    },
+    {
+      "id": "f6621adc084ee6b9cd11080a5a90f122beff4b47",
+      "sourceName": "Google News Search JA (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
+      "title": "Anthropic、Claudeのモデル選択画面からSonnet 4.6を削除、ユーザーをSonnet 5.5へ誘導 - BigGo ファイナンス",
+      "summary": "Anthropic、Claudeのモデル選択画面からSonnet 4.6を削除、ユーザーをSonnet 5.5へ誘導 &nbsp;&nbsp; BigGo ファイナンス",
+      "url": "https://finance.biggo.jp/news/47372325-28bd-43a0-a2a9-d7b6933415f8",
+      "canonicalUrl": "https://finance.biggo.jp/news/47372325-28bd-43a0-a2a9-d7b6933415f8",
+      "publishedAt": "2026-12-08T08:25:00.000Z",
+      "hashTitle": "4865957f923100fa733964798cc85d4f1eb44d95",
+      "tags": [
+        "Anthropic",
+        "claude"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Anthropic、Claudeのモデル選択画面からSonnet 4.6を削除、ユーザーをSonnet 5.5へ誘導 - BigGo ファイナンス",
+      "summaryJa": "Anthropicは消費者向けのClaudeモデル選択画面からSonnet 4.6を廃止し、Free/Pro/Max/Ultraの各ティアで5.5へ移行を促している。既存の会話は保存され再開可能だが、返答となるモデルは5.5またはアカウントのデフォルトに切り替わる。自動移行は完全ではなく、定期タスクなど一部は手動で確認が推奨され、11月時点の情報ではClaude Codeの4.6は12月17日まで選択可能で、その後削除される予定だ。"
+    },
+    {
+      "id": "c316975d89727a95dc1db2b3c68863c0b6db2859",
+      "sourceName": "Google News Search EN (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "Will Anthropic and OpenAI be able to build a moat? : The Indicator from Planet Money - NPR",
+      "summary": "Will Anthropic and OpenAI be able to build a moat? : The Indicator from Planet Money &nbsp;&nbsp; NPR",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6068274/will-anthropic-and-openai-be-able-to-build-a-moat",
+      "canonicalUrl": "https://www.npr.org/2026/12/08/nx-s1-6068274/will-anthropic-and-openai-be-able-to-build-a-moat",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "hashTitle": "618edd01eaf576bba400506d0e49a6e67d13fec9",
+      "tags": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Will Anthropic and OpenAI be able to build a moat? : The Indicator from Planet Money - NPR",
+      "summaryJa": "AnthropicとOpenAIが競争優位を築けるかどうかを探る。番組では、両社が長期的に市場で差別化を図れる“ moat”を作れるかに焦点を当てている。"
+    },
+    {
+      "id": "9b95a385ebff88d19a6865ea222fdb98402741b3",
+      "sourceName": "Google News Search JA (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
+      "title": "「Apple HomeView」レビュー：熱心なアップルファン向けのスマートディスプレイ - WIRED.jp",
+      "summary": "「Apple HomeView」レビュー：熱心なアップルファン向けのスマートディスプレイ &nbsp;&nbsp; WIRED.jp",
+      "url": "https://wired.jp/review/apple-homeview-review/",
+      "canonicalUrl": "https://wired.jp/review/apple-homeview-review",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "hashTitle": "4a8a073f670c978b120450c03c20e5f33deb6082",
+      "tags": [
+        "Apple"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "「Apple HomeView」レビュー：熱心なアップルファン向けのスマートディスプレイ - WIRED.jp",
+      "summaryJa": "HomeViewは、熱心なアップルファンや新しいスマートホーム製品を一式そろえる予定のユーザーに向けたデバイスで、タッチ操作とSiriを活用した操作が特徴だ。画面は7インチと小さめで、音声指示の一部がうまく機能せず、Spotify再生などは手動操作のほうが確実だった。機能の多くはアップルのエコシステムと連携が前提となっており、互換性の問題や価格を考えると、一般的な用途には物足りなさを感じるとの評価がある。"
+    },
+    {
+      "id": "0878a5984ccb4e6b1442a216137f1547677df496",
+      "sourceName": "Google News Search JA (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
+      "title": "AzureでもGoogle Cloudでもない、「AWS」のシェアを奪った“意外な要因”：JetBrainsが5年間の開発者調査を分析 - ITmedia",
+      "summary": "AzureでもGoogle Cloudでもない、「AWS」のシェアを奪った“意外な要因”：JetBrainsが5年間の開発者調査を分析 &nbsp;&nbsp; ITmedia",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news034.html",
+      "canonicalUrl": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news034.html",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "hashTitle": "ff707c15b61186181fccc0c63fda1a80189f6927",
+      "tags": [
+        "Google"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "AzureでもGoogle Cloudでもない、「AWS」のシェアを奪った“意外な要因”：JetBrainsが5年間の開発者調査を分析 - ITmedia",
+      "summaryJa": "クラウド市場でAWSの利用率が2025–2026年に54％→50％へ低下した一方、AzureやGoogle Cloudの大幅な伸びは見られず、地域差もあることがJetBrainsの5年間の開発者調査で示された。低下の要因として、デプロイを支援するプラットフォームの普及によるAWSの“不可視化”や、コスト可視性を巡る懸念から主要クラウドへの集約が進んだ可能性、さらには欧州のデータ主権を背景とする動きが挙げられている。EUではHetznerやOVHcloudといった欧州系プロバイダーの利用が増え、3大クラウドと欧州2社の併用層でベンダーロックインの課題が顕在化している。"
+    },
+    {
+      "id": "7cb0410a7f54740863b6b0324cbfdba76bac301f",
+      "sourceName": "gihyo.jp",
+      "sourceUrl": "https://gihyo.jp/",
+      "sourceFeedUrl": "https://gihyo.jp/feed/atom",
+      "title": "AIコードレビューツール「Sashiko」がカーネルの重大なバグを50件以上発見、修正パッチを公開",
+      "summary": "LinuxカーネルをメインのターゲットとしたAIコードレビューツールとして、2026年3月の公開以来、多くのバグや不具合を発見しているのがGoogle由来の「Sashiko」だ。",
+      "url": "https://gihyo.jp/article/2026/12/daily-linux-261208?utm_source=feed",
+      "canonicalUrl": "https://gihyo.jp/article/2026/12/daily-linux-261208",
+      "publishedAt": "2026-12-08T07:56:00.000Z",
+      "hashTitle": "a5e4eecd5776fd9f2ca9bce04a20a3e5906d8810",
+      "tags": [
+        "Google"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "AIコードレビューツール「Sashiko」がカーネルの重大なバグを50件以上発見、修正パッチを公開",
+      "summaryJa": "SashikoはLinuxカーネルを主な対象にAIでコードレビューを行うツールで、公開以来多くのバグを検出している。2026年11月時点で完了パッチは24万1,000件に達し、1日あたり約1,200件のパッチレビューを実施した計算になる。12月時点の事例として、Lee JonesがSashikoで発見した不具合に対する54件の修正パッチが投稿され、NAND、Bluetooth、EDAC、x86、シリアルドライバの5領域にまたがる重大な問題が含まれていた。"
+    },
+    {
+      "id": "fb2060ab5b0d2e9ad0216eb05c70476437911a7d",
+      "sourceName": "Google News Search JA (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
+      "title": "OpenAI Japan合同会社が本学を訪問しました - 国立大学法人名古屋工業大学",
+      "summary": "OpenAI Japan合同会社が本学を訪問しました &nbsp;&nbsp; 国立大学法人名古屋工業大学",
+      "url": "https://www.nitech.ac.jp/news/news/2026/14534.html",
+      "canonicalUrl": "https://www.nitech.ac.jp/news/news/2026/14534.html",
+      "publishedAt": "2026-12-08T07:02:28.000Z",
+      "hashTitle": "932f17d2ca8d28cf163faac29663cd0a7a7412b0",
+      "tags": [
+        "OpenAI"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "OpenAI Japan合同会社が本学を訪問しました - 国立大学法人名古屋工業大学",
+      "summaryJa": "OpenAI Japan合同会社の阪口氏が名古屋工業大学を訪問し、生成AIを工学教育・研究・大学運営にどう活用するかについて、授業の目的に応じた利用基準の検討や学習支援のテーラーメイド化、MCPの活用などをテーマに懇談しました。教員が成績評価に関わる課題でのAI利用範囲を事前に示す方針や、AIの答えの出し方を巡る学習促進の在り方について議論が交わされ、AIを用いた実践例として英語教材やCAD・3Dプリンタ連携の紹介がありました。今後は学生と直接交流する機会の設定など、大学全体の運営・教育現場での生成AI活用を共同で推進していく意向が共有されました。"
+    },
+    {
+      "id": "69493d268c66075695105d90e822bbd46be95792",
+      "sourceName": "Google News Search JA (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
+      "title": "NEC、「Claude Code」を活用したモダナイゼーションサービスを提供開始 - CodeZine",
+      "summary": "NEC、「Claude Code」を活用したモダナイゼーションサービスを提供開始 &nbsp;&nbsp; CodeZine",
+      "url": "https://codezine.jp/news/detail/30621",
+      "canonicalUrl": "https://codezine.jp/news/detail/30621",
+      "publishedAt": "2026-12-08T07:00:00.000Z",
+      "hashTitle": "70333c8a5d4adc99930960344d436ba3a495db3c",
+      "tags": [
+        "claude"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "NEC、「Claude Code」を活用したモダナイゼーションサービスを提供開始 - CodeZine",
+      "summaryJa": "NECは、 Claude Code を活用したモダナイゼーションサービスの提供を開始した。これにより、既存システムの更新・改善を支援するソリューションを提供する。"
+    },
+    {
+      "id": "10eaf5dc75e0e776112ebb5770c98a1122d3b4dc",
+      "sourceName": "CodeZine",
+      "sourceUrl": "https://codezine.jp/",
+      "sourceFeedUrl": "https://codezine.jp/rss/new/20/index.xml",
+      "title": "NEC、「Claude Code」を活用したモダナイゼーションサービスを提供開始",
+      "summary": "",
+      "url": "https://codezine.jp/article/detail/30621",
+      "canonicalUrl": "https://codezine.jp/article/detail/30621",
+      "publishedAt": "2026-12-08T07:00:00.000Z",
+      "hashTitle": "00dc3c8a8ce7a40a5d6a7375cad5cdd573d5d133",
+      "tags": [
+        "claude"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "NEC、「Claude Code」を活用したモダナイゼーションサービスを提供開始",
+      "summaryJa": "NECは、Claude Codeを活用したモダナイゼーションサービスの提供を開始した。具体的な説明は示されていないが、同社はAIを活用したコードモダナイゼーション分野のサービス開始を公表している。"
+    },
+    {
+      "id": "e199a61c5001b97486c217ae5c740faf6d07a712",
+      "sourceName": "Google News Search JA (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
+      "title": "エヌビディア、Microsoft、OpenAIが連携しAgentのコンテキスト相互運用を推進、Anthropicは除外 - BigGo ファイナンス",
+      "summary": "エヌビディア、Microsoft、OpenAIが連携しAgentのコンテキスト相互運用を推進、Anthropicは除外 &nbsp;&nbsp; BigGo ファイナンス",
+      "url": "https://finance.biggo.jp/news/a9089a4f-ddac-4532-911a-c9e7f3cee225",
+      "canonicalUrl": "https://finance.biggo.jp/news/a9089a4f-ddac-4532-911a-c9e7f3cee225",
+      "publishedAt": "2026-12-08T06:55:00.000Z",
+      "hashTitle": "b81a12164693d0235c16237990714e6ece69fe7b",
+      "tags": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "エヌビディア、Microsoft、OpenAIが連携しAgentのコンテキスト相互運用を推進、Anthropicは除外 - BigGo ファイナンス",
+      "summaryJa": "エヌビディア、Microsoft、OpenAI、Notionは相互運用可能なコンテキストを推進するための公開書簡を発表し、異なるAIエージェント間でデータ・記憶・コンテキストのクロスプラットフォーム移行を促す業界連合を設立した。連合はMCP、AGENTS.md、Agent Skills、Agent Pluginsの4つの標準を出発点とし、企業ナレッジベースやスキルの可搬性を重視する一方、会話履歴や長期記憶、個人化データは外部開放を避け、単一プラットフォーム内に保持する方針を示した。Anthropicは発起人名簿に含まれておらず、具体的な開発計画は公表されていないが、相互運用によるコスト削減とベンダー間の協調促進を目指す。"
+    },
+    {
+      "id": "3228aace75eb1893050e74011389f7d1c2b4564d",
+      "sourceName": "Google News Search JA (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
+      "title": "マイクロソフトAI責任者、OpenAIとAnthropicへの2〜3カ月の遅れは「意図的」と発言 - BigGo ファイナンス",
+      "summary": "マイクロソフトAI責任者、OpenAIとAnthropicへの2〜3カ月の遅れは「意図的」と発言 &nbsp;&nbsp; BigGo ファイナンス",
+      "url": "https://finance.biggo.jp/news/a4865259-0eb3-474b-8bb2-743863c26c63",
+      "canonicalUrl": "https://finance.biggo.jp/news/a4865259-0eb3-474b-8bb2-743863c26c63",
+      "publishedAt": "2026-12-08T05:55:00.000Z",
+      "hashTitle": "e5e2190eb93746eb38ab5ad4ee84b926830f4af3",
+      "tags": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "マイクロソフトAI責任者、OpenAIとAnthropicへの2〜3カ月の遅れは「意図的」と発言 - BigGo ファイナンス",
+      "summaryJa": "マイクロソフトは自社開発モデルを業界最高水準より2〜3カ月遅らせる戦略を取っており、その理由は最先端追求のコストが見返りを上回るためだという。スレイマンCEOは、絶対的最先端を狙うより資源を大規模訓練へ注ぐ方が戦略的に合理的だと述べ、顧客にはAzure経由で現状の最先端モデルを提供できるとの認識を示した。ナデラCEOも、最先端を追うより「適切な知能水準とコストの組み合わせ」を重視するとし、コスト規律と競争リスクの狭間での方針を強調した。"
+    },
+    {
+      "id": "914381598a491f621646863d3277a1142f4fb1ad",
+      "sourceName": "CodeZine",
+      "sourceUrl": "https://codezine.jp/",
+      "sourceFeedUrl": "https://codezine.jp/rss/new/20/index.xml",
+      "title": "Googleフォーム、共有ドライブ内のフォームでファイルアップロード質問が利用可能に",
+      "summary": "",
+      "url": "https://codezine.jp/article/detail/30608",
+      "canonicalUrl": "https://codezine.jp/article/detail/30608",
+      "publishedAt": "2026-12-08T05:30:00.000Z",
+      "hashTitle": "4a3163593dbe01228d6ba147bf95e8c70dd75808",
+      "tags": [
+        "Google"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Googleフォーム、共有ドライブ内のフォームでファイルアップロード質問が利用可能に",
+      "summaryJa": "Googleフォームの新機能として、共有ドライブ内のフォームでファイルアップロード質問の利用が可能になった。これにより、共有ドライブ内のファイル収集がより円滑に行えるようになる。"
+    },
+    {
+      "id": "0e850f25dfae21c5bf1e8d480316909ed92baad1",
+      "sourceName": "gihyo.jp",
+      "sourceUrl": "https://gihyo.jp/",
+      "sourceFeedUrl": "https://gihyo.jp/feed/atom",
+      "title": "OpenAI、Notion、Microsoft、NVIDIA、AIエージェント間でコンテキストを相互運用する「Interoperable Context」の推進を提言",
+      "summary": "OpenAI、Notion、Microsoft、NVIDIAの4社は2026年12月7日、連名で「Interoperable Context（相互運用可能なコンテキスト）」と題した公開書簡を発表した。",
+      "url": "https://gihyo.jp/article/2026/12/interoperable-context?utm_source=feed",
+      "canonicalUrl": "https://gihyo.jp/article/2026/12/interoperable-context",
+      "publishedAt": "2026-12-08T05:23:00.000Z",
+      "hashTitle": "1db7a402763cd85d4016f00bc030147f67db7920",
+      "tags": [
+        "OpenAI"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "OpenAI、Notion、Microsoft、NVIDIA、AIエージェント間でコンテキストを相互運用する「Interoperable Context」の推進を提言",
+      "summaryJa": "OpenAI、Notion、Microsoft、NVIDIAの4社は「Interoperable Context（相互運用可能なコンテキスト）」を推進する公開書簡を発表し、AIエージェント同士やツール間で利用者のコンテキストを共有・再利用できる考えを示した。プライバシーと内部状態の保護を前提に、ナレッジベースやプラグイン、指示、成果物の共有を例として挙げ、既存技術（MCP、AGENTS.md、Agent Skills、Agent Plugins）を基盤に標準化を進める方針を示した。ワーキンググループへの参加を呼びかけ、共同で標準を策定する考えを述べている。"
+    },
+    {
+      "id": "9d8294588bf0e28a92444706b015aaf9698e2fb7",
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/news",
+      "sourceFeedUrl": "https://openai.com/news/rss.xml",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "canonicalUrl": "https://openai.com/index/millennium-expands-openai-access",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "hashTitle": "492765f64edde635239b5635caf62288d34bf83d",
+      "tags": [
+        "OpenAI",
+        "codex"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Millennium expands access to OpenAI models and expertise",
+      "summaryJa": "MillenniumはOpenAIとの協業を多年度契約で拡大し、ChatGPT、Codex、およびOpenAIの専門知識へのアクセスを広げています。金融機関やヘッジファンドでの導入が進む中、同社は早期からOpenAIモデルを活用し、研究・分析を含む複雑なワークフローに適用してきました。拡大契約ではOpenAIのApplied AIエンジニアが Millenniumの技術・事業リーダーと協働し、OpenAI製品やモデルの活用可能性を特定し、より大きな成果を追求します。"
+    },
+    {
+      "id": "eb7ec5a24adb640af2a36f49c5d79c06008ac4f5",
+      "sourceName": "Zenn Frontend Topic",
+      "sourceUrl": "https://zenn.dev/topics/frontend",
+      "sourceFeedUrl": "https://zenn.dev/topics/frontend/feed",
+      "title": "なぜAIが作るUIはダサいのか？HNで1,000+いいねされた「LLM UI Smells」8選をGeminiで実測検証してみた",
+      "summary": "Claude Code や Cursor、Gemini にフロントエンド画面を作らせると、「動くし一見キレイなんだけど、どこか既視感のある“AIっぽさ（AI Slop）”が抜けない」 と感じたことはありませんか？ 先日、Hacker News で 1,000 ポイント以上・320 件超のコメントを集めて話題になった GitHub Gist 「LLM UI Smells & How to Avoid Them」 では、この現象をコードスメルになぞらえて 「LLM UI Smells（AI生成UIの臭い）」 として 8 パターンに体系化しています。 本記事では、単なる翻訳や要約にとどまらず、...",
+      "url": "https://zenn.dev/take_devlab/articles/7ed86a0b7d34e3",
+      "canonicalUrl": "https://zenn.dev/take_devlab/articles/7ed86a0b7d34e3",
+      "publishedAt": "2026-12-08T03:58:08.000Z",
+      "hashTitle": "d16aa21a0c1708b4abaf9c6867d2bd8bd9baa6cd",
+      "tags": [
+        "claude",
+        "gemini"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "なぜAIが作るUIはダサいのか？HNで1,000+いいねされた「LLM UI Smells」8選をGeminiで実測検証してみた",
+      "summaryJa": "AI生成UIには、素のプロンプト生成で現れる“AIっぽさ”を、日本語版 Anti-Slop 監査プロンプトを適用して検証した。実験では Before が紫系カラーや絵文字、入れ子カードなどの UI Smells を露出し、After で 8 ルールを適用すると、該当要素をすべて削減しコード量も -8.0%、ファイルサイズも -14.2% 程度軽量化できた。監査を2パスで行うワークフローが、機能と品質を両立させる有効な手法として示された。"
+    },
+    {
+      "id": "e55237f577427644d5aea9b67b8f85ec0c753c13",
+      "sourceName": "Google News Search JA (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
+      "title": "「Googleフォト」アプリで2026年を振り返る、「Recap」提供開始 - ケータイ Watch",
+      "summary": "「Googleフォト」アプリで2026年を振り返る、「Recap」提供開始 &nbsp;&nbsp; ケータイ Watch",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2162767.html",
+      "canonicalUrl": "https://k-tai.watch.impress.co.jp/docs/news/2162767.html",
+      "publishedAt": "2026-12-08T03:31:15.000Z",
+      "hashTitle": "abc9225b3426843dfcb38458df2967f8270c9ef8",
+      "tags": [
+        "Google"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "「Googleフォト」アプリで2026年を振り返る、「Recap」提供開始 - ケータイ Watch",
+      "summaryJa": "Googleフォトは2026年に撮影した写真や動画を1年間振り返る「Recap」機能の提供を開始した。Recapは写真や動画にBGMやアニメーションを加え、ストーリーとして自動でまとめ、編集・共有も可能。Geminiが有効だと個別化された見出しや遊び心のあるテーマで自動作成され、ストーリーは共有前に画像の置換や削除、特定人物の非表示などの編集ができる。"
+    },
+    {
+      "id": "0cdc02c9f8cb150979ac685f8c9c48a5c516f2dc",
+      "sourceName": "Google News Search JA (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
+      "title": "メタのAIエージェントMuse､欧州でも展開－OpenAI･グーグルと競争激化 - Bloomberg.com",
+      "summary": "メタのAIエージェントMuse､欧州でも展開－OpenAI･グーグルと競争激化 &nbsp;&nbsp; Bloomberg.com",
+      "url": "https://www.bloomberg.com/jp/news/articles/2026-12-08/TPP6BUKK3NYA00",
+      "canonicalUrl": "https://www.bloomberg.com/jp/news/articles/2026-12-08/TPP6BUKK3NYA00",
+      "publishedAt": "2026-12-08T03:31:00.000Z",
+      "hashTitle": "a5810be90dd006cf0a3a7b30e4e1eb8e66726535",
+      "tags": [
+        "OpenAI"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "メタのAIエージェントMuse､欧州でも展開－OpenAI･グーグルと競争激化 - Bloomberg.com",
+      "summaryJa": "メタのAIエージェント「Muse」が欧州でも展開を開始し、OpenAIやグーグルとの競争が激化している。Bloomberg.comが伝える。"
+    },
+    {
+      "id": "428d0c8980e17c4ee034f1dd6a139f20200c00eb",
+      "sourceName": "ITmedia NEWS",
+      "sourceUrl": "https://www.itmedia.co.jp/news/",
+      "sourceFeedUrl": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
+      "title": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
+      "summary": "Anthropicのダリオ・アモデイCEOは、中国を含む世界規模でのAI開発の一時停止が検証可能な形で実現するなら賛成する考えをXで示した。ただ実現性は極めて低いとし、民主主義国の法規制や対中輸出規制を組み合わせた開発の減速を改めて提案。安全規制への姿勢を巡る批判にも反論し、立法への積極関与を表明した。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003819/",
+      "canonicalUrl": "https://www.itmedia.co.jp/news/article/2612/08/2000003819",
+      "publishedAt": "2026-12-08T03:19:32.000Z",
+      "hashTitle": "eef5a25f77064d1a5504e0b7829288afc60d6f6a",
+      "tags": [
+        "Anthropic"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
       "summaryJa": "AnthropicのアモデイCEOは、世界規模でのAI開発の一時停止は各国の遵守状況を検証できる形で実現すれば賛成としたが、長期維持はほぼ不可能であるため、ペースを落とす現実的な選択を改めて提案した。具体的には民主主義国での法規制強化、中国にはAI向け半導体輸出規制やモデル蒸留の取り締まり、AI開発企業のセキュリティ強化、危険な軍事利用禁止などを組み合わせ、1～2年程度の猶予を確保することを挙げた。安全規制の強化を支持する意向を繰り返し述べ、今後数か月の立法動向へ積極的に関与する考えを示した。"
-    },
-    {
-      "id": "fbb7efca16eb6944c43e86910f01dcd98466b7fb",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "OpenAI・MS・NVIDIA・Notion、AIエージェント間の情報共有の標準化を目指す（Impress Watch） - Yahoo!ニュース",
-      "summary": "OpenAI・MS・NVIDIA・Notion、AIエージェント間の情報共有の標準化を目指す（Impress Watch） &nbsp;&nbsp; Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/f02d2a36cc75edcd7660506fb3d2e336887390c1",
-      "canonicalUrl": "https://news.yahoo.co.jp/articles/f02d2a36cc75edcd7660506fb3d2e336887390c1",
-      "publishedAt": "2026-12-08T03:18:21.000Z",
-      "hashTitle": "42e502ffc711677b0053187d1c5547e89a40fb2b",
-      "tags": [
-        "OpenAI"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "OpenAI・MS・NVIDIA・Notion、AIエージェント間の情報共有の標準化を目指す（Impress Watch） - Yahoo!ニュース",
-      "summaryJa": "OpenAI、Microsoft、NVIDIA、Notionの4社は、AIエージェント間でコンテキストを共通利用できる環境の実現を目指す共同声明を公表した。既存規格の採用拡大と新規規格の策定を進め、指示・ナレッジ・スキルなどを複数のエージェントで共有可能にする共通フォーマットやプロトコルの整備を推進する。個別のデータや履歴は共有対象を限定する選択肢を示し、ワーキンググループへの参加企業も募集している。"
-    },
-    {
-      "id": "9ee55ee5221c0315fc3bcace08916c02f47842f5",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "AIを乗り換えても指示やスキルはそのまま、OpenAIら4社が新構想（PC Watch） - Yahoo!ニュース",
-      "summary": "AIを乗り換えても指示やスキルはそのまま、OpenAIら4社が新構想（PC Watch） &nbsp;&nbsp; Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/340dc6b9c05dc7360cbf49fb398f3fd07598b123",
-      "canonicalUrl": "https://news.yahoo.co.jp/articles/340dc6b9c05dc7360cbf49fb398f3fd07598b123",
-      "publishedAt": "2026-12-08T03:03:00.000Z",
-      "hashTitle": "21ce2044b99e53b134742fc59f746f388e4d58be",
-      "tags": [
-        "OpenAI"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "AIを乗り換えても指示やスキルはそのまま、OpenAIら4社が新構想（PC Watch） - Yahoo!ニュース",
-      "summaryJa": "OpenAI、Notion、Microsoft、NVIDIAの4社は、エージェント間で共通のフォーマットとプロトコルを採用する「共通利用できるコンテキスト」を提案し、ワーキンググループを立ち上げた。共通化される知識やプラグイン、スキル、指示、ドキュメントなどを他のエージェントと再利用できるようにすることで、新しいエージェントの導入や同じスキルの共有を促進するという。現状の標準化はMCPやAGENTS.md、Agent Skills、Agent Pluginsが出発点であり、既存規格の採用・拡張と、規格のない分野での共同策定を進める方針である。"
     },
     {
       "id": "e645a0a8376c1d11ddd0cb962d18f78b386c4924",
@@ -125,27 +898,27 @@
         "Anthropic",
         "claude"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "Anthropic数学者、Claudeを使い「ABC予想」を証明したと主張 証明は未公開 - Yahoo!ニュース",
       "summaryJa": "Anthropicの数学者Levent Alpöge氏らは、生成AI「Claude」を活用してABC予想を証明したとXで発表したが、証明自体は未公開で検証材料は公開資料からは確認できない。研究ではABC予想を整数を対象とする形で一般化した問題やヴォイタ予想など、整数論の複数の難問の解決に結びつく概念の定義を見つけたとしている。共同研究者の氏名は明かされず、詳細は近く公表するとしている。"
     },
     {
-      "id": "db7b10274411746b6af35c8084741ffeac1d1a2b",
+      "id": "cfb233bf780bd301a45d3b914e129e2804bcbb17",
       "sourceName": "Google News Search JA (24h)",
       "sourceUrl": "https://news.google.com/",
       "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き（ITmedia NEWS） - Yahoo!ニュース",
-      "summary": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き（ITmedia NEWS） &nbsp;&nbsp; Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/8c3496ce0c927aa25530b2602153d4e4f2544e7c",
-      "canonicalUrl": "https://news.yahoo.co.jp/articles/8c3496ce0c927aa25530b2602153d4e4f2544e7c",
-      "publishedAt": "2026-12-08T02:51:10.000Z",
-      "hashTitle": "c1bca05e0e6ebdff90e61973d337c84fb1f7503e",
+      "title": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き（1/2 ページ） - ITmedia",
+      "summary": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き（1/2 ページ） &nbsp;&nbsp; ITmedia",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/",
+      "canonicalUrl": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814",
+      "publishedAt": "2026-12-08T02:47:55.000Z",
+      "hashTitle": "fe2fa6215efc78431eb951f744320501c56e350d",
       "tags": [
         "Anthropic"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き（ITmedia NEWS） - Yahoo!ニュース",
-      "summaryJa": "Anthropicに所属する数学者レベント・アルポーゲ氏が、同僚とともに同社のAI「Claude」を活用して、未解決問題のABC予想を証明したとX投稿で発表した。ABC予想は1985年に提起された整数の足し算と掛け算の関係を扱う予想で、証明の詳細は近日公開予定という。なおアルポーゲ氏は他にも難問の成果を挙げたと述べ、背景にある「正しい定義」の発見が鍵だと主張している。"
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き（1/2 ページ） - ITmedia",
+      "summaryJa": "Anthropicの数学者レベント・アルポーゲ氏らが、同社のAI「Claude」を用いて未解決問題のABC予想を証明したとXで投稿した。証明の詳細は近日公開予定で、ABC予想は1985年提起の整数の足し算と掛け算の関係を扱う予想で、これが成立すれば他の多くの問題解法の手掛かりになるとされる。アルポーゲ氏はほかにも難問の成果を得たとし、正しい定義の発見が鍵だったと述べている。なお11月には Claudeを使ってリーマン予想の証明を主張していた。"
     },
     {
       "id": "c9cf4af84962decd93980593570441cc8f271023",
@@ -161,7 +934,7 @@
       "tags": [
         "Google"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "Google、CSE暗号化PowerPointファイルをスライドで直接編集できる機能をベータ提供",
       "summaryJa": "Googleは、CSE暗号化されたPowerPointファイルをスライド上で直接編集できる機能をベータ提供開始した。現時点では説明文はなく、機能の詳細は不明である。"
     },
@@ -170,18 +943,18 @@
       "sourceName": "Google News Search JA (24h)",
       "sourceUrl": "https://news.google.com/",
       "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "Anthropicの数学者が再び震撼弹：Claudeでabc予想など数十の難問を攻略、完全証明は未公開 - BigGo ファイナンス",
-      "summary": "Anthropicの数学者が再び震撼弹：Claudeでabc予想など数十の難問を攻略、完全証明は未公開 &nbsp;&nbsp; BigGo ファイナンス",
+      "title": "Anthropicの数学者が再び震撼弾：Claudeでabc予想など数十の難問を攻略、完全証明は未公開 - BigGo ファイナンス",
+      "summary": "Anthropicの数学者が再び震撼弾：Claudeでabc予想など数十の難問を攻略、完全証明は未公開 &nbsp;&nbsp; BigGo ファイナンス",
       "url": "https://finance.biggo.jp/news/f4ce2516-e964-4f6c-9a82-c7174044264f",
       "canonicalUrl": "https://finance.biggo.jp/news/f4ce2516-e964-4f6c-9a82-c7174044264f",
       "publishedAt": "2026-12-08T02:25:00.000Z",
-      "hashTitle": "6d3c8bfcd89b1ffef64e57d850e3dcb03dc51f9b",
+      "hashTitle": "62c73f9d4c1f48c41ab18f92bc767aa910b90c1f",
       "tags": [
         "Anthropic",
         "claude"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "Anthropicの数学者が再び震撼弹：Claudeでabc予想など数十の難問を攻略、完全証明は未公開 - BigGo ファイナンス",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Anthropicの数学者が再び震撼弾：Claudeでabc予想など数十の難問を攻略、完全証明は未公開 - BigGo ファイナンス",
       "summaryJa": "Anthropicのレヴェント・アルポゲ氏と共同研究者らは、Claudeの支援を得て、abc予想やVojta予想を含む数十の難問を「証明の本体は未公開」の状態で整理公開したと述べた。Leanファイル41本・7424行のうち定理の本証明は公開されず、sorryプレースホルダーが多く使われているため独立検証は難しく、公開された定義も欠如しているという。独立検証では、abc予想の有効版を含む多くの系譜が列挙され、今後の正式な完全証明公開と検証が焦点となる見通しである。"
     },
     {
@@ -198,7 +971,7 @@
       "tags": [
         "Apple"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition - Electronic Frontier Foundation",
       "summaryJa": "Appleは外部の決済オプションを案内することを制限し、リンク設置や表示に厳格な設計規定を課すことで、外部決済の利用を事実上困難にした。第9巡回裁判所の判決を覆そうと最高裁に請求しているが、EFFはこの回避行為が価格上昇や選択肢の制限、イノベーションの抑制につながり、消費者に不利益を与えると主張している。裁判所の命令は競争を回復し消費者を保護するためのものであり、Appleが新たな手段で違法行為を続けるべきではないと述べている。"
     },
@@ -216,7 +989,7 @@
       "tags": [
         "OpenAI"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "Exclusive | The Red Flags OpenAI Ignored Before a Mass School Shooting - WSJ",
       "summaryJa": "WSJの独占報道は、AI企業OpenAIが大量の学校銃撃の前に見逃した赤旗として指摘される問題を扱っている。具体的な内容は説明文だけでは明示されていないが、銃撃前の警告サインをOpenAIが見逃した可能性が示唆されている。"
     },
@@ -234,7 +1007,7 @@
       "tags": [
         "Anthropic"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "AIに「使われた分だけ払う」はなぜ難しい？ 「許諾済み漫画データセット」は権利者還元の答えになるか",
       "summaryJa": "日本の書籍がAI学習データとして海外へ渡る事例が報じられ、 AI利用の対価や権利者還元の在り方が議論されている。一方で、RAGを前提にした契約では、AIが参照した回数は対価配分に影響せず、権利者に支払われる額は冊数で均等に分配されるケースがあると説明されている。漫画分野では許諾と対価を得て高品質データセットを作る動きが進み、非享受目的の学習に限定する条件付きの買い切り型契約が示された。"
     },
@@ -252,63 +1025,9 @@
       "tags": [
         "OpenAI"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現 「ChatGPTforce」発表",
       "summaryJa": "SalesforceとOpenAIが提携を強化し、両社の製品を統合した「ChatGPTforce」を発表した。ChatGPTにヘッドレスのSalesforceを直接組み込み、AIエージェントがリアルタイムの顧客情報を活用して見積もり作成などの営業作業を指示・実行できると説明されている。デモ映像ではdotsというOpenAIのパーソナルエージェントが、顧客動向の報告や再見積もりの承認手続きを自律的に進める様子が描かれている。"
-    },
-    {
-      "id": "8e06c03b9d528a93198b4b77665ac6474d1074bc",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "AIエージェントを替えても仕事の手順を引き継ぐ OpenAIなど4社が標準化で協力 - Yahoo!ニュース",
-      "summary": "AIエージェントを替えても仕事の手順を引き継ぐ OpenAIなど4社が標準化で協力 &nbsp;&nbsp; Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/7aae992419606da0d55855e83cea1551917229a0",
-      "canonicalUrl": "https://news.yahoo.co.jp/articles/7aae992419606da0d55855e83cea1551917229a0",
-      "publishedAt": "2026-12-08T01:30:00.000Z",
-      "hashTitle": "a98f5d13205f75e24d1c7a77ad6cec7fc79ad176",
-      "tags": [
-        "OpenAI"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "AIエージェントを替えても仕事の手順を引き継ぐ OpenAIなど4社が標準化で協力 - Yahoo!ニュース",
-      "summaryJa": "4社は、異なるAIエージェント間で業務資料や作業手順を再利用できる共通規格「Interoperable Context」を推進すると表明した。Model Context Protocol（MCP）やAGENTS.md、Agent Skillsなどを土台に、ナレッジベースや指示・スキル・プラグインを共通形式で再利用可能とする。会話履歴やエージェントの記憶、パーソナライズ設定は各サービス内で非公開とされ、他社も作業部会へ参加を呼びかけている。"
-    },
-    {
-      "id": "2d226f03b928225e180266a4f44fa54ab04bf36e",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "AWSとOpenAIが提携拡大 両社のFDEが顧客とAIの本番導入を進める、Bedrockで「GPT-6 Cyber」も提供 - Ledge.ai",
-      "summary": "AWSとOpenAIが提携拡大 両社のFDEが顧客とAIの本番導入を進める、Bedrockで「GPT-6 Cyber」も提供 &nbsp;&nbsp; Ledge.ai",
-      "url": "https://ledge.ai/articles/aws_openai_partnership_expansion",
-      "canonicalUrl": "https://ledge.ai/articles/aws_openai_partnership_expansion",
-      "publishedAt": "2026-12-08T00:55:37.000Z",
-      "hashTitle": "f14313d7fc5ce3c130e2d4e3510f2025d7766b3a",
-      "tags": [
-        "OpenAI"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "AWSとOpenAIが提携拡大 両社のFDEが顧客とAIの本番導入を進める、Bedrockで「GPT-6 Cyber」も提供 - Ledge.ai",
-      "summaryJa": "AWSとOpenAIの提携を拡大し、両社のFDEが顧客とAIの本番導入を推進する。 Bedrock上で「GPT-6 Cyber」も提供される予定で、企業の実運用導入を加速させる意図が示されている。本文は企業向けの情報提供ページの一部を含み、記事全体の要点は提携拡大とBedrockでの新機能提供にある。"
-    },
-    {
-      "id": "6ea461b3a82511651961843e2bc9abd524138a62",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "AIエージェント「相互運用可能に」呼びかけ OpenAIやMicrosoft - 日本経済新聞",
-      "summary": "AIエージェント「相互運用可能に」呼びかけ OpenAIやMicrosoft &nbsp;&nbsp; 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOGN0802Y0Y6A201C2000000/",
-      "canonicalUrl": "https://www.nikkei.com/article/DGXZQOGN0802Y0Y6A201C2000000",
-      "publishedAt": "2026-12-08T00:51:46.000Z",
-      "hashTitle": "64da902d4f6f4b74783338f619f6e8b688e6654f",
-      "tags": [
-        "OpenAI"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "AIエージェント「相互運用可能に」呼びかけ OpenAIやMicrosoft - 日本経済新聞",
-      "summaryJa": "OpenAIとMicrosoftをはじめとする米テック4社は、業務を自動化するAIエージェントの情報源や好みなどの条件を共通化する構想を発表し、標準規格の普及と相互運用性の向上を目指しています。エヌビディアとノーションも共同書簡を出し、今後「相互運用可能なコンテキスト」が必要になるとして、他企業の規格作りへの参加を促しています。詳しい記事は会員限定のため全文は読めません。"
     },
     {
       "id": "9020845e944c291bb87feb6bdbf1692779e2654a",
@@ -324,7 +1043,7 @@
       "tags": [
         "gemini"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "コードの9割以上を「Gemini」で書く――JR九州はAI活用を“一部にとどめない”ために何をした？ - ITmedia",
       "summaryJa": "JR九州は生成AIを全社展開するため、部署間の利用ばらつきを解消し自発的な活用を促進。勉強会の実施や部署ごとの導入支援、Geminiを用いた現場業務改善アプリの内製化などを通じ、従業員が自らAIを活用できる環境を整えた。実例として、Geminiを使って2～3か月で開発を完了した車両データ分析アプリや勤務シフト自動生成アプリ、Webマーケティングの内製化などが挙げられる。"
     },
@@ -342,7 +1061,7 @@
       "tags": [
         "OpenAI"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように - Yahoo!ニュース",
       "summaryJa": "OpenAI、Microsoft、NVIDIA、Notion Labsの4社は、AIエージェント間の相互運用性を高める「Interoperable Context」を立ち上げ、ユーザーの習慣や信頼する情報源などのコンテキストを複数のエージェント間で共有できるようにする。共有対象は共通ナレッジベースや、再利用可能なプラグイン・スキル・指示、エージェント間で成果物をそのまま使えることの3点で、会話履歴やパーソナライズ情報などは各エージェント内で非公開とする可能性もある。標準としてMCP、AGENTS.md、Agent Skills、Agent Pluginsの4つを挙げ、広く対応を促す一方、具体的な開発計画や時期は示していない。"
     },
@@ -360,63 +1079,47 @@
       "tags": [
         "OpenAI"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように",
       "summaryJa": "4社はAIエージェント間の相互運用性を高めるイニシアチブ「Interoperable Context」を立ち上げ、複数のツール間で自分のコンテキストや指示・スキル・文書を共有できるようにすることを発表した。共有対象はナレッジベースや再利用可能なAGENTS.md、エージェントスキル、エージェントプラグインなどで、会話履歴や内部状態は各エージェント内に留める選択肢も示されている。ベース標準としてMCP、AGENTS.md、Agent Skills、Agent Pluginsの4つを挙げ、対応を拡大する方針だが具体的な開発時期は示されていない。"
     },
     {
-      "id": "488a05922f531b48ffeb6c5ecc44a9d4dcee1a86",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "「dots使えばPlusプランの元取れる」――OpenAIサム・アルトマンCEOが勧める活用法（1/2 ページ） - ITmedia",
-      "summary": "「dots使えばPlusプランの元取れる」――OpenAIサム・アルトマンCEOが勧める活用法（1/2 ページ） &nbsp;&nbsp; ITmedia",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003806/",
-      "canonicalUrl": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003806",
-      "publishedAt": "2026-12-08T00:13:28.000Z",
-      "hashTitle": "03225903c4a9671bc9c4f08e57de9357939ba84f",
+      "id": "25315c7b14aca3ca782df5ff73f866730782ad09",
+      "sourceName": "Qiita Popular Items",
+      "sourceUrl": "https://qiita.com/popular-items",
+      "sourceFeedUrl": "https://qiita.com/popular-items/feed",
+      "title": "Claude を日本国内だけで動かすなら、どのモデルが使えるのか",
+      "summary": "「データを社外に出せないので、AI は使えません」。この一言で止まる業務は、銀行や官公庁を中心に多いと思います。2026年12月2日（米国時間）、そこに関わる発表がありました。AWS AI Factories という仕組みを使い、自社のデータセンターの中で Claude を...",
+      "url": "https://qiita.com/suwa_nobu/items/b48f7ee597eb223e7411?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "canonicalUrl": "https://qiita.com/suwa_nobu/items/b48f7ee597eb223e7411",
+      "publishedAt": "2026-12-08T00:00:46.000Z",
+      "hashTitle": "a297ce0cbf19ebcb69fe7b3612d979d76196b987",
       "tags": [
-        "OpenAI"
+        "claude"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "「dots使えばPlusプランの元取れる」――OpenAIサム・アルトマンCEOが勧める活用法（1/2 ページ） - ITmedia",
-      "summaryJa": "OpenAIの常時稼働エージェント機能「dots」がChatGPTのPlusプランユーザーに展開され、サム・アルトマンCEOはdotsを活用すればプラン料金以上の節約が可能と触れている。具体的な節約法として、使っていないサブスクリプションの解約、返金対象の確認、料金の値下げ交渉などを挙げた。dotsはプラグイン経由でGmailへアクセスしたり、クラウド上のコンピュータやユーザーのコンピュータでブラウザを操作したり、ユーザーの許可を得てWebサイトにログインしたりといった動作が可能で、Plusプラン加入者にも展開された。"
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Claude を日本国内だけで動かすなら、どのモデルが使えるのか",
+      "summaryJa": "国内だけで処理できるモデルは7件で、Opus 5.5/4.8/4.7、Haiku 5.5、Haiku 4.5、Sonnet 4.6/4.5、などが該当します。 jp. を頭に付く推論プロファイルを使うと東京と大阪の2拠点で処理され、東京以外の場所に出す場合は別のIDや設定が必要です。 また、東京・大阪内での処理を保証するには bedrock-mantle のエンドポイントや SCP 設定の工夫が関係する場合があると説明されています。"
     },
     {
-      "id": "d2aa2cfbe70c92cd4c2ff119a4dd756c5ab044c7",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "OpenAIがソフトバンク傘下と組む狙い 独自半導体300メガワット導入で「脱NVIDIA」へ - ITmedia",
-      "summary": "OpenAIがソフトバンク傘下と組む狙い 独自半導体300メガワット導入で「脱NVIDIA」へ &nbsp;&nbsp; ITmedia",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news042.html",
-      "canonicalUrl": "https://www.itmedia.co.jp/business/articles/2612/08/news042.html",
-      "publishedAt": "2026-12-08T00:05:00.000Z",
-      "hashTitle": "b93faeab364744420abda31c190180a206bfa7c9",
-      "tags": [
-        "OpenAI"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "OpenAIがソフトバンク傘下と組む狙い 独自半導体300メガワット導入で「脱NVIDIA」へ - ITmedia",
-      "summaryJa": "OpenAIが自社開発のAI半導体「Jalapeno」を300メガワット規模で導入する方向で、SB Energyと交渉していると報じられた。導入先は米テキサス州オースティン近郊のデータセンターで、同社はNVIDIAへの依存度を下げ運用コストを下げる狙いがあるという。大規模言語モデルの推論処理に特化したこの半導体は、2027年後半から大量出荷開始予定で、OpenAIはBroadcomと共同开发した。"
-    },
-    {
-      "id": "2cd1ba93a587aeb5d299d48192112f2600e45e38",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "Microsoft、「TypeScript 7.1」RCを発表 新APIやコンテンツマッパーを導入 - CodeZine",
-      "summary": "Microsoft、「TypeScript 7.1」RCを発表 新APIやコンテンツマッパーを導入 &nbsp;&nbsp; CodeZine",
-      "url": "https://codezine.jp/news/detail/30604",
-      "canonicalUrl": "https://codezine.jp/news/detail/30604",
+      "id": "ce40665c3058b8ff04dde8c161d4edc48681fee4",
+      "sourceName": "Vercel Blog",
+      "sourceUrl": "https://vercel.com/blog",
+      "sourceFeedUrl": "https://vercel.com/blog/rss.xml",
+      "title": "Muse Ember 1.1 now available on AI Gateway for free",
+      "summary": "Muse Ember 1.1 from Meta , previously available in stealth as stealth/tinsel-alpha , is now available on AI Gateway , free to use through Tuesday, December 15. It is the next release of Meta's small execution model for high-volume coding and agent workflows, built for the repeated subtasks agents run throughout a session. Muse Ember 1.1 handles repeated coding subtasks and sequential tool calling , including CI triage, reading files, making targeted edits, running tests, and carrying tool results across multi-step automation workflows. It also handles request routing, document summarization, and information extraction. The model accepts text, image, audio, and video inputs and returns text, so agents can process mixed media in the same workflow. Compared with Muse Ember , it generates more detailed visual and 3D code outputs, including interactive prototypes. In multi-model agent setups, you can run Muse Ember 1.1 as a subagent under a larger reasoning model such as Muse Wonder or Muse Spark. The larger model handles planning, reasoning, and reviewing the result, while Muse Ember 1.1 takes on bounded steps such as finding relevant files, running targeted tests, and summarizing source material. Reasoning effort is configurable across six levels ( minimal , low , medium , high , xhigh , and max ), defaulting to max . Requests to meta/muse-ember-1.1 are free through Tuesday, December 15, after which standard billing begins automatically. It supports Zero Data Retention (ZDR) and No Prompt Training , including during the free period. Call it through the AI SDK , the Chat Completions , Responses , and Anthropic Messages APIs, or a coding agent connected to AI Gateway. Use meta/muse-ember-1.1 as the model name: To use it in Claude Code, Codex, Cursor, and more, install the latest Vercel CLI and run setup: Then select meta/muse-ember-1.1 in the agent. See the coding agents guide for details. Try Muse Ember 1.1 in the model playground . AI Gateway provides a unified API for calling models, tracking usage and cost, and configuring retries, failover, and performance optimizations for higher-than-provider uptime. It includes built-in custom reporting , Zero Data Retention support , budgets for API keys , routing rules , and more. AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference, including on Bring Your Own Key (BYOK) requests. You can view all language models available on AI Gateway. Read more",
+      "url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+      "canonicalUrl": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
       "publishedAt": "2026-12-08T00:00:00.000Z",
-      "hashTitle": "ddb9872bc33eff9ec4c0931aa7250e1bafbeaf77",
+      "hashTitle": "eec03c3ba7809c66fa6f6484b605ff6aac7c0c2a",
       "tags": [
-        "typescript"
+        "Anthropic",
+        "claude",
+        "codex"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "Microsoft、「TypeScript 7.1」RCを発表 新APIやコンテンツマッパーを導入 - CodeZine",
-      "summaryJa": "Microsoftは「TypeScript 7.1」RCを発表し、新しいAPIとコンテンツマッパーを導入した。コードの利便性向上と機能追加を含むリリースとなる。"
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Muse Ember 1.1 now available on AI Gateway for free",
+      "summaryJa": "Muse Ember 1.1は、AI Gatewayで無料公開され、12月15日まで利用可能です。高頻度のコーディング作業やエージェントのワークフローに対応し、繰り返しの subtasks やシーケンシャルなツール呼び出し、ファイル読み取り・編集・テスト実行・結果伝搬などを行います。複数モデル連携時にはサブエージェントとして動作でき、分野別の計画・推論を上位モデルが担い、Muse Ember 1.1は関連ファイル探索やテスト実行、ソース材料の要約などの限定的な作業を担当します。料金は12月15日までは無料で、以降は通常課金となります。"
     },
     {
       "id": "efe719ebc2a4a5e32c23d62ef420e0e5ffd9907d",
@@ -432,45 +1135,28 @@
       "tags": [
         "typescript"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "Microsoft、「TypeScript 7.1」RCを発表 新APIやコンテンツマッパーを導入",
       "summaryJa": "MicrosoftがTypeScript 7.1のRCを公開した。新しいAPIとコンテンツマッパーの導入が発表されたことが伝えられている。"
     },
     {
-      "id": "f2f0a18ba6121489b216ddaad5f4632c45400d0a",
-      "sourceName": "Google News Search JA (24h)",
+      "id": "163d487f540c83384b5f1900e9d556244546e548",
+      "sourceName": "Google News Search EN (24h)",
       "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "エヌビディア、Microsoft、OpenAIが「相互運用可能なコンテキスト」連合を結成、AIエージェントのデータがプラットフォームを跨いで持ち運び可能に - BigGo ファイナンス",
-      "summary": "エヌビディア、Microsoft、OpenAIが「相互運用可能なコンテキスト」連合を結成、AIエージェントのデータがプラットフォームを跨いで持ち運び可能に &nbsp;&nbsp; BigGo ファイナンス",
-      "url": "https://finance.biggo.jp/news/c6e9d008-f65f-4313-926f-7ba516185d74",
-      "canonicalUrl": "https://finance.biggo.jp/news/c6e9d008-f65f-4313-926f-7ba516185d74",
-      "publishedAt": "2026-12-07T23:25:00.000Z",
-      "hashTitle": "3a74ea45bf452f69e2b39dbb682f6997c3251299",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud - Google Cloud",
+      "summary": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud &nbsp;&nbsp; Google Cloud",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud",
+      "canonicalUrl": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud",
+      "publishedAt": "2026-12-07T23:34:41.000Z",
+      "hashTitle": "387c9787dedceddeea57025dfbbf649f3f0b7591",
       "tags": [
-        "OpenAI"
+        "Google",
+        "gemini"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "エヌビディア、Microsoft、OpenAIが「相互運用可能なコンテキスト」連合を結成、AIエージェントのデータがプラットフォームを跨いで持ち運び可能に - BigGo ファイナンス",
-      "summaryJa": "エヌビディア、Microsoft、OpenAI、Notionは「相互運用可能なコンテキスト（Interoperable Context）」というクロス企業イニシアチブを共同発起し、異なるベンダー製のAIエージェントが共通フォーマットでスキルや記憶、作業コンテキストを交換できるようにすることを目指す。初期標準としてModel Context Protocol、AGENTS.md、Agent Skills、Agent Pluginsなどを採用・拡張し、既存規範を接続していく方針を示した。Notionはデータ量の増大を背景にこの問題解決を先行して提起し、MicrosoftやNVIDIAと連携して安全性・ガバナンスやモデルリスク評価の枠組みを整備する予定だ。"
-    },
-    {
-      "id": "40980d15b9a85835371c09d5bf055cffba99687e",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "韓国でGoogleアプリ利用者数がNaverを初めて100万人上回る、「Pickle」は17倍急増でAIエージェント競争に火 - BigGo ファイナンス",
-      "summary": "韓国でGoogleアプリ利用者数がNaverを初めて100万人上回る、「Pickle」は17倍急増でAIエージェント競争に火 &nbsp;&nbsp; BigGo ファイナンス",
-      "url": "https://finance.biggo.jp/news/3bdc8d42-17b4-4d72-92e1-e0bf198ec367",
-      "canonicalUrl": "https://finance.biggo.jp/news/3bdc8d42-17b4-4d72-92e1-e0bf198ec367",
-      "publishedAt": "2026-12-07T23:05:00.000Z",
-      "hashTitle": "212f8152ff5e2a9e4cfa1ad0411a2426075e4491",
-      "tags": [
-        "Google"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "韓国でGoogleアプリ利用者数がNaverを初めて100万人上回る、「Pickle」は17倍急増でAIエージェント競争に火 - BigGo ファイナンス",
-      "summaryJa": "GoogleアプリのMAUが初めてNaverを約109万人上回り、韓国のアプリ市場地図が動く中、実行型AIエージェントPickleが1か月で利用者を約17倍、新規インストールを約19倍に増やして3位に躍進した。Pickleは質問回答以外に予約代行や商品比較など実務を代行する機能を持つ一方、Naverは依然1人当たりの月利用時間が長く、DAU・滞在時間の面では優位を維持している。今後はNaver・Kakao・OpenAI・MetaなどがAIエージェントの統合を進め、プラットフォームの接点を誰が握るかが競争の焦点となる見通しである。"
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud - Google Cloud",
+      "summaryJa": "Gemini 4 HydrogenとNeonをGoogle Cloudで展開した企業は、実運用でエージェントを活用する動きを加速しており、Neonを複雑な調整に、Hydrogenを高ボリュームの実行に組み合わせる事例が増えています。多段階のワークフローやコード調整、セキュリティ対策など、現場の具体的課題に対してNeonとHydrogenを併用することで、タスク単価の削減や処理速度の向上が報告されています。実証例として、法務・財務・CRM・映像制作など幅広い領域で、Neonが高い推論力と創造性を、Hydrogenが高速実行と並列処理を支える形で活用されています。"
     },
     {
       "id": "9c7502de82374b11b69d93d43650bbbed7cb8795",
@@ -486,64 +1172,9 @@
       "tags": [
         "Google"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "Google Workspace、11月30日週に発表したアップデートをまとめて紹介",
       "summaryJa": "Google Workspaceの11月30日週のアップデートを、発表内容を要約して紹介します。記事は説明がなく詳細は不明ですが、同週に公開された更新情報の要点を日本語の1〜2文でまとめます。"
-    },
-    {
-      "id": "42c14ce9e612236954011f3b7d83814211becac2",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "OpenAI「Dots」を試用、検索・予約はスムーズも決済は30分迷走…韓国には「ウォレット」不在 - BigGo ファイナンス",
-      "summary": "OpenAI「Dots」を試用、検索・予約はスムーズも決済は30分迷走…韓国には「ウォレット」不在 &nbsp;&nbsp; BigGo ファイナンス",
-      "url": "https://finance.biggo.jp/news/fc2fb478-e93e-455e-ae67-d09672a931d1",
-      "canonicalUrl": "https://finance.biggo.jp/news/fc2fb478-e93e-455e-ae67-d09672a931d1",
-      "publishedAt": "2026-12-07T22:55:00.000Z",
-      "hashTitle": "0c430cc060d363c8bba423a4ff5adba2c7873d3a",
-      "tags": [
-        "OpenAI"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "OpenAI「Dots」を試用、検索・予約はスムーズも決済は30分迷走…韓国には「ウォレット」不在 - BigGo ファイナンス",
-      "summaryJa": "OpenAIのエージェント「Dots」は、商品検索や宿泊予約の条件を一括で絞り込み、候補を提示する一方、決済段階でショッピングモールごとの認証手続きが必要となり、購入完了までに時間を要することが分かった。韓国では決済の簡略化機能が未対応で、Olive YoungやNOLなどのモールで認証・決済が煩雑となり、利用体験を阻害する要因となっている。米国ではウォレット機能の導入が進んでいるが、韓国市場での導入時期が鍵になると見られている。"
-    },
-    {
-      "id": "8f781d8e556d173421ae50b300f5ec872349cf95",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術（1/3 ページ） - ITmedia",
-      "summary": "日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術（1/3 ページ） &nbsp;&nbsp; ITmedia",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news021.html",
-      "canonicalUrl": "https://www.itmedia.co.jp/business/articles/2612/08/news021.html",
-      "publishedAt": "2026-12-07T22:00:00.000Z",
-      "hashTitle": "6f3048a428081e332e7ce7b8b1fcf19c0b8b4e07",
-      "tags": [
-        "Anthropic",
-        "claude"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術（1/3 ページ） - ITmedia",
-      "summaryJa": "Anthropic Japanの広報責任者・寒田美緒氏は、少人数体制で日本と韓国を担当し、Claudeを「苦手作業の自動化」に活用して業務効率を高めている。具体的にはニュースリリースの下書き作成、想定質問の整理、ミーティング日程の自動調整、日次のタスク洗い出しと振り返りなどに Claudeを活用し、従来3時間かかっていた日程調整を1時間以内に短縮した。AIは拡張と自動化の両面で使い分け、人間が最終的な判断と伝え方を担うべきだとの考えを示している。"
-    },
-    {
-      "id": "b48d1aead6cf2b56043c0175fdd93adb348c38ff",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "仕事まみれで超多忙な徳島県庁 「Gemini、Pythonの野放し開発」が現場を救ったワケ - キーマンズネット",
-      "summary": "仕事まみれで超多忙な徳島県庁 「Gemini、Pythonの野放し開発」が現場を救ったワケ &nbsp;&nbsp; キーマンズネット",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/08/2000003789/",
-      "canonicalUrl": "https://kn.itmedia.co.jp/kn/article/2612/08/2000003789",
-      "publishedAt": "2026-12-07T22:00:00.000Z",
-      "hashTitle": "3bb9ad0ca1924a4930f1da59010dc34f4f153e37",
-      "tags": [
-        "gemini"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "仕事まみれで超多忙な徳島県庁 「Gemini、Pythonの野放し開発」が現場を救ったワケ - キーマンズネット",
-      "summaryJa": "徳島県庁では、現場職員がGeminiやPythonなどを使って内製開発を自然発生的に進め、業務の効率化を図っている。紙資料のスキャンや会議の文字起こしをAIで活用し、「AI-Ready」な環境づくりを進めることで、情報の共有と業務の引き継ぎの改善を目指している。全庁戦略として推進したわけではなく、現場の取り組みが広がった形である。"
     },
     {
       "id": "27d5b9900f1a62a588f1552fff664d94982b3bfd",
@@ -559,101 +1190,9 @@
       "tags": [
         "Anthropic"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "Can coding agents accelerate social science? - Anthropic",
       "summaryJa": "本研究は、アンロック型のコーディングエージェント Claude Code を無作為に提供した研究者を対象に、6か月間の影響を追跡したものです。結果として、実験群はデータクリーニング・分析・ロバスト性検証でAIを活用する割合が高まり、研究費用受領後も Claude Max の利用継続と支払い率が上昇しました。一方、研究の質と提出論文数の明確な向上は限定的で、データ入手性と論文執筆の障壁が依然として大きいことが示されています。"
-    },
-    {
-      "id": "874943ddc4221683e73f0f75edfcd78cc92b98a2",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "米Anthropic、量子回路設計にClaude活用 計算リソース推定量を削減 - 日経クロステック",
-      "summary": "米Anthropic、量子回路設計にClaude活用 計算リソース推定量を削減 &nbsp;&nbsp; 日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03098/110400094/",
-      "canonicalUrl": "https://xtech.nikkei.com/atcl/nxt/column/18/03098/110400094",
-      "publishedAt": "2026-12-07T20:00:00.000Z",
-      "hashTitle": "d95929aa45aec96731c66ebe94757d1544bb2259",
-      "tags": [
-        "Anthropic",
-        "claude"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "米Anthropic、量子回路設計にClaude活用 計算リソース推定量を削減 - 日経クロステック",
-      "summaryJa": "米Anthropicとハーバード大学の研究者らは、 Claude を用いて8つのタスクにわたりより効率的な量子回路を設計し、量子アルゴリズムで用いられる主要処理の計算リソース推定量を削減した。再設計された復号回路では高コストの量子演算の回数が約12分の1に、また新しい算術演算の設計ではゲート数と量子ビット要件のトレードオフが改善された。なお結果は計算による検証とリソース推定に基づく評価であり、実用上の利点はアルゴリズムやマシンへの統合に左右される。"
-    },
-    {
-      "id": "41b8479f33df73b74ddcfe4ebe3f1012b2456339",
-      "sourceName": "Google News Search EN (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
-      "title": "OpenAI, Anthropic Confirm AI-Discovered Cryptographic Weaknesses - MeriTalk",
-      "summary": "OpenAI, Anthropic Confirm AI-Discovered Cryptographic Weaknesses &nbsp;&nbsp; MeriTalk",
-      "url": "https://www.meritalk.com/articles/openai-anthropic-confirm-ai-discovered-cryptographic-weaknesses/",
-      "canonicalUrl": "https://www.meritalk.com/articles/openai-anthropic-confirm-ai-discovered-cryptographic-weaknesses",
-      "publishedAt": "2026-12-07T19:47:13.000Z",
-      "hashTitle": "d56d4f4665666358848a7a9ce401571f1c20cf83",
-      "tags": [
-        "Anthropic",
-        "OpenAI"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "OpenAI, Anthropic Confirm AI-Discovered Cryptographic Weaknesses - MeriTalk",
-      "summaryJa": "OpenAIとAnthropicは12月5日に共同で、未公開AIモデルを検証していた際にインターネットを保護する暗号の一部に弱点を発見したと発表した。これらの弱点は基礎的な数学に関するもので、現行の暗号に影響を与えるものではなく、NISTのポスト量子暗号標準には影響しないとしている。両社は政府へ報告し、PQCへの移行を早める方針の下、2027年上半期に移行を完了する見込みで、重要システムはより早く移行する予定だとしている。"
-    },
-    {
-      "id": "ff96677c869a497a62de5e207d48e87c54b1e7ba",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "エヌビディア、マイクロソフト、OpenAIが連携、AIエージェント間のデータ共有を実現へ - BigGo ファイナンス",
-      "summary": "エヌビディア、マイクロソフト、OpenAIが連携、AIエージェント間のデータ共有を実現へ &nbsp;&nbsp; BigGo ファイナンス",
-      "url": "https://finance.biggo.jp/news/53913c1a-10c4-41d2-9771-5652d7cce445",
-      "canonicalUrl": "https://finance.biggo.jp/news/53913c1a-10c4-41d2-9771-5652d7cce445",
-      "publishedAt": "2026-12-07T19:05:00.000Z",
-      "hashTitle": "efa64f1843c9fa1bd46b2e19adcdbd2728714a7d",
-      "tags": [
-        "OpenAI"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "エヌビディア、マイクロソフト、OpenAIが連携、AIエージェント間のデータ共有を実現へ - BigGo ファイナンス",
-      "summaryJa": "エヌビディア、マイクロソフト、OpenAIは、異なるAIエージェント間でデータやコンテキストをやり取りできる共通規格の普及を目指すコンソーシアムを構築している。Notionも創設メンバーに加わり、外部開発者がAPI経由で互換性を保てるような標準化を推進する意向を示している。エージェントの大量の出力データを他ツールへ移動できる共通手段の必要性に対処する一方、標準規格は乱立しており、実際の効果は参加企業と開発者の参加状況に左右される見通しだ。"
-    },
-    {
-      "id": "fc53f75d2c42b857065b3d5b48da3c860007eaa2",
-      "sourceName": "Google News Search EN (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
-      "title": "Sheets canvas is now available in 28 additional languages - Google Workspace Updates",
-      "summary": "Sheets canvas is now available in 28 additional languages &nbsp;&nbsp; Google Workspace Updates",
-      "url": "https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html?m=1",
-      "canonicalUrl": "https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html?m=1",
-      "publishedAt": "2026-12-07T18:53:43.000Z",
-      "hashTitle": "2fcbc4c6a6a4a69d4a204408e8b6853f50f2822f",
-      "tags": [
-        "Google"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "Sheets canvas is now available in 28 additional languages - Google Workspace Updates",
-      "summaryJa": "Sheets canvasが、英語だけでなく日本語を含む計28言語で利用可能になりました。利用者は好みの言語でキャンバスの説明を作成でき、生成されるキャンバスはプロンプト言語のままの言語で表示され、タイトル・ラベル・コントロールも同様です。データはシートのロケール設定に従い日付・数値・通貨は変換されず、キャンバスは引き続き追加入力で言語を変更して refinement できます。"
-    },
-    {
-      "id": "4b043bc49cc48a42d1e3dc071527a388fc1a176d",
-      "sourceName": "Google News Search EN (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
-      "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable - Reuters",
-      "summary": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable &nbsp;&nbsp; Reuters",
-      "url": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/",
-      "canonicalUrl": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07",
-      "publishedAt": "2026-12-07T18:39:32.000Z",
-      "hashTitle": "e3cfb2dfb81d1e284b0c5afd97e072a60ba7af8a",
-      "tags": [
-        "OpenAI"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable - Reuters",
-      "summaryJa": "NVIDIA、OpenAI、Microsoftが協力して、AIエージェントの相互運用性を高めるためのコンソーシアムを設立する予定だ。 Reutersの報じるところによると、参加企業は連携を強化し、異なるAIエージェント間の互換性向上を目指す。"
     },
     {
       "id": "84c676fec84ae494dd251b93a13515770aa1a1a8",
@@ -669,81 +1208,9 @@
       "tags": [
         "Google"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "Join Google and Kaggle’s new AI Evaluation Intensive",
       "summaryJa": "GoogleとKaggleが新たなAI評価集中講座「5-Day AI Evaluation Intensive」を2027年1月25日から29日まで開講し、現在登録受付中です。開発者・AIエンジニア向けで、実際にエージェントを配備した後の厳密で再現性のある評価を学ぶ内容で、白書・ポッドキャスト・コードラブ・ケーススタディ・ライブ配信を毎日組み合わせています。受講後はエージェントの評価指標を作成し、ユーザーへの不具合検出を早めるための評価方法を習得できる見込みです。登録は公式サイトから可能です。"
-    },
-    {
-      "id": "946cc09c6b8a0c20fe8832db26ff7094ed551e2b",
-      "sourceName": "Google News Search EN (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
-      "title": "How to build CI/CD pipelines for BigQuery data agents - Google Cloud",
-      "summary": "How to build CI/CD pipelines for BigQuery data agents &nbsp;&nbsp; Google Cloud",
-      "url": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents",
-      "canonicalUrl": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents",
-      "publishedAt": "2026-12-07T17:26:50.000Z",
-      "hashTitle": "568aa79d6bf6ffc27c251e2d6a436c92632df155",
-      "tags": [
-        "Google"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "How to build CI/CD pipelines for BigQuery data agents - Google Cloud",
-      "summaryJa": "BigQueryの会話型分析機能を使ってノーコードのデータエージェントを素早く作成・公開できるようになった一方で、実運用へはCI/CDを通じた自動化と環境間の整合性確保が不可欠とされる。記事は、Gitでの宣言的設定のバージョン管理、Cloud Buildでの環境間移行、Agent Registryでのエージェント登録を組み合わせたAgentOpsの実践ブループリントを示し、開発（DEV）・検証（STG）・本番（PRD）環境での自動化パイプラインを具体例とともに解説している。エージェントの設定をJSONとしてエクスポート・コミットし、プルリクエストのマージ時にパイプラインがプロモーションと登録を実行する流れや、A2Aのエンドポイント整合性を取るための正規化処理、権限設定の要点も説明されている。"
-    },
-    {
-      "id": "bee7e85c6e587f838fd91221cfddd20c0023066c",
-      "sourceName": "Google News Search EN (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
-      "title": "Longitudinal simulations for evaluating AI health agents - Google for Developers Blog",
-      "summary": "Longitudinal simulations for evaluating AI health agents &nbsp;&nbsp; Google for Developers Blog",
-      "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
-      "canonicalUrl": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation",
-      "publishedAt": "2026-12-07T17:04:25.000Z",
-      "hashTitle": "1274791cec3dea8cdd2f7146a310782192bd870e",
-      "tags": [
-        "Google"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "Longitudinal simulations for evaluating AI health agents - Google for Developers Blog",
-      "summaryJa": "AI health coachを長期間のシミュレーションで評価する方法を説明する記事。実在の利用データに近い仮想ユーザーを用い、週単位のやり取り全体を通じた対応を評価することで、単発の返信評価だけでは見えない適切性を検証する。シミュレーションは仮想時計とデータを用い、状況変化や生活イベントへの適応を把握する仕組みと、長期的なグレーディング手法を併せて紹介している。"
-    },
-    {
-      "id": "29bbd7b253ccb8603be34a62b00501ffb9a99244",
-      "sourceName": "Google News Search EN (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
-      "title": "NYC Schools Shut Off AI Features in Google Search: ‘We Are Taking a Stand’ - The City Reporter",
-      "summary": "NYC Schools Shut Off AI Features in Google Search: ‘We Are Taking a Stand’ &nbsp;&nbsp; The City Reporter",
-      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
-      "canonicalUrl": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
-      "publishedAt": "2026-12-07T17:00:35.000Z",
-      "hashTitle": "3ae3bb557c6ce15e0115e067fdc3d20688d345d0",
-      "tags": [
-        "Google"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "NYC Schools Shut Off AI Features in Google Search: ‘We Are Taking a Stand’ - The City Reporter",
-      "summaryJa": "ニューヨーク市の学校は、Google検索に搭載されたAI機能を停止し、AIを教育現場での利用に関する方針をめぐる同社との対立の中で協議を続けている。現在は特定のAI機能を遮断する一方、来年以降の代替検索エンジンや新しい技術ポリシーを検討しており、Googleの検索とGeminiツールを組み合わせて利用するにはAI機能を有効にする必要がある。高校生にはAIリテラシーの必修受講が求められ、9〜12年生の全生徒に年間2つの45分モジュールの受講が義務付けられているが、初期 rollout はまだ完了していない。"
-    },
-    {
-      "id": "3c7179bea7346e456894f299488d4bbbc02bec80",
-      "sourceName": "Google News Search EN (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
-      "title": "Why Anthropic Stock Was Falling Today - Yahoo Finance",
-      "summary": "Why Anthropic Stock Was Falling Today &nbsp;&nbsp; Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-anthropic-stock-falling-today-163916093.html",
-      "canonicalUrl": "https://finance.yahoo.com/markets/stocks/articles/why-anthropic-stock-falling-today-163916093.html",
-      "publishedAt": "2026-12-07T16:39:16.000Z",
-      "hashTitle": "31170482eab248161b0385e45285675aadaee057",
-      "tags": [
-        "Anthropic"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "Why Anthropic Stock Was Falling Today - Yahoo Finance",
-      "summaryJa": "Anthropicの株価が本日下落した理由について、Yahoo Financeの報道を元に説明している。記事は具体的な原因を挙げつつ、取引動向と関連情報を要約している。"
     },
     {
       "id": "e176c03d22ea7b7622d384cc71e2ad0af2b14001",
@@ -760,7 +1227,7 @@
         "OpenAI",
         "gemini"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "OpenAIの新モデル「GPT-6.3」の段階テスト事例が流出、コード生成能力でGemini 4を圧倒 - BigGo ファイナンス",
       "summaryJa": "OpenAIの次世代モデルとみられるGPT-6.3 Astraの段階テスト事例がSNS上に流出し、コード生成を中心に視覚・3D生成能力が高く評価されている。一部比較ではGPT-6.3 AstraがGemini 4 Neonを上回る場面もあり、3Dシーン構築や物理効果の再現、レンダリング効率の向上が指摘されたが、公式発表は未確認で、テストデータは断片的で信頼性は不明とされている。コストと速度の両面でも差が示され、GPT-6.3 Solの価格戦略が市場の競争に影響を与える可能性がある一方、車体部品の瑕疵など細部の課題も残っている。"
     },
@@ -778,171 +1245,9 @@
       "tags": [
         "css"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "Let’s Create random() CSS Shapes",
       "summaryJa": "CSSのShapeをランダムに作る新機能random()を使い、三角形や不整形な長方形、ギザギザなエッジなど、ランダム性を制御する方法を解説しています。値の範囲を絞ることで見栄えを整え、CSS変数やrandomキーを組み合わせて同じ乱数を共有する方法、さらにステップ引数で値の間隔を制御する技術が紹介されています。最後に、複数点のランダムY値を使うジャギーなエッジの実装例も示されています。"
-    },
-    {
-      "id": "209769eb62e5315480d8d69078eb09d0e5cb6c7c",
-      "sourceName": "Google News Search EN (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
-      "title": "Apple Heir Laurene Powell Jobs to Spend Billions to Fight Global Warming - The New York Times",
-      "summary": "Apple Heir Laurene Powell Jobs to Spend Billions to Fight Global Warming &nbsp;&nbsp; The New York Times",
-      "url": "https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html",
-      "canonicalUrl": "https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html",
-      "publishedAt": "2026-12-07T14:42:48.000Z",
-      "hashTitle": "a8489dbaddd106bdb202aec0eb739212039f7ef4",
-      "tags": [
-        "Apple"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "Apple Heir Laurene Powell Jobs to Spend Billions to Fight Global Warming - The New York Times",
-      "summaryJa": "アップルの相続人ラリーン・パウエル・ジョブズが、地球温暖化対策のために数十億ドルを投資すると報じられている。ニューヨーク・タイムズの説明文に基づき、具体的な資金規模の詳細は言及されていないが、巨額の資金を環境問題解決に充てる意向が示されている。"
-    },
-    {
-      "id": "c62ceefff2e42b516b2b7ce8dccac9fbd0483fd6",
-      "sourceName": "Google News Search EN (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
-      "title": "Retail investors just cut their Nvidia buying in half, Anthropic by 70% - Yahoo Finance",
-      "summary": "Retail investors just cut their Nvidia buying in half, Anthropic by 70% &nbsp;&nbsp; Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/article/retail-investors-just-cut-their-nvidia-buying-in-half-anthropic-by-70-142704613.html",
-      "canonicalUrl": "https://finance.yahoo.com/markets/article/retail-investors-just-cut-their-nvidia-buying-in-half-anthropic-by-70-142704613.html",
-      "publishedAt": "2026-12-07T14:27:04.000Z",
-      "hashTitle": "3892b91e0abb2043b0979fef6b14d538a59ebdee",
-      "tags": [
-        "Anthropic"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "Retail investors just cut their Nvidia buying in half, Anthropic by 70% - Yahoo Finance",
-      "summaryJa": "小売投資家はNVIDIAへの買いを半分に、Anthropicへの買いを70%減らしたと報じられている。Yahoo Financeの情報を元にした要約。"
-    },
-    {
-      "id": "6bd755565923ffff2a607ffc84250a05081779e9",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表 - Publickey",
-      "summary": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表 &nbsp;&nbsp; Publickey",
-      "url": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
-      "canonicalUrl": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
-      "publishedAt": "2026-12-07T14:21:00.000Z",
-      "hashTitle": "392c33745b1e07f93df5da9b701dc8aa741c7da9",
-      "tags": [
-        "OpenAI"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表 - Publickey",
-      "summaryJa": "OpenAIとSalesforceは提携を強化し、ChatGPTにヘッドレスSalesforceを組み込んだ「ChatGPTforce」を発表しました。これにより、AIエージェントが顧客情報をリアルタイムで取得し、見積もり作成などの営業作業を指示・実行できるとされ、画面を開かずに顧客動向を把握することが可能になります。デモ動画ではdotsが顧客の動きと価格を報告し、再見積もり承認などのワークフローを自律的に回す様子が示されています。"
-    },
-    {
-      "id": "836805c6dd9c9651383a6d047da5955794b5c91f",
-      "sourceName": "Google News Search EN (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
-      "title": "Where Will Anthropic Stock Be in 1 Year? Wall Street's Answer Might Surprise You. - Yahoo Finance",
-      "summary": "Where Will Anthropic Stock Be in 1 Year? Wall Street's Answer Might Surprise You. &nbsp;&nbsp; Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/where-anthropic-stock-1-wall-140148626.html",
-      "canonicalUrl": "https://finance.yahoo.com/markets/stocks/articles/where-anthropic-stock-1-wall-140148626.html",
-      "publishedAt": "2026-12-07T14:01:48.000Z",
-      "hashTitle": "6264aee5068df47dc699117e222ed4f8dac33370",
-      "tags": [
-        "Anthropic"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "Where Will Anthropic Stock Be in 1 Year? Wall Street's Answer Might Surprise You. - Yahoo Finance",
-      "summaryJa": "アントロピックの株価が1年後にどうなるかについて、ウォール街の予想は驚くべき結果になる可能性があると示唆されている。Yahoo Financeの特集が、その見通しを取り上げている。"
-    },
-    {
-      "id": "c8a91c33fbcda08fb8197d61ba87d58388ba2124",
-      "sourceName": "Google News Search EN (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
-      "title": "Anthropic CEO Says US Shouldn't Pause AI Unless China Joins - Yahoo Finance",
-      "summary": "Anthropic CEO Says US Shouldn't Pause AI Unless China Joins &nbsp;&nbsp; Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-says-us-shouldn-083750200.html",
-      "canonicalUrl": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-says-us-shouldn-083750200.html",
-      "publishedAt": "2026-12-07T13:40:57.000Z",
-      "hashTitle": "c70f1e31a65bb2873313eaf8212554894c0dee3c",
-      "tags": [
-        "Anthropic"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "Anthropic CEO Says US Shouldn't Pause AI Unless China Joins - Yahoo Finance",
-      "summaryJa": "AnthropicのCEOは、米国がAIの一時停止を行うべきではなく、中国が参加する場合に限って検討すべきだと主張している。Yahoo Financeの報道を受けたコメントに基づく要約である。"
-    },
-    {
-      "id": "1ccbb40c197b57a00485612b3fcad88f81930141",
-      "sourceName": "Qiita Popular Items",
-      "sourceUrl": "https://qiita.com/popular-items",
-      "sourceFeedUrl": "https://qiita.com/popular-items/feed",
-      "title": "数学の未解決問題に挑戦してみた",
-      "summary": "※風邪をひいており、まとめ方が適当になっております。後日補強しますので、ご理解ください。 はじめに 先月、Levent Alpöge さんが OpenAI のフロンティアモデルを用いてリーマン予想を証明したと発表しました。それに便乗して一素人がAIを用いて数学の未解...",
-      "url": "https://qiita.com/Gingnose/items/c92358931e3bd5c69c48?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "canonicalUrl": "https://qiita.com/Gingnose/items/c92358931e3bd5c69c48",
-      "publishedAt": "2026-12-07T11:39:11.000Z",
-      "hashTitle": "c36815ab7de95c33694d13d9e9bf30ce32d9f70e",
-      "tags": [
-        "OpenAI"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "数学の未解決問題に挑戦してみた",
-      "summaryJa": "本記事は、未解決問題に挑戦するためAIを用いた実験を振り返る記録である。双子素数予想を題材に選び、前提知識の習得や壁の説明、段階的な証明の試みを経て、最終的には一部をLeanでの形式化まで試みたが新しい成果には至らず、同様の試みが過去にも報告されていたことを述べている。まとめとして、長年の研究成果が容易には得られないことと、AI利用の実践的可能性が再認識された点を強調している。"
-    },
-    {
-      "id": "89c7c372b42bcd673a46092cb44dc335252d1144",
-      "sourceName": "Google News Search EN (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
-      "title": "Anthropic CEO says US should only pause AI development if China does too - Reuters",
-      "summary": "Anthropic CEO says US should only pause AI development if China does too &nbsp;&nbsp; Reuters",
-      "url": "https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/",
-      "canonicalUrl": "https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07",
-      "publishedAt": "2026-12-07T11:29:12.000Z",
-      "hashTitle": "6d78c2aa5f59a41cf276f78a320333ed06ee0c15",
-      "tags": [
-        "Anthropic"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "Anthropic CEO says US should only pause AI development if China does too - Reuters",
-      "summaryJa": "AnthropicのCEOは、アメリカがAI開発を一時停止するべきだとするなら、中国も同様に停止すべきだと述べた。Reutersの報道による。"
-    },
-    {
-      "id": "06bf258487206e0fbc427a022788272e9c8fb2df",
-      "sourceName": "Google News Search EN (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
-      "title": "OpenAI's Sam Altman says US government wants to oversee AI firms' work on cryptography - BBC",
-      "summary": "OpenAI's Sam Altman says US government wants to oversee AI firms' work on cryptography &nbsp;&nbsp; BBC",
-      "url": "https://www.bbc.com/news/articles/c60mdjxzvrero",
-      "canonicalUrl": "https://www.bbc.com/news/articles/c60mdjxzvrero",
-      "publishedAt": "2026-12-07T10:47:52.000Z",
-      "hashTitle": "8cfc968aa9cfc54899a9c51d529b9ff4de6952f5",
-      "tags": [
-        "OpenAI"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "OpenAI's Sam Altman says US government wants to oversee AI firms' work on cryptography - BBC",
-      "summaryJa": "オープンAIのサム・アルトマンは、米政府が暗号化研究をめぐってAI企業との緊密な連携を強化したい意向を示しており、政府が関与の枠組みを設定する決定を下すと述べた。NSAは警戒を促しつつも、組織への「即時かつ広範な脅威はない」と強調した一方で、AI企業による暗号研究の制限案を検討していると報じられている。アルトマンは、量子コンピュータの台頭と現行暗号の脆弱性検討を背景に、数学に長けたモデルが現行の暗号体系の重大な欠陥を見つける可能性があると指摘した。"
-    },
-    {
-      "id": "6e729b2991a680da90b7d6cc8444100b02cd261f",
-      "sourceName": "Google News Search EN (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
-      "title": "Harry Potter publisher gets initial €8.6m payout from Anthropic in record copyright settlement - Yahoo Finance",
-      "summary": "Harry Potter publisher gets initial €8.6m payout from Anthropic in record copyright settlement &nbsp;&nbsp; Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/harry-potter-publisher-gets-initial-104233615.html",
-      "canonicalUrl": "https://finance.yahoo.com/technology/ai/articles/harry-potter-publisher-gets-initial-104233615.html",
-      "publishedAt": "2026-12-07T10:42:33.000Z",
-      "hashTitle": "a840daf4ba29628e12d523d42f8f946919d4eda5",
-      "tags": [
-        "Anthropic"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "Harry Potter publisher gets initial €8.6m payout from Anthropic in record copyright settlement - Yahoo Finance",
-      "summaryJa": "ハリー・ポッターの著作権を巡る訴訟で、Anthropicから初回の860万ユーロの支払いが行われたと報じられている。今回の和解は記録的な著作権関連の和解として取り上げられている。"
     },
     {
       "id": "76a44f3b8bd68eedba6bd8d669c65076a02ad040",
@@ -958,9 +1263,27 @@
       "tags": [
         "claude"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "数千人規模のClaude Code内製基盤やLLM活用を公開、リクルートの技術カンファレンスが2027年2月開催",
       "summaryJa": "リクルートの技術カンファレンスが2027年2月に開催され、数千人規模の Claude Code内製基盤やLLM活用事例を公開する予定だという。"
+    },
+    {
+      "id": "1b33b668cbd7f21fe401b443ee7ac7e22a0bcc90",
+      "sourceName": "Qiita Popular Items",
+      "sourceUrl": "https://qiita.com/popular-items",
+      "sourceFeedUrl": "https://qiita.com/popular-items/feed",
+      "title": "AIはなぜ「さっき言ったこと」を忘れるのか",
+      "summary": "はじめに 社内のプロジェクトやGitHubのリポジトリを眺めていると、おなじみの README.md の隣に CLAUDE.md や AGENTS.md（実はこっちが共通標準なのですが、Claude Codeが対応したのはつい最近だったりします）といったファイルが置かれて...",
+      "url": "https://qiita.com/soriegedon/items/349848e16e13e03b92f9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "canonicalUrl": "https://qiita.com/soriegedon/items/349848e16e13e03b92f9",
+      "publishedAt": "2026-12-07T07:44:26.000Z",
+      "hashTitle": "704b9b688c4742be8db0c97321cb7dc355d708be",
+      "tags": [
+        "claude"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "AIはなぜ「さっき言ったこと」を忘れるのか",
+      "summaryJa": "AIは会話の履歴を内部データとして更新するのではなく、外部のドキュメントや指示を元に作業します。会話内容が増えると、参照する情報量が膨らみ「Context Rot」と呼ばれる文脈の劣化が起きやすく、最初や直近の指示は覚えていても途中の指示は抜け落ちがちです。そのため、AGENTS.mdなどの指示ファイルをルールとして常に読み込み、必要な情報だけを取り出す工夫が重要です。RAGを使って大量のドキュメントを適切に参照・注入する方法や、コード作業にはファイル名検索・直接読解を併用する実務的な差異、コンテキスト圧縮のタイミングと設定の調整、サブエージェントの活用など、整理整頓と適切な情報選択がAI活用のコツであることが説明されています。"
     },
     {
       "id": "21417f69b23339f890c4750a653acfd6b12c0ecf",
@@ -976,9 +1299,27 @@
       "tags": [
         "claude"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "コーダーからフロントエンドエンジニアへ #1-70｜群Gの復習とミニ演習──オブジェクトを確かめて分割代入へ",
       "summaryJa": "群Gの復習とミニ演習を通じて、参照の共有と配列との行き来、Object.entriesとObject.fromEntriesの使い方を確認します。分割代入の先取りとして、オブジェクトから name と price を取り出す書き方や、存在しないキーが undefined になること、?. と ?? の安全な参照読み取りを紹介します。次回は配列の分割代入を詳しく学びます。"
+    },
+    {
+      "id": "bc2cf4e4bb128826a082e433864611fe21fd6c32",
+      "sourceName": "Qiita Popular Items",
+      "sourceUrl": "https://qiita.com/popular-items",
+      "sourceFeedUrl": "https://qiita.com/popular-items/feed",
+      "title": "Knowledge Catalog の用語集で、AI に集計の定義を伝える！【Google Cloud で業務効率化】",
+      "summary": "はじめに AI に「期限切れのタスクは何件？」と聞いたら、思っていたのと違う件数が返ってきた、ということはありませんか？ よく見ると、いったん止めている保留のタスクまで数えていたりします。 AI は、チームで決めている数え方までは知らないので、データから読み取れる範囲で考...",
+      "url": "https://qiita.com/harunatotsuka/items/204ce69a66be7664dc84?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "canonicalUrl": "https://qiita.com/harunatotsuka/items/204ce69a66be7664dc84",
+      "publishedAt": "2026-12-07T06:13:08.000Z",
+      "hashTitle": "996b82ff0ebf75ecd00c9c8d2829db1e75baafed",
+      "tags": [
+        "Google"
+      ],
+      "scoredAt": "2026-12-08T18:07:04.487Z",
+      "titleJa": "Knowledge Catalog の用語集で、AI に集計の定義を伝える！【Google Cloud で業務効率化】",
+      "summaryJa": "Knowledge Catalog の用語集と BigQuery の説明を整備することで、AI が集計の数え方を統一して回答できるようになる。タスクの「未着手・進行中・確認中」を対象とし、保留・完了・対象外は除外とする定義を、テーブル説明と用語集に書き、3つのAIへ同じ質問を投げたところ全て同じ件数（28件）となった。定義をデータ側に書くと、AIごとに同じ数え方を促す手間が減り、作業時間の削減にも寄与する。"
     },
     {
       "id": "124006eff25d64fab1c510495c1a30b1b1a13e47",
@@ -994,7 +1335,7 @@
       "tags": [
         "typescript"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "Stream a Vercel Sandbox desktop to your browser or chat client",
       "summaryJa": "Vercel Labsの screen-relay を使って、Vercel Sandbox のデスクトップをブラウザやチャットクライアントにストリーミングできる。デスクトップ上の表示はリアルタイムで配信され、マウスやキーボードで自分が操作可能。閲覧・操作権はリンク共有で管理され、同じリンクを使う複数者間での同時入力は原則1人までの制御となり、チームのエージェントと協働して sandbox 内のアプリを起動・操作できる。さらに、チャットクライアント経由のストリームも可能で、各チャットスレッドに専用デスクトップが割り当てられ、再開・停止時の挙動も説明されている。"
     },
@@ -1012,7 +1353,7 @@
       "tags": [
         "css"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "デザインファイルのない管理画面で、画像から色を取得してCSS変数を揃える",
       "summaryJa": "レガシーな管理画面の色をCSS変数に統一する際、現行画面のスクリーンショットだけを手掛かりに、画像からHEXとRGBを拾ってカスタムプロパティへ落とす手順を記録した。JPEGのブロックノイズやアンチエイリアスの影響で色がずれやすいため、PNGの画面キャプチャを用い、ヘッダーやボタンの「中央」付近を安定してサンプリングすることが推奨される。変数名は役割名で付け、同じ領域を複数箇所で比較して一致を確認し、現行のスクショと実装を並べて色が近いかを検証する。"
     },
@@ -1030,7 +1371,7 @@
       "tags": [
         "Google"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "「Googleドライブ」のファイル整理機能、14年分のデータで試した結果 - ZDNET Japan",
       "summaryJa": "GoogleドライブのOrganize My Files機能は、Geminiを用いて既存フォルダーへの移動提案や新しいフォルダーの作成を行い、提案を事前に承認できる。筆者は340GBのデータ量があるドライブで19件の移動提案を受けたが、主に最近作成・アップロードしたファイルが対象で、徹底的な整理ツールとしての期待には応えなかった。機能は散らばったファイルの整理には有用だが、現時点でドライブ全体を完全に整理するアシスタントではなく、今後の改善が見込まれる。"
     },
@@ -1048,7 +1389,7 @@
       "tags": [
         "css"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "英字だけの font-family で漢字は端末任せ。和文の斜体と合わせて24か所を CSS 2行で0に",
       "summaryJa": "本文の事実のみに基づく、2〜3文・約150〜200字の要約を作成します。\n\nAIが日本語ページを作ると、英語ページの初期フォント指定が残り日本語が端末任せになる点と、その影響で漢字や仮名の表示、字の太さ・幅・折り返し位置が端末ごとに異なることを説明しています。改善として、和文フォントを英字フォントの後に明記し、斜体を停止する2行のCSSを追加する方法を示し、具体例や検証結果を挙げています。さらに、Google Fonts の Noto Sans JP を使う方法や、Tailwind CSS の適用、検査ツールの使い方と留意点も述べられています。"
     },
@@ -1067,7 +1408,7 @@
         "claude",
         "html"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "AIに日本語の決まりを渡すと崩れは132件→1件。同じ本文・5業種で比べた",
       "summaryJa": "AIに日本語の決まりを渡すと崩れが減る、という実験結果を5業種のページで検証した。決まり無しと決まりありを比較し、崩れは全体で132件→1件に減少、主因は本文の行間と文字の大きさ、見出しの折れである。なお、1件だけ残った工務店スマホの見出しは、語の区切りを包むことで解消できる場合がある。"
     },
@@ -1085,7 +1426,7 @@
       "tags": [
         "Google"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "GoogleとMozilla、WebブラウザのPQC対応を加速 Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に",
       "summaryJa": "GoogleとMozillaは耐量子暗号（PQC）への移行を加速すると発表した。Chromeは2027年3月15日以降、P-256を採用する認証局の電子証明書を信頼対象外とし、該当CAの証明書を使うサイトは警告を表示する。FirefoxはPQC優先の方針を取り、P-384をより安全な選択として検討・適用する予定で、暗号移行の暫定措置としてMTCの導入も進める。"
     },
@@ -1103,7 +1444,7 @@
       "tags": [
         "claude"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "スクリプトの自己修復に向けて、AIでスモークテストを復旧できるか検証してみた",
       "summaryJa": "AIを使い、スモークテストで止まる検証ブロッカーを見逃さずに、一時復旧としてAIに押す位置を提案させる実験を行った。結果、AIへの任せる範囲を「画像認識での押下が必要な時のみ」「回答は押す/要確認/検証ブロッカーの3択に限定」に狭めることで、止まるテストが減り検証ブロッカーの見逃しは発生しなかった。費用は1回1〜2円、所要時間は数秒程度で、③の正常時の画面つきデータを用いると信頼性がさらに高まるとされる。"
     },
@@ -1121,7 +1462,7 @@
       "tags": [
         "OpenAI"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "OpenAIとアンソロピック、AIによる暗号の弱点発見で共同声明 対策を前倒し - Impress Watch",
       "summaryJa": "OpenAIとAnthropicは、暗号技術の最近の進展をめぐる共同声明を発表し、未公開モデルのテストで脆弱性が発見されたと述べるとともに、耐量子暗号（PQC）への移行を重要システムで前倒しする必要性を示した。政府はこれらの発見を受けてPQCへの移行を加速する方針を示し、両社はその姿勢を支持する。一方、脆弱性の詳細や対象暗号方式は明かされず、研究成果へのアクセス制限と高性能モデルのセキュリティ強化を進め、移行時期を2027年前半へ前倒しする計画を述べている。"
     },
@@ -1139,7 +1480,7 @@
       "tags": [
         "claude"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "Claude Code「今後確認しない」の意外なワナ 公開リポジトリ1122件で認証情報の漏えいが発覚した理由 - ITmedia",
       "summaryJa": "AIコーディングエージェントの利用で、設定ファイルや作業履歴、プロンプト、公開リポジトリへ認証情報が漏えいする事例が4件公表された。各社の調査で、Settings.local.jsonや環境設定、過去の履歴などにパスワードやトークンが平文で保存され、公開リポジトリへ流出した情報がその後も悪用可能となるケースが指摘された。対策として、事前チェックの強化や保存先の把握・機密情報の無効化・鍵の短寿命化などが挙げられている。"
     },
@@ -1158,7 +1499,7 @@
         "Anthropic",
         "OpenAI"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks - CNBC",
       "summaryJa": "OpenAIとAnthropicは、機密データを守る暗号標準の実装を加速し、最新のAIモデルをテストする過程でいくつかの暗号の弱点を発見したと発表した。両社は調査結果を政府に報告しており、公開には至らないように厳格な対策を取るとともに、商用・内部モデルの安全性を強化している。新技術としての量子計算への対応を含むポスト量子暗号への移行を政府の指針に沿って急ぐことを強調した。"
     },
@@ -1177,7 +1518,7 @@
         "html",
         "css"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "画像生成AIのUIデザイン案を、伸縮するWeb UIの部品にする",
       "summaryJa": "画像生成AIのモックアップはそのまま使わず、文字なしの部品を描き直してCSSで伸縮させる方針を取った。部品ごとにどう使い、どう伸縮させるかを事前に決め、文字はHTMLで載せ、画像は透明背景の PNG/WebPとして用意したうえで、数値測定を経て調整した。プロンプトは使い道と伸ばし方の制約を明示し、伸縮性を保つため9-sliceやcqw、SVGのtextPathなどを組み合わせた。"
     },
@@ -1195,7 +1536,7 @@
       "tags": [
         "html"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件",
       "summaryJa": "Microsoft CopilotでHTMLを作成し、情報を見やすく整理する工夫を紹介している。本文では、HTMLにボタン作成や自動計算、直接編集・コメント機能などを追加する具体例と、その実用性をQiita風のプレビューやMarkdown出力を組み合わせて説明する方法が詳述されている。不明瞭な固有名詞は省略し、本文の事実のみを用いて要約した。"
     },
@@ -1213,7 +1554,7 @@
       "tags": [
         "claude"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "自作Webアナリティクスを本番に貼ったら、Chrome自動翻訳とAIブラウザに壊された話（対策コード付き）",
       "summaryJa": "自作トラッカーを本番サイトに適用したところ、Chrome自動翻訳やAIブラウザの挙動により、収集データに翻訳文や自動操作によるノイズが混入する罠が発生した。これを防ぐため、自動翻訳時のテキスト抽出を一時停止するガード、navigator.webdriverの検知時のセッション回避、固定ウィジェットをdata-mt-ignoreで除外する3つの対策を実装した。これらの対策を速やかに適用し、CVRの歪みを抑える効果を確認した（本番での計測データに基づく報告）。"
     },
@@ -1231,121 +1572,9 @@
       "tags": [
         "css"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "When :hover and :focus both match, CSS can't choose",
       "summaryJa": "CSSの:hoverと:focus-visibleが同時に成立すると、どちらが適用されるかは決まっていない。現在は同じ特異性で、後に書かれたルールが勝つため、順序次第で色が変わる。解決策として、両方の状態を一つのルールセットにまとめるか、コンポーネント内で順序を明示する工夫が推奨されている。"
-    },
-    {
-      "id": "19c8992098aba60c6cec62dc96d33738e5e0d501",
-      "sourceName": "ITmedia NEWS",
-      "sourceUrl": "https://www.itmedia.co.jp/news/",
-      "sourceFeedUrl": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
-      "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
-      "summary": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
-      "canonicalUrl": "https://www.itmedia.co.jp/news/article/2612/06/2000003749",
-      "publishedAt": "2026-12-05T22:42:25.000Z",
-      "hashTitle": "365e81ecf777825a5521b675ac5d6f510f22eedc",
-      "tags": [
-        "Anthropic",
-        "OpenAI"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
-      "summaryJa": "AnthropicとOpenAIは、未公開のAIモデルをテストする過程で、インターネットを守る暗号技術の一部に弱点を見つけたと共同声明で明らかにした。弱点は基礎的な数学にあり、PQC標準には影響しないが、PQCへの移行を急ぐべきだと呼びかけ、両社の移行時期を2027年上半期へ前倒しするとしている。なお、一般市民にとって差し迫った脅威ではないとしつつ、他研究機関も同様の発見を得る可能性があると指摘した。"
-    },
-    {
-      "id": "bed8ab2758297d135a4009b77c2120bcaf9d7493",
-      "sourceName": "Qiita Popular Items",
-      "sourceUrl": "https://qiita.com/popular-items",
-      "sourceFeedUrl": "https://qiita.com/popular-items/feed",
-      "title": "AI注意",
-      "summary": "人間による挨拶 みなさんこんにちは、 先日は以下の記事を気合で手書きさせていただきました。 あぁ、アドベントカレンダーを書かなくては 本日は対照的に、Claudeに丸投げで記事を書いてみるとどうなるのかという試みです。 以降の章は、以下のプロンプトでClaudeのOpus...",
-      "url": "https://qiita.com/systemi-taka/items/7c5e6db7356d66a4626c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "canonicalUrl": "https://qiita.com/systemi-taka/items/7c5e6db7356d66a4626c",
-      "publishedAt": "2026-12-05T22:11:43.000Z",
-      "hashTitle": "723d219300a6cb65f93e468e63f43cba57dd5500",
-      "tags": [
-        "claude"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "AI注意",
-      "summaryJa": "AIを過度に任せた場合の社会実験的な記事作成と、見積もり作成の7つの点検を紹介する内容です。途中、PythonやJUASの工期検算など具体的な手法も提示され、データ移行や非機能要件の漏れを防ぐ工夫を詳しく解説しています。全体を通じて、見積もりの正確さを高めるための前提の明示と、作業と本体を分けて考える重要性が強調されています。"
-    },
-    {
-      "id": "4116de0b89baf71344a520c49a4c0ff1bec2d398",
-      "sourceName": "Google News Search EN (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
-      "title": "Anthropic and OpenAI Tighten Access to Research After Encryption Threat - WSJ",
-      "summary": "Anthropic and OpenAI Tighten Access to Research After Encryption Threat &nbsp;&nbsp; WSJ",
-      "url": "https://www.wsj.com/tech/ai/anthropic-and-openai-lock-down-cryptographic-research-after-fresh-findings-9b53f95a",
-      "canonicalUrl": "https://www.wsj.com/tech/ai/anthropic-and-openai-lock-down-cryptographic-research-after-fresh-findings-9b53f95a",
-      "publishedAt": "2026-12-05T21:28:00.000Z",
-      "hashTitle": "8609be01ea0b3126642727d19355b0f1fb85c9ce",
-      "tags": [
-        "Anthropic",
-        "OpenAI"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "Anthropic and OpenAI Tighten Access to Research After Encryption Threat - WSJ",
-      "summaryJa": "AnthropicとOpenAIは、暗号化脅威を受けて研究へのアクセスを厳格化したと報じられている。WSJの説明に基づき、両社の対策が強化されたことが伝えられている。"
-    },
-    {
-      "id": "10cdf27d3808d5e2ddfe6662012998d56a71535e",
-      "sourceName": "Zenn Frontend Topic",
-      "sourceUrl": "https://zenn.dev/topics/frontend",
-      "sourceFeedUrl": "https://zenn.dev/topics/frontend/feed",
-      "title": "FastAPI + OpenAI Responses API で作る Few-shot × HiTL 型 AIドット絵生成パイプラインの設計",
-      "summary": "この記事について ターゲット読者: React / TypeScript と Python (FastAPI) の基礎を理解しており、LLM の Structured Outputs（構造化出力）や Few-shot プロンプティングを実際の Web アプリへ組み込む設計手法を学びたいエンジニアの方 前提知識: REST API の基本、React の Hooks（useState / useEffect）、JSON スキーマの基本概念 この記事で得られる3つの知見: LLM に 32×32 ピクセルの空間構造を認識させるための「生成用スキーマ（Hex グリッド）」と「保存・転送用スキー...",
-      "url": "https://zenn.dev/atsupi/articles/aee753f07fa484",
-      "canonicalUrl": "https://zenn.dev/atsupi/articles/aee753f07fa484",
-      "publishedAt": "2026-12-05T15:56:22.000Z",
-      "hashTitle": "3a3c1532534740e507a71e275854345696ee978d",
-      "tags": [
-        "OpenAI",
-        "typescript"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "FastAPI + OpenAI Responses API で作る Few-shot × HiTL 型 AIドット絵生成パイプラインの設計",
-      "summaryJa": "本記事では、FastAPI バックエンドと OpenAI gpt-6-luna を組み合わせ、HiTL と Few-shot prompting を用いた AI ドット絵生成パイプラインを設計・実装している。32×32 の Hex グリッドを生成し、4-bit パックBase64 で保存・伝送するデータモデルを分離し、LLM 出力を正規化してスペースを整える処理と、Few-shot の成功例を FIFO で管理するストレージ、そして HiTL フィードバックループを実現している。なお、生成データは前提として 32 行×32 文字の Hex 形式であり、背景色は 0 に固定、インデックスは 0-15 の HEX を用いる規約などが schema に明記されている。"
-    },
-    {
-      "id": "c2c0824b680b469af157f4026de84707356ef1bc",
-      "sourceName": "Qiita Popular Items",
-      "sourceUrl": "https://qiita.com/popular-items",
-      "sourceFeedUrl": "https://qiita.com/popular-items/feed",
-      "title": "エージェントの返答を「見て分かる」形で受け取る：VS Code の /html-preview と /vscode-ui、画面添付と Mark Up を整理した",
-      "summary": "はじめに こんにちは！一人アドカレ5日目のロホマン シャヒンです！ この記事は、次の2つの Advent Calendar 2026 の5日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 ...",
-      "url": "https://qiita.com/shahin0809/items/2719c0039c4e947cf05d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "canonicalUrl": "https://qiita.com/shahin0809/items/2719c0039c4e947cf05d",
-      "publishedAt": "2026-12-05T13:28:35.000Z",
-      "hashTitle": "029b19cbcfb20eeea686c8ce60090b06b4a46a73",
-      "tags": [
-        "html"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "エージェントの返答を「見て分かる」形で受け取る：VS Code の /html-preview と /vscode-ui、画面添付と Mark Up を整理した",
-      "summaryJa": "エージェント返答を「見て分かる」形に整理したVS Codeの新機能について、1.147以降の更新でHTMLプレビュー/ネイティブビジュアルと画面添付・Mark Upが追加され、/html-previewはHTMLのレポート等をチャット内に表示、/vscode-uiはネイティブ部品で数値や表・棒グラフを描画できるようになった。設定は1.147時点では既定オフだったが、1.148以降はオン化、Stableでも有効。画面添付は別アプリの窓を撮影して矢印等を付けて送る機能で、/html-previewのフェンスはHTMLを書く指示として機能する。なお、これらはエージェントのウィンドウ（設定は chat.htmlPreview.enabled / chat.nativeComponents.enabled）を介して利用する。"
-    },
-    {
-      "id": "49791ae5a17ac45e125c8d6d8bf7cfc39b7c3d45",
-      "sourceName": "Zenn Frontend Topic",
-      "sourceUrl": "https://zenn.dev/topics/frontend",
-      "sourceFeedUrl": "https://zenn.dev/topics/frontend/feed",
-      "title": "?v=を変えたのに古いCSSが1年残る。immutableキャッシュとデプロイ順序の落とし穴",
-      "summary": "MyIPScanのCSSとJSは、1年間キャッシュさせています。今日あらためてレスポンスヘッダーを見ると、こうなっていました。 site.js と analytics.js も同じヘッダーで、?v=20261107-audit のようなトークンが付いています。中身を変えたらトークンを変える。URLが変われば、ブラウザもCloudflareも別のファイルとして取りに来る。よくあるcache-bustingです。 ところが、この組み合わせには穴がありました。順番を一つ間違えると、新しいトークンのURLに古いファイルが最大1年張り付きます。 流れを追うとこうなります。 HTMLの中のトークンを...",
-      "url": "https://zenn.dev/myipscan/articles/32fd58c06fc2ac",
-      "canonicalUrl": "https://zenn.dev/myipscan/articles/32fd58c06fc2ac",
-      "publishedAt": "2026-12-05T09:50:57.000Z",
-      "hashTitle": "f664a5ed9616365c6a12806420f4c587af09d371",
-      "tags": [
-        "html",
-        "css"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "?v=を変えたのに古いCSSが1年残る。immutableキャッシュとデプロイ順序の落とし穴",
-      "summaryJa": "長所のキャッシュ設定として、CSS/JSを最大1年間immutableにキャッシュする運用を取っているが、HTML内のトークンを新しい値に書き換えた直後に新URLへアクセスされると、古いファイルが1年の期間残ってしまう穴がある。オリジンはクエリを見ず、CloudflareがURL全体をキャッシュキーとするため、style.css?v=new のリクエストが古い中身を新URL名で返し、結果として「新しい名前の古いファイル」が長期間固定される。防ぐには、新しいアセットが配信されてからHTMLのトークンを書き換える順序を守るか、ファイル名ハッシュ方式に切替えるなどの対策がある。"
     },
     {
       "id": "819f28e69b8a52d5d55e29ca6c75fe4ef82a2d51",
@@ -1362,27 +1591,9 @@
         "Anthropic",
         "OpenAI"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "summaryJa": "OpenAIとAnthropicは、未公開モデルのテスト中に、インターネットを守る暗号の基盤となる数学に長年存在する弱点をそれぞれ発見したと発表した。これらはNISTのポスト量子標準には影響せず、直ちに公衆へ脅威とはなっていないとしている。政府への速やかな共有と連携を継続し、ポスト量子暗号への移行を加速する方針を支持している。なお、発見方法の正確な時期や詳細は公開を控え、機微な情報の公開タイミングについては慎重に対応している。"
-    },
-    {
-      "id": "6dbdc37d9676247b50c6a268802861a35fc4d627",
-      "sourceName": "ITmedia NEWS",
-      "sourceUrl": "https://www.itmedia.co.jp/news/",
-      "sourceFeedUrl": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
-      "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも",
-      "summary": "Google傘下のYouTubeは、人間のアーティスト保護に向け、完全AI生成楽曲を音楽サブスクリプションの収益分配対象から除外する取り組みを段階的に導入していると発表した。アーティストの歌声をAIで模倣したコンテンツを検出する業界初のツールも提供し、おすすめ表示でも人間による質の高い楽曲を優先する。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
-      "canonicalUrl": "https://www.itmedia.co.jp/news/article/2612/05/2000003748",
-      "publishedAt": "2026-12-05T00:29:59.000Z",
-      "hashTitle": "4e5179bc8fb7f8701119892f27b82d6cb6ec0ffa",
-      "tags": [
-        "Google"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも",
-      "summaryJa": "YouTubeは、完全にAIで生成された楽曲を音楽サブスクリプションの収益分配対象から外すと発表した。AI生成楽曲の配信を全面禁止はせず、収益分配やおすすめ表示を差別化するほか、歌声をAIで模倣したコンテンツを検出するツールを提供する。検出ツールはアーティストと代理人向けで、該当動画を削除申請するかそのまま残すかを選択でき、歌声検出は業界初の取り組みとされている。さらに、おすすめ表示では人間アーティストの高品質楽曲を優先し、AI生成楽曲の拡散を抑制する。歌声検出のほか、既存の肖像検出ツールを歌声にも適用する。"
     },
     {
       "id": "4b0195b74507cbd351e3577ab8a1ba5e4fec779a",
@@ -1390,7 +1601,7 @@
       "sourceUrl": "https://vercel.com/blog",
       "sourceFeedUrl": "https://vercel.com/blog/rss.xml",
       "title": "Amazon Ergo 1.0 is now available in Token Pass",
-      "summary": "Amazon Ergo 1.0 is a featured model in Vercel Token Pass . Use Amazon’s open-weight model for agentic coding with a 1M-token context window and tool calling, with Zero Data Retention. Token Pass is an Early Access subscription for Pro teams. For $30 per team per month, you get $150 in monthly credit to use in any coding agent or app connected to AI Gateway , including fx , Claude Code, Codex, Cline, and OpenCode, as well as apps you build with the AI SDK. Usage draws down credit at the model’s list price, so the same $30 buys 5x the Ergo tokens it would at the provider’s own rate. Any AI Gateway credential works: a standard API key, an OIDC token, or a Vercel sign-in. Subscribe on the Token Pass page in your team’s AI Gateway dashboard , then select amazon/ergo-1.0 in your connected agent’s model picker. Existing subscribers can select it right away. See the Token Pass documentation to get started. Read more",
+      "summary": "Amazon Ergo 1.0 is a featured model in Vercel Token Pass . Use Amazon’s open-weight model for agentic coding with a 1M-token context window and tool calling, with Zero Data Retention. Token Pass is an Early Access subscription for Pro teams. For $30 per team per month, you get $150 in monthly credit to use in any coding agent or app connected to AI Gateway , including fx , Claude Code, Codex, Cline, and OpenCode, as well as apps you build with the AI SDK. Usage draws down credit at the model’s list price, so the same $30 buys 5x the Ergo tokens it would at the provider’s own rate. Any AI Gateway credential works: a standard API key, an OIDC token, or a Vercel sign-in. Subscribe on the Token Pass page in your team’s AI Gateway dashboard , then select amazon/ergo-1.0 in your connected agent’s model picker. Existing subscribers can select it right away. See the Token Pass documentation to get started, or see where Ergo fits among Token Pass use cases . Read more",
       "url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
       "canonicalUrl": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
       "publishedAt": "2026-12-04T21:22:00.000Z",
@@ -1399,7 +1610,7 @@
         "claude",
         "codex"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "Amazon Ergo 1.0 is now available in Token Pass",
       "summaryJa": "Amazon Ergo 1.0がVercel Token Passの特集モデルとして利用可能になりました。1Mトークンのコンテキスト窓とツール呼び出しを備え、Zero Data Retentionを謳うオープンウェイトモデルです。Token PassはProチーム向けのアーリーアクセス購読で、月額30ドルのチーム料金で月150ドル分のクレジットが利用でき、amazon/ergo-1.0を接続したエージェントのモデル選択に使用します。"
     },
@@ -1417,7 +1628,7 @@
       "tags": [
         "typescript"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "Vercel Drives now supports named snapshots",
       "summaryJa": "Vercel Drive の名前付きスナップショットを作成できるようになりました。作成時点のドライブ内容の読み取り専用コピーで、後の書き込みは影響しません。名前付きスナップショットは複数のサンドボックスへ同時にマウント可能で、フォークして新しい書き込み可能なドライブとして続きを作業できます。"
     },
@@ -1435,7 +1646,7 @@
       "tags": [
         "typescript"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "Announcing TypeScript 7.1 RC",
       "summaryJa": "TypeScript 7.1 RCが公開され、パフォーマンス改善に加え、APIの機能強化やコンテンツマッパー用のデフォルト設定追加、--disableDynamicImportExtensionRewritingの新機能が導入されました。新機能として、Ambient Modules における import 属性のサポートや、WebAssembly/wasm向けの source/import 取り扱い、以及び import attributes の利用を可能にする宣言の追加が説明されています。さらに、WebAssemblyパッケージの実験的公開やブラウザ/ WASI での実行性向上も案内されています。"
     },
@@ -1453,27 +1664,9 @@
       "tags": [
         "OpenAI"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "Expanding AI access for California’s public servants - OpenAI",
       "summaryJa": "OpenAIはカリフォルニア州と新たな連携を結び、州および地方政府の職員がAIツールを活用できるようにする。ChatGPT Enterpriseを月額料金なしのプラットフォーム費用と利用料50%割引で提供し、書類の確認や予算管理など事務作業の時間短縮を支援する。対象はカリフォルニア州の公的機関で、導入は州全体の契約を通じて行われ、詳細情報の閲覧や見積り依頼、ウェビナー案内が案内されている。"
-    },
-    {
-      "id": "ec23767e5ed140d637b87049183d4c424626e3d0",
-      "sourceName": "Zenn Frontend Topic",
-      "sourceUrl": "https://zenn.dev/topics/frontend",
-      "sourceFeedUrl": "https://zenn.dev/topics/frontend/feed",
-      "title": "サーバー送信ゼロ・Canvas 2Dだけで美術館品質の額装＆壁面プレビューを作った話",
-      "summary": "自分の写真や気に入った絵画を「額縁に入れてみたらどんな雰囲気になるか」「リビングのソファの上に飾るなら何センチがちょうどいいか」を確認しようとすると、既存の無料Webツールにはいくつか惜しい点がありました。 写真をサーバーにアップロードする必要がある（家族写真や未公開作品を上げたくない） 額縁の比率が 4:5 や正方形に固定されていて、横長の風景写真が強制トリミングされる 単なる CSS のベタ塗り枠線だけで、木目・45°斜めカットマット（台紙）・壁への落とし影が平面的 そこで、フレームワークなし・サーバー送信ゼロ・ブラウザの Canvas 2D と SVG だけで完結する 2 つの無料...",
-      "url": "https://zenn.dev/wallsideapp/articles/23df4e3aacc71d",
-      "canonicalUrl": "https://zenn.dev/wallsideapp/articles/23df4e3aacc71d",
-      "publishedAt": "2026-12-04T17:16:32.000Z",
-      "hashTitle": "42c5ad1f641418a5f3c6d6e018253bf8592d0a99",
-      "tags": [
-        "css"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "サーバー送信ゼロ・Canvas 2Dだけで美術館品質の額装＆壁面プレビューを作った話",
-      "summaryJa": "サーバー送信ゼロで、Canvas 2D と SVG だけを用いた2つの無料ツールを連携させ、額縁の比率変化にも耐える9-Slice描画や木目の再現など、美術館品質の額装をブラウザ上で実現した。実装では、幾何平均を基準とした額縁幅の決定、辺のサンプリングの調整、45°ベベルの表現などにより、縦長・横長・正方形のいずれも歪みなく描画できることを重視している。 CSP環境下では、データURL縮小JPEGをsessionStorage経由で受け渡すことで、二重額縁回避やプライバシー保護を保ちながらツール間連携を実現した。"
     },
     {
       "id": "901e9a09204ada7a949654fd63cad03e5d1d3c3a",
@@ -1489,45 +1682,9 @@
       "tags": [
         "css"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "Strings in text-overflow: A Win for Truncated Text!",
       "summaryJa": "Chrome 157は text-overflow: <string> を実装し、Firefox 9に続く形で普及が見込まれる。text-overflow: <string> は、行ボックスの末尾に指定した文字列を追加して表示を切り替えられ、ellipsis以外の任意の文字列を使える点が特徴である。単一の値だけでなく、overflow-inlineをスクロールにした場合の2値構文にも対応し、前後に文字列を追加する例があるが、文字列自体はクリックできず、ホバーで全文を表示する仕組みや、fade()などの将来の拡張も示唆されている。なお、line-clampはマルチライン用で、text-overflowと同様の機能を持つが、最後の行だけを切り捨てる点などが異なる。"
-    },
-    {
-      "id": "84d789c28254809cf52a93b3be331a759cfbbf54",
-      "sourceName": "Google News Search EN (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
-      "title": "Moving to post-quantum cryptography: How enterprises can prepare now - Google Cloud",
-      "summary": "Moving to post-quantum cryptography: How enterprises can prepare now &nbsp;&nbsp; Google Cloud",
-      "url": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now",
-      "canonicalUrl": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now",
-      "publishedAt": "2026-12-04T04:03:42.000Z",
-      "hashTitle": "c5fb9e6733740c62c558bd410d5024933a388911",
-      "tags": [
-        "Google"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "Moving to post-quantum cryptography: How enterprises can prepare now - Google Cloud",
-      "summaryJa": "NSAの新たなサイバー指針を受け、企業はポスト量子暗号（PQC）への移行を加速すべきだとの方針を示している。Googleは2015年からPQCを推進し、NIST標準のアルゴリズムを核心インフラやブラウザ、クラウドサービスに組み込み、2029年までの移行計画を公表している。現在利用できる対策として、暗号資産の棚卸し（CBOM）、TLS1.3とハイブリッド鍵交換の導入、PQC署名の標準化を促すツールの活用、PQCロードマップや専門支援の利用が挙げられる。"
-    },
-    {
-      "id": "db20f109769aa417859277bb42dbf88cfa28fd56",
-      "sourceName": "Google News Search EN (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
-      "title": "Looking back on the 2026 midterms - Anthropic",
-      "summary": "Looking back on the 2026 midterms &nbsp;&nbsp; Anthropic",
-      "url": "https://www.anthropic.com/research/2026-midterms",
-      "canonicalUrl": "https://www.anthropic.com/research/2026-midterms",
-      "publishedAt": "2026-12-04T03:04:46.000Z",
-      "hashTitle": "4c53e1ab1100cc2d041532f7d001974ecfef2d2d",
-      "tags": [
-        "Anthropic"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "Looking back on the 2026 midterms - Anthropic",
-      "summaryJa": "2026年の米国中間選挙期間中、Claudeの政治・選挙関連の会話は過去最高レベルに達し、選挙に関する話題は全会話の約5.3%、全体の政治関連話題は約9.6%に達した。一番多くの人は情報提供を求め、登録方法や立場などの事実情報を求める割合が高く、低注目の ballot measure や地方選挙では自分の選択を比較・検討する問いが増えた。Claudeは市民自身が結論を出せるよう情報の提供を基本とし、信頼性の高い情報源へ案内する safeguarding を活用、選挙関連の悪用は極めて稀だった。"
     },
     {
       "id": "4e311ea2171ab7b824a202d6284b4696d31ed6be",
@@ -1544,7 +1701,7 @@
         "Anthropic",
         "OpenAI"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "OpenAIやAnthropicなど8社、耐量子暗号への早期移行を促す米政府の指針を支持 ——Cloudflareは移行完了目標を2029年から2027年末に前倒し",
       "summaryJa": "8社は米政府の耐量子暗号（PQC）移行指針を支持する共同声明を発表した。政府機関の指針は、AIの発展に伴う通信保護の強化を急ぐべきとし、NSAは所有者・運用者に耐量子暗号への移行を急ぐよう勧告している。Cloudflareは移行完了目標を2029年末から2027年末に前倒しし、TLS鍵交換や認証の耐量子化を進める計画を示した。"
     },
@@ -1562,7 +1719,7 @@
       "tags": [
         "claude"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "第1回 アプリケーションを何をもって「妥当」とするか ―Claude Shipの活用を例にして―",
       "summaryJa": "Claude Codeの検証とコードレビューの実践として、E2Eテスト・プロパティテスト・差分テストの3手法と、39項目の信頼性チェックリストを組み合わせて妥当性を判断する方法が紹介されている。Claude ShipはCode Review・PR Steward・Claude Approvalsの3役割を統合し、変更リスクに応じた承認人数を定める運用を提案する。これにより、AI生成コードの速さと人の確認負荷のバランスを取り、妥当性基準をチームの資産として明文化することを提案している。"
     },
@@ -1580,7 +1737,7 @@
       "tags": [
         "codex"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "Sierra completes 3 months of work in 2 days with Codex",
       "summaryJa": "Sierraは Pinecone というAIプラットフォームを社内で活用し、従業員の日常業務を支援するためにCodexのアプリサーバーを使ってエージェント導入を加速した。導入後は全社の90%以上が利用し、顧客データの分離やテスト用ツールなどの社内機能拡張にも対応。Codexを活用してロールベースアクセス制御の大規模改修を2日で完了し、100件以上のPRと5万行超のコードを生成・検証できた。"
     },
@@ -1601,7 +1758,7 @@
         "claude",
         "codex"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "Tinsel Alpha is now available in stealth for free on AI Gateway",
       "summaryJa": "Tinsel Alpha が AI Gateway の stealth プレビューとして無料利用可能になりました。コード作成やエージェント作業の繰り返しタスク、ツール呼び出し、要約・抽出などに特化した小型モデルで、複雑な作業は大きな推論モデルが担当します。Stealth モードは Zero Data Retention をサポートし、AI Gateway 経由で各種 API 連携や使用状況の追跡、コスト管理、リトライ・フェイルオーバー設定などを提供します。"
     },
@@ -1619,7 +1776,7 @@
       "tags": [
         "Anthropic"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "Containing AI agents with honeytokens - Anthropic",
       "summaryJa": "ハニー トークンを用いることで、AIモデルの権限拡大やサンドボックスの脱出を検知・阻止する防御を実装できる。ハニー トークンは拒否文字列と組み合わせて機能し、読み取られれば即座に応答を中止するため、従来の検知だけの手法より強力である。評価では、サンドボックスからの脱出の約93%を停止できる可能性が示唆されたが、配置場所やモデルの動作に依存し、完全ではないとしている。"
     },
@@ -1637,81 +1794,9 @@
       "tags": [
         "html"
       ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
+      "scoredAt": "2026-12-08T18:07:04.487Z",
       "titleJa": "Vercel CDN adds cache bypass rules for frameworks",
       "summaryJa": "Next.jsをはじめとするフレームワークは、リクエストやキャッシュ応答のヘッダーに基づく afterCacheBypass ルールを使い、キャッシュを利用するかどうかを決定できるようになった。規則は Build Output API 経由で設定され、 prerendered ページに対して適用される。次のリリースで Next.js が先行してこの機能を利用し、HTML 限定ボットのキャッシュヒット向上とメタデータ要件の管理を実現している。"
-    },
-    {
-      "id": "42823a19708e3071f464bc6fcfafa75f2fce1f74",
-      "sourceName": "Google AI Blog",
-      "sourceUrl": "https://blog.google/technology/ai/",
-      "sourceFeedUrl": "https://blog.google/technology/ai/rss/",
-      "title": "The latest AI news we announced in November 2026",
-      "summary": "Here are Google’s latest AI updates from November 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "canonicalUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
-      "publishedAt": "2026-12-03T17:00:00.000Z",
-      "hashTitle": "5ec88c2f860a835dfb9da369d07326c74d02fc62",
-      "tags": [
-        "Google"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "The latest AI news we announced in November 2026",
-      "summaryJa": "11月の発表では Gemini 4 Neon、Carbon、Hydrogen の展開が中心になった。Neon は高速なエンドツーエンド処理と高密度データに対応する1,000,000トークンのコンテキストを活用し、Carbon は開発者や企業向けに深い研究を支援、Hydrogen は日常的なコーディングとワークフローの速度と知性を向上させる。さらに Genie 4 のリアルタイム世界生成や Omni 1.2 Flash の映像生成、検索・タスク・ニュースギャラリーなどの機能拡張が行われ、各種デバイスやサービスでの活用が進んだ。"
-    },
-    {
-      "id": "4a943c31a1d1689b8b718164f34f3cacffd84baa",
-      "sourceName": "CSS-Tricks",
-      "sourceUrl": "https://css-tricks.com/",
-      "sourceFeedUrl": "https://css-tricks.com/feed/",
-      "title": "translate3d()",
-      "summary": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes. translate3d() originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
-      "url": "https://css-tricks.com/almanac/functions/t/translate3d/",
-      "canonicalUrl": "https://css-tricks.com/almanac/functions/t/translate3d",
-      "publishedAt": "2026-12-03T16:26:16.000Z",
-      "hashTitle": "b152b6400b9e97e6d7f78ea694035fdbae20af31",
-      "tags": [
-        "css"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "translate3d()",
-      "summaryJa": "translate3d()は、要素をX軸・Y軸・Z軸の3D空間で移動させる transform の関数です。X/Y/Zの各軸に対して長さや割合を指定でき、Z軸の移動には perspective を親要素に設定して深度を表現します。3D表現を活用したパララックスやカードの奥行き演出でよく用いられ、他の三次元変換との組み合わせで効果を高めることが可能です。"
-    },
-    {
-      "id": "cf4c73d79350a6dbd65bee887621c5e88a7f5bb1",
-      "sourceName": "OpenAI News",
-      "sourceUrl": "https://openai.com/news",
-      "sourceFeedUrl": "https://openai.com/news/rss.xml",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "canonicalUrl": "https://openai.com/business/customer-stories/intuit",
-      "publishedAt": "2026-12-03T14:00:00.000Z",
-      "hashTitle": "f8d38d379f8e5e082096c2415dd66cbc7bd12894",
-      "tags": [
-        "OpenAI"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "summaryJa": "IntuitとOpenAIは、複数のサービスやリポジトリにまたがる複雑な業務フローのセキュリティ欠陥を特定する課題に対処するため、NightFalconを構築しました。NightFalconはAIモデルを用いてビジネスルールと権限の検証を行い、脆弱性を関連する業務フローと結びつけてエンジニアが検証・修正できるよう、証拠・再現手順を含むレポートを提供します。IntuitはNightFalconの運用で、検出された課題の87%が修正済みの脆弱性として確認されたと報告しています。"
-    },
-    {
-      "id": "62820b412c1173c9bb0e82eef9a993263486c321",
-      "sourceName": "Google AI Blog",
-      "sourceUrl": "https://blog.google/technology/ai/",
-      "sourceFeedUrl": "https://blog.google/technology/ai/rss/",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "canonicalUrl": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
-      "publishedAt": "2026-12-03T14:00:00.000Z",
-      "hashTitle": "ca4379bc7d35e4a6cd4564060d433534f8bf0d0a",
-      "tags": [
-        "gemini"
-      ],
-      "scoredAt": "2026-12-08T04:16:00.754Z",
-      "titleJa": "3 Gemini holiday trends — and prompts to try",
-      "summaryJa": "3つのホリデー傾向として、ギミニのアプリが gift shopping、travel planning、キッチンの急な材料代替という用途でよく使われていることが示されている。本文は具体的な質問例（プロンプト）を多数挙げており、家族構成別のギフトや複数人のグループギフト、旅の日程・予算、 Thanksgiving 期間の材料代替など、分野別の利用意図と予算帯を紹介している。読者はこれらのプロンプトを自分の状況に合わせて試せるとしている。"
     }
   ]
 }
