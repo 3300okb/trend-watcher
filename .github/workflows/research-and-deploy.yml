@@ -72,6 +72,27 @@ jobs:
         with:
           path: "./out"
 
+      # アップロード直後は GitHub 側で artifact が見つからず失敗することがあるため、待機して最大 2 回再試行する。
+      # 最後の試行だけ continue-on-error を付けず、全て失敗したらジョブを失敗させる。
       - name: Deploy to GitHub Pages
-        id: deployment
+        id: deploy1
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before retry 1
+        if: steps.deploy1.outcome == 'failure'
+        run: sleep 30
+
+      - name: Deploy to GitHub Pages (retry 1)
+        id: deploy2
+        if: steps.deploy1.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before retry 2
+        if: steps.deploy2.outcome == 'failure'
+        run: sleep 60
+
+      - name: Deploy to GitHub Pages (retry 2)
+        if: steps.deploy2.outcome == 'failure'
         uses: actions/deploy-pages@v4
