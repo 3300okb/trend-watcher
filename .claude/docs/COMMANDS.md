@@ -29,8 +29,9 @@ npm run job:fetch
 - `npm run sync:config` を実行してから RSS フィードを取得
 - `config/sources.json` で定義されたソースから記事を収集
 - トピックマッチングで絞り込み、Google 翻訳 API で日本語化
+- `OPENAI_API_KEY` が設定されていると、新しい記事を OpenAI API で要約する（有料。1 回の実行で最大 `MAX_NEW_SUMMARIES_PER_RUN` 件、既定 80）。未設定なら要約せず説明文の翻訳を使う
 - 結果を `public/data/trends.json` / `public/data/latest.json` に atomic 書き込み
-- 翻訳キャッシュを `public/data/translation-cache.json` に保存
+- 翻訳キャッシュを `public/data/translation-cache.json`、AI 要約キャッシュを `public/data/summary-cache.json` に保存
 - 実行ログを `public/data/fetch-logs.json` に追記（最大500件）
 - 注意: 外部 API（Google ニュース RSS、翻訳 API）にリクエストが走る
 
@@ -47,7 +48,7 @@ npm run build
 npm run dispatch:research
 ```
 - GitHub Actions の `research-and-deploy` ワークフローを手動トリガー
-- GitHub API を呼び出すため、`GITHUB_TOKEN` 環境変数が必要
+- GitHub API を呼び出すため、`GH_TOKEN` 環境変数が必要
 
 ## よく使う組み合わせ
 ```bash

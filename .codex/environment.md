@@ -27,8 +27,17 @@ npm run dev           # http://localhost:8080 で確認
 - 読み込み失敗時のデフォルトは `scripts/lib/runtime-config.mjs`（`DEFAULT_TOPICS = ['Apple']` / `DEFAULT_EXCLUDE_PATTERNS = ['Mrs. GREEN APPLE']`）。
 
 ## 必須環境変数
-- `.env` は現状 `.gitignore` 対象（将来のシークレット管理用）。必須の環境変数は現時点でなし。
-- `npm run dispatch:research`（GitHub Actions 手動ディスパッチ）を使う場合のみ `GITHUB_TOKEN` が必要。
+- `.env` は現状 `.gitignore` 対象。必須の環境変数は現時点でなし。
+- `npm run dispatch:research`（GitHub Actions 手動ディスパッチ）を使う場合のみ `GH_TOKEN` が必要。
+
+### AI 要約（OpenAI API・任意）
+
+| 環境変数 | 説明 |
+|---------|------|
+| `OPENAI_API_KEY` | 設定時だけ `npm run job:fetch` が新しい記事を要約する（有料）。CI では GitHub Secrets |
+| `OPENAI_SUMMARY_MODEL` | 要約モデルの上書き（既定は `scripts/lib/article-summarizer.mjs`）。CI では Actions の変数 |
+| `OPENAI_REASONING_EFFORT` | 要約時の reasoning effort（既定 `none`） |
+| `MAX_NEW_SUMMARIES_PER_RUN` | 1 回の実行で新しく要約する上限（既定 80）。CI では Actions の変数 |
 
 ## Supabase 設定
 | 項目 | 値 |

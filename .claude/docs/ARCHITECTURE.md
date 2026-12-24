@@ -20,6 +20,7 @@ trend-watcher/
 │   ├── sync-runtime-config.mjs   # config/keywords.json → public/data/runtime-config.json 生成
 │   ├── dispatch-workflow.mjs     # GitHub Actions ワークフロー手動ディスパッチ
 │   └── lib/
+│       ├── article-summarizer.mjs  # 記事本文の抽出と OpenAI API による要約
 │       └── runtime-config.mjs   # 共通: キーワード・除外パターン読み込み・Google News URL生成
 ├── src/
 │   └── styles/
@@ -37,6 +38,7 @@ trend-watcher/
 │       ├── latest.json           # 最新200件（trends.json の先頭）
 │       ├── runtime-config.json   # 表示用キーワード設定（.gitignore）
 │       ├── translation-cache.json  # 翻訳キャッシュ（SHA1ハッシュキー）
+│       ├── summary-cache.json    # AI 要約キャッシュ（記事 ID キー）
 │       └── fetch-logs.json       # バッチ実行ログ（最大500件）
 ├── out/                          # 静的ビルド出力（.gitignore、GitHub Pages デプロイ用）
 ├── package.json
@@ -52,6 +54,7 @@ trend-watcher/
 | `scripts/sync-runtime-config.mjs` | `config/keywords.json` → `runtime-config.json` 変換 |
 | `scripts/build-static.mjs` | `public/` → `out/` コピー + `.nojekyll` 配置 |
 | `scripts/lib/runtime-config.mjs` | キーワード/除外パターン管理の共通ロジック |
+| `scripts/lib/article-summarizer.mjs` | 記事本文の抽出と OpenAI API による要約（`OPENAI_API_KEY` があるときだけ） |
 
 ### フロントエンドレイヤー（バニラ JS + Tailwind）
 | ファイル | 役割 |
@@ -85,10 +88,13 @@ URL 正規化・重複排除（canonicalUrl ベース）
   ↓ normalizeUrl()
 Google 翻訳 API（未翻訳のみ、キャッシュ活用）
   ↓ translateToJapanese()
+OpenAI API で要約（`OPENAI_API_KEY` があるときだけ。未要約のみ、キャッシュ活用）
+  ↓ summarizeArticle() / summarizeFromTitleAndDescription()
 public/data/trends.json  （atomic rename）
 public/data/latest.json  （atomic rename）
 public/data/fetch-logs.json（atomic rename）
 public/data/translation-cache.json（atomic rename）
+public/data/summary-cache.json（atomic rename）
 ```
 
 ### フロントエンド表示時
