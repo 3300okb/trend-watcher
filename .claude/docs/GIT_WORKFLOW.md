@@ -74,11 +74,11 @@ ci(workflow): スケジュール実行を毎時05分に変更
 ### ワークフロー: `supabase-keepalive`
 ファイル: `.github/workflows/supabase-keepalive.yml`
 
-無料プランの Supabase はアクセスがない状態が続くと一時停止するため、1 日 1 回 REST API（`saved_articles`）に問い合わせる。
+無料プランの Supabase はDB へのアクセスが少ない状態が 7 日続くと一時停止するため、3 時間ごとに REST API（`saved_articles`）へ 5 件問い合わせる。
 接続先と anon key は `public/assets/supabase-config.js` から読む。一時停止中はジョブが失敗し、GitHub の失敗通知で気づける。
 
 **トリガー:**
-1. **schedule**: 毎日 UTC 00:17（JST 09:17）
+1. **schedule**: `17 */3 * * *`（3 時間ごと）
 2. **workflow_dispatch**: 手動実行
 
 ## .gitignore で除外されているもの
