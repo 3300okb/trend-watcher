@@ -10,7 +10,7 @@ trend-watcher/
 ├── .github/
 │   └── workflows/
 │       ├── research-and-deploy.yml  # CI/CD パイプライン（3時間ごと05分 + push トリガー）
-│       └── supabase-keepalive.yml   # Supabase 一時停止防止（毎日 1 回 REST API にアクセス）
+│       └── supabase-keepalive.yml   # Supabase 一時停止防止（3 時間ごとに REST API へ問い合わせ）
 ├── config/
 │   ├── keywords.json             # キーワード・除外パターン設定（TREND_TOPICS / TREND_EXCLUDE_PATTERNS）
 │   └── sources.json              # RSS フィードソース定義
