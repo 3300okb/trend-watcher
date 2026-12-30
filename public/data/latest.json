@@ -1,25 +1,299 @@
 {
-  "generatedAt": "2026-12-30T06:02:50.730Z",
-  "total": 85,
+  "generatedAt": "2026-12-30T14:07:53.789Z",
+  "total": 76,
   "items": [
     {
-      "id": "f3fbf5eec564a2a4030ff402cec82701519fa291",
+      "id": "09d98eeec8a0a58592e713fa24fe7c04078dbb10",
+      "sourceName": "Qiita Popular Items",
+      "sourceUrl": "https://qiita.com/popular-items",
+      "sourceFeedUrl": "https://qiita.com/popular-items/feed",
+      "title": "今度は実在の日本の都市を電車で走れるブラウザゲームをClaude Codeと会話しながら改造した",
+      "summary": "ことの発端 以前、fable52-gta6 というオープンワールドのひな型を元に、好きな町を車で走れるゲームを作りました。 実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した 次は全く視点を変えて、鉄道を走らせることを中心にしてみたくな...",
+      "url": "https://qiita.com/poruruba/items/34ba8dc27a8dc79b8d35?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "canonicalUrl": "https://qiita.com/poruruba/items/34ba8dc27a8dc79b8d35",
+      "publishedAt": "2026-12-30T13:11:17.000Z",
+      "hashTitle": "5ffda5c14a4037412a3d79a9943bdc43349229e6",
+      "tags": [
+        "claude"
+      ],
+      "scoredAt": "2026-12-30T14:07:53.789Z",
+      "titleJa": "今度は実在の日本の都市を電車で走れるブラウザゲームをClaude Codeと会話しながら改造した",
+      "summaryJa": "実在の日本の路線を運転・眺望できるブラウザゲームを、Claude Codeと日本語でやり取りしながら一から開発した。OpenStreetMapや国土地理院のデータを使い、駅間の運転、自動運転、視点・天気の切り替え、列車とのすれ違いなどに対応し、東京～新橋周辺が初期搭載されている。地図データの高さ推定やホームの調整に取り組み、新幹線にも対応した一方、地下鉄や信号・ダイヤ、範囲の自動拡張などは未対応。"
+    },
+    {
+      "id": "1cde7e915b135816df9a91a953bdf01bab118966",
+      "sourceName": "Zenn Frontend Topic",
+      "sourceUrl": "https://zenn.dev/topics/frontend",
+      "sourceFeedUrl": "https://zenn.dev/topics/frontend/feed",
+      "title": "端末の書体が違っても、見出しの文字を真ん中に: CSS の text-box",
+      "summary": "私のサイト（phantomoon.com、WordPress の自作テーマ）の記事では、大見出しの左に太い線、下に点線を引いています。その枠の余白は上が 11px、下が 6px でした。 上下で 5px 違います。文字を真ん中に見せるための手調整に見えますが、いまの見え方に合っているのかを測ったことはありませんでした。 Mac で Chrome と同じエンジンを使って測ると、文字の上の空きは 17.7px、下の空きは 12.4px でした。上のほうが 5px ほど広く、文字は真ん中より下に寄っています。しかも、ほかの端末の書体に替えると、ずれ方が変わりました。 この記事では、見出しの文字...",
+      "url": "https://zenn.dev/annrie/articles/css-text-box-heading",
+      "canonicalUrl": "https://zenn.dev/annrie/articles/css-text-box-heading",
+      "publishedAt": "2026-12-30T12:39:39.000Z",
+      "hashTitle": "15773f9ffc54933ef7431475ad915e0d867b7499",
+      "tags": [
+        "css"
+      ],
+      "scoredAt": "2026-12-30T14:07:53.789Z",
+      "titleJa": "端末の書体が違っても、見出しの文字を真ん中に: CSS の text-box",
+      "summaryJa": "端末ごとに利用書体が異なるため、同じ余白でも見出しの文字位置は変わり、記事の題では上下の空きの差が書体間で約8pxに達した。CSSのtext-boxで行の余りを切り落とし、減った分を上下に等しく足すと、枠の高さを保ったまま書体による差を3px以内に縮められた。日本語文字のはみ出しや、スマートフォンで複数行になる場合には差が残る。"
+    },
+    {
+      "id": "de9fba0e472dac4893dbd804134bda7f23722087",
+      "sourceName": "Zenn Frontend Topic",
+      "sourceUrl": "https://zenn.dev/topics/frontend",
+      "sourceFeedUrl": "https://zenn.dev/topics/frontend/feed",
+      "title": "見た目を直したら、サイトが遅くなっていた ― 画面を出す前に、見えない所まで計算していた",
+      "summary": "個人で運営しているサイトのトップページを、AI(Claude)と一緒に作り直しました。明るい色にして、アプリの体験版をその場で押して試せるようにしたものです。見た目も動きも確かめて公開し、満足していました。 そのあと、自分のスマホで開いてみて、ふと気になりました。出来はとてもいい。でも、速度は遅くなっていないか。 測ってみると、本当に遅くなっていました。作り直す前は、遅い回線でも約1.1秒で何かが表示されていたのに、新しいページは2.5秒たっても真っ白だったのです。 ところが、調べていくと不思議なことが分かりました。主な文章が出るまでの時間は、作り直す前とほとんど変わっていませんでした。...",
+      "url": "https://zenn.dev/okinawasoftware/articles/1b69e53a2e2698",
+      "canonicalUrl": "https://zenn.dev/okinawasoftware/articles/1b69e53a2e2698",
+      "publishedAt": "2026-12-30T12:31:57.000Z",
+      "hashTitle": "3579a26162f8f89dc04bf9df1333186b956a346f",
+      "tags": [
+        "claude"
+      ],
+      "scoredAt": "2026-12-30T14:07:53.789Z",
+      "titleJa": "見た目を直したら、サイトが遅くなっていた ― 画面を出す前に、見えない所まで計算していた",
+      "summaryJa": "AIと作り直した静的サイトは、遅い回線で最初の表示まで2.5秒以上かかり、原因は画面外の配置まで計算するメニュー用関数にあった。画面外の計算を後回しにし、スクリプトや書体を待たずに表示するなどの改善で、主な文章が出る時間は日本語で3.2秒から1.7秒に短縮した。一方、最初の表示は以前より約0.6秒遅く、iPadではロゴの欠けも見つかった。"
+    },
+    {
+      "id": "094b3671ff4471f8280115251ea3e54e4b58a60c",
+      "sourceName": "Google News Search EN (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "Nvidia Rivals Google and AMD Can Win Big From the Huang Turmoil in 2027 - Barron's",
+      "summary": "Nvidia Rivals Google and AMD Can Win Big From the Huang Turmoil in 2027 &nbsp;&nbsp; Barron's",
+      "url": "https://www.barrons.com/articles/nvidia-stock-amd-google-huang-6cd50acd",
+      "canonicalUrl": "https://www.barrons.com/articles/nvidia-stock-amd-google-huang-6cd50acd",
+      "publishedAt": "2026-12-30T11:05:00.000Z",
+      "hashTitle": "e24803b2ad4bd17691c5d26136ce09198ce75354",
+      "tags": [
+        "Google"
+      ],
+      "scoredAt": "2026-12-30T14:07:53.789Z",
+      "titleJa": "Nvidia Rivals Google and AMD Can Win Big From the Huang Turmoil in 2027 - Barron's",
+      "summaryJa": "記事は、2027年に「Huang氏をめぐる混乱」が起きれば、Nvidiaの競合であるGoogleとAMDが大きな恩恵を得る可能性があると題している。説明文から確認できるのは、記事の題名と掲載媒体がBarron'sであることに限られる。"
+    },
+    {
+      "id": "f69aef4ac2b48d127fb5526148a9b609375a4f16",
+      "sourceName": "Google News Search EN (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "AI encryption fears grow as Google investigates Gemini code theft - Los Angeles Times",
+      "summary": "AI encryption fears grow as Google investigates Gemini code theft &nbsp;&nbsp; Los Angeles Times",
+      "url": "https://www.latimes.com/business/story/2026-12-30/ai-encryption-fears-grow-as-google-investigates-gemini-code-theft",
+      "canonicalUrl": "https://www.latimes.com/business/story/2026-12-30/ai-encryption-fears-grow-as-google-investigates-gemini-code-theft",
+      "publishedAt": "2026-12-30T11:00:00.000Z",
+      "hashTitle": "0a8f68d1abc1791a1d8d7b6edfa62f25cbb81dff",
+      "tags": [
+        "Google",
+        "gemini"
+      ],
+      "scoredAt": "2026-12-30T14:07:53.789Z",
+      "titleJa": "AI encryption fears grow as Google investigates Gemini code theft - Los Angeles Times",
+      "summaryJa": "Alphabetによると、クリスマスの時期に攻撃者が従業員の認証情報に関する脆弱性を突き、Geminiのコードを盗んだ。Googleは攻撃者のアクセスを遮断し、モデルの改変や製品への影響は確認されていないとして、法執行機関と調査を進めている。暗号解読にAIが悪用される懸念を受け、GoogleはGeminiの機能制限と利用規則の強化を発表し、他社も同様の禁止措置を設けている。"
+    },
+    {
+      "id": "506f82bb1ca0a791cd80ffcbd8a74ff7db53f91c",
       "sourceName": "Google News Search JA (24h)",
       "sourceUrl": "https://news.google.com/",
       "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "Anthropicのデータポリシー転換で企業顧客の信頼に警鐘、OpenAIは暗号化ソリューションで顧客獲得を狙う - BigGo ファイナンス",
-      "summary": "Anthropicのデータポリシー転換で企業顧客の信頼に警鐘、OpenAIは暗号化ソリューションで顧客獲得を狙う &nbsp;&nbsp; BigGo ファイナンス",
-      "url": "https://finance.biggo.jp/news/762fb0aa-8a64-4adb-a214-9d09d4e57bf9",
-      "canonicalUrl": "https://finance.biggo.jp/news/762fb0aa-8a64-4adb-a214-9d09d4e57bf9",
-      "publishedAt": "2026-12-30T05:35:00.000Z",
-      "hashTitle": "4441dc01dc05f2e085a00f5ce92211ff703dbf9d",
+      "title": "Appleがついにスマートディスプレイを出すも日本では未発売／Androidのマイナカード開始――2026年10月を振り返る：Mobile Monthly Top10 - ITmedia Mobile - ITmedia",
+      "summary": "Appleがついにスマートディスプレイを出すも日本では未発売／Androidのマイナカード開始――2026年10月を振り返る：Mobile Monthly Top10 - ITmedia Mobile &nbsp;&nbsp; ITmedia",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/30/news019.html",
+      "canonicalUrl": "https://www.itmedia.co.jp/mobile/articles/2612/30/news019.html",
+      "publishedAt": "2026-12-30T11:00:00.000Z",
+      "hashTitle": "4fc8e08decdfab4d46b4f0aef4ddf1f8df59ffc3",
       "tags": [
-        "Anthropic",
+        "Apple"
+      ],
+      "scoredAt": "2026-12-30T14:07:53.789Z",
+      "titleJa": "Appleがついにスマートディスプレイを出すも日本では未発売／Androidのマイナカード開始――2026年10月を振り返る：Mobile Monthly Top10 - ITmedia Mobile - ITmedia",
+      "summaryJa": "ITmedia Mobileの2026年10月のアクセス上位記事では、Apple初のスマートディスプレイ「Apple HomeView」の紹介記事が1位となった。Apple Intelligenceのβ版が日本語対応した一方、HomeViewの日本発売は未定。2位はAndroidのマイナンバーカード対応で、10月20日から属性証明機能が使えるようになったが、StrongBox対応が必要なため利用可能な機種は限られる。"
+    },
+    {
+      "id": "f6f7ea051e3bb6ec8a230ec02beb3e93349d3ace",
+      "sourceName": "Google News Search EN (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack - BBC",
+      "summary": "Google says cutting-edge AI code stolen in Christmas hack &nbsp;&nbsp; BBC",
+      "url": "https://www.bbc.com/news/articles/cw3dd82971jgo",
+      "canonicalUrl": "https://www.bbc.com/news/articles/cw3dd82971jgo",
+      "publishedAt": "2026-12-30T10:47:35.000Z",
+      "hashTitle": "dd15ccb07a6bfd97569f2ec2223521b6feac1f30",
+      "tags": [
+        "Google"
+      ],
+      "scoredAt": "2026-12-30T14:07:53.789Z",
+      "titleJa": "Google says cutting-edge AI code stolen in Christmas hack - BBC",
+      "summaryJa": "Googleはクリスマス期間中の侵入で、テスト環境から最新AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが盗まれたと発表した。従業員の認証情報に関する脆弱性が悪用されたが、同社は攻撃者のアクセスを遮断し、モデルの改ざんや顧客データへの不正アクセスの兆候はないとしている。GoogleはFBIと調査を進めている。"
+    },
+    {
+      "id": "d6234e15a46f20a03e863889250d358ef353041f",
+      "sourceName": "Zenn Frontend Topic",
+      "sourceUrl": "https://zenn.dev/topics/frontend",
+      "sourceFeedUrl": "https://zenn.dev/topics/frontend/feed",
+      "title": "UnoCSS の duration が、書いていない要素にも伝わっていた",
+      "summary": "私のサイト（phantomoon.com、WordPress の自作テーマ）では、記事の下に「関連記事」のカードを並べています。カーソルを合わせると影が大きくなります。 スタイルは UnoCSS で付けていて、カードのクラスはこうです。 影の変化には transition-shadow を使い、変化にかける時間は書いていません。書かなければ標準の 0.15 秒になるはずです。 ところが、UnoCSS を 66.13.0 から 66.15.0 に上げる前に今の動きを測ると、このカードは 0.5 秒かかっていました。カードのクラスにも、すぐ外側の要素にも、500 という数字はありません。 こ...",
+      "url": "https://zenn.dev/annrie/articles/unocss-duration-inheritance",
+      "canonicalUrl": "https://zenn.dev/annrie/articles/unocss-duration-inheritance",
+      "publishedAt": "2026-12-30T10:16:59.000Z",
+      "hashTitle": "f2697cdd462104163aca84aa21445e14716b0600",
+      "tags": [
+        "css"
+      ],
+      "scoredAt": "2026-12-30T14:07:53.789Z",
+      "titleJa": "UnoCSS の duration が、書いていない要素にも伝わっていた",
+      "summaryJa": "UnoCSS 66.13.0のpreset-wind4では、親のduration-500がCSS変数を通じて子にも引き継がれ、時間を指定していないtransition系要素の動きが0.5秒になっていました。66.15.0では変数を継承させない指定が加わり、子は標準の0.15秒に戻ります。更新前後の比較では画像に差はなくても、15ページ中5ページの26か所で動作時間が変化し、確認時は「視差効果を減らす」設定を外す必要がありました。"
+    },
+    {
+      "id": "4a933f7026946b0033f0102af457d11126e0a5bd",
+      "sourceName": "ASCII.jp",
+      "sourceUrl": "https://ascii.jp/",
+      "sourceFeedUrl": "https://ascii.jp/rss.xml",
+      "title": "日本文学の名作を無料で読むなら「Apple Books」にお任せ！",
+      "summary": "「Apple Books」では日本文学の名作たちも揃ってます。夏目漱石、宮沢賢治、芥川龍之介、谷崎潤一郎など日本を代表する文豪たちの名著をiPhone片手に無料で楽しめます。",
+      "url": "https://ascii.jp/elem/000/004/463/4463776/?rss",
+      "canonicalUrl": "https://ascii.jp/elem/000/004/463/4463776?rss",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "hashTitle": "33ee8d5658c4060da9aaec9ea6ce7c389d914653",
+      "tags": [
+        "Apple"
+      ],
+      "scoredAt": "2026-12-30T14:07:53.789Z",
+      "titleJa": "日本文学の名作を無料で読むなら「Apple Books」にお任せ！",
+      "summaryJa": "Apple Booksは、作品ごとに購入する電子書籍サービスで、無料の古典や試読サンプルも用意されている。購入作品は家族最大6人と共有でき、iPhone、iPad、Macのほか、Apple WatchやCarPlay経由でオーディオブックも楽しめる。記事では、太宰治『人間失格』と梶井基次郎『檸檬』を紹介している。"
+    },
+    {
+      "id": "c1527198ae62916660ca5ebc90ed945348d53145",
+      "sourceName": "Google News Search JA (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
+      "title": "Google、テスト環境へのサイバー攻撃でGemini 4の一部コードが持ち出される - ケータイ Watch",
+      "summary": "Google、テスト環境へのサイバー攻撃でGemini 4の一部コードが持ち出される &nbsp;&nbsp; ケータイ Watch",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2168772.html",
+      "canonicalUrl": "https://k-tai.watch.impress.co.jp/docs/news/2168772.html",
+      "publishedAt": "2026-12-30T09:23:24.000Z",
+      "hashTitle": "4aaea4becdddfaefa0f6a7ddf63485739109ae6f",
+      "tags": [
+        "Google",
+        "gemini"
+      ],
+      "scoredAt": "2026-12-30T14:07:53.789Z",
+      "titleJa": "Google、テスト環境へのサイバー攻撃でGemini 4の一部コードが持ち出される - ケータイ Watch",
+      "summaryJa": "Googleは、Geminiをホストする独立したクラウドのテスト環境が12月24、25日に攻撃され、従業員の認証情報の脆弱性を突かれて、提供中の2モデルのコードのコピーが持ち出されたと発表した。攻撃者のアクセスは遮断され、顧客・ユーザーや学習用データの流出、モデル改ざん、他モデルへのアクセスは確認されていない。法執行機関と調査を進める一方、多層防御や業界連携で対策を強化する。"
+    },
+    {
+      "id": "32950d251097a807b11893d69a05a77a907bcc74",
+      "sourceName": "Google News Search JA (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
+      "title": "Google「Gemini」コード流出、MetaのAI責任者が問題発言…年末に世界AI大手4社が同時に逆風 - BigGo ファイナンス",
+      "summary": "Google「Gemini」コード流出、MetaのAI責任者が問題発言…年末に世界AI大手4社が同時に逆風 &nbsp;&nbsp; BigGo ファイナンス",
+      "url": "https://finance.biggo.jp/news/adb551c6-b0ab-4bab-ad78-1fe27f8ea18c",
+      "canonicalUrl": "https://finance.biggo.jp/news/adb551c6-b0ab-4bab-ad78-1fe27f8ea18c",
+      "publishedAt": "2026-12-30T08:36:00.000Z",
+      "hashTitle": "fb1049ff5d7abc8869d1c8a619ea1f335524b1cf",
+      "tags": [
+        "Google",
+        "gemini"
+      ],
+      "scoredAt": "2026-12-30T14:07:53.789Z",
+      "titleJa": "Google「Gemini」コード流出、MetaのAI責任者が問題発言…年末に世界AI大手4社が同時に逆風 - BigGo ファイナンス",
+      "summaryJa": "Googleはクラウド環境への侵入でGemini 4 HydrogenとCarbonのコードが盗まれたと公表したが、モデルの重みが流出したかは明らかにしていない。AnthropicはClaudeアプリによる端末情報収集を批判され、機能削除を決定し、MetaのAI責任者は発言を謝罪した。OpenAIは売上成長の鈍化と四半期135億ドルの現金消費に直面し、各社でセキュリティや信頼、収益性の課題が浮上した。"
+    },
+    {
+      "id": "0ede428e8a7ef2b00aa7303ef2065aef4506c211",
+      "sourceName": "Zenn Frontend Topic",
+      "sourceUrl": "https://zenn.dev/topics/frontend",
+      "sourceFeedUrl": "https://zenn.dev/topics/frontend/feed",
+      "title": "Vue Fes Japan 2026 学生支援参加レポート",
+      "summary": "2026年10月24日（土）にVue Fes Japan 2026 に行ってきました‼️今回は学生支援で参加させていただきました。運営のみなさん、学生支援スポンサーのみなさん、貴重な機会をいただき本当にありがとうございます。 とにかく学生エンジニアとしてモチベーションが上がったカンファレンスでした。それと同時に、自分がどこにモチベーションが湧くのかが見えてきた 1 日でもありました。 はじめに少しだけ自己紹介をしておくと、近畿大学 情報学部の学部 4 年生で、来春から大学院に進学予定です。普段は大阪に住んでいて、長期インターンで Web アプリ開発をしたり、たまにハッカソンに参加したりし...",
+      "url": "https://zenn.dev/koseeee_27/articles/vuefes-2026-student-report",
+      "canonicalUrl": "https://zenn.dev/koseeee_27/articles/vuefes-2026-student-report",
+      "publishedAt": "2026-12-30T08:27:59.000Z",
+      "hashTitle": "0adbcac7fee4fdee4d1848a7b0c3bda47f7f2d8b",
+      "tags": [
+        "vue"
+      ],
+      "scoredAt": "2026-12-30T14:07:53.789Z",
+      "titleJa": "Vue Fes Japan 2026 学生支援参加レポート",
+      "summaryJa": "2026年10月24日、学生支援でVue Fes Japan 2026に参加し、Evan You氏のキーノートやAstro、Vite+などのセッション、ランチ会やアフターパーティーを体験した。開発ツールやOSSにも解決したい課題や設計思想があると知り、今後はアプリ開発に加えて、その背景にも目を向けたいと感じた。カンファレンスは学びと意欲を得る機会になった。"
+    },
+    {
+      "id": "e3558fa6dcd1245be456321c2f7cffa965bb7fbc",
+      "sourceName": "Google News Search EN (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "Hacker Stole Gemini 4 AI Code in Christmas Intrusion, Google Says - U.S. News & World Report",
+      "summary": "Hacker Stole Gemini 4 AI Code in Christmas Intrusion, Google Says &nbsp;&nbsp; U.S. News & World Report",
+      "url": "https://www.usnews.com/news/business/articles/2026-12-30/hacker-stole-gemini-4-ai-code-in-christmas-intrusion-google-says",
+      "canonicalUrl": "https://www.usnews.com/news/business/articles/2026-12-30/hacker-stole-gemini-4-ai-code-in-christmas-intrusion-google-says",
+      "publishedAt": "2026-12-30T07:59:00.000Z",
+      "hashTitle": "3759af6f5ed052831c2510d8245b59084b093e6e",
+      "tags": [
+        "Google",
+        "gemini"
+      ],
+      "scoredAt": "2026-12-30T14:07:53.789Z",
+      "titleJa": "Hacker Stole Gemini 4 AI Code in Christmas Intrusion, Google Says - U.S. News & World Report",
+      "summaryJa": "Googleによると、クリスマスの侵入事件で、ハッカーが同社のAI「Gemini 4」のコードを盗んだ。提供された情報からは、侵入の詳しい経緯や被害の範囲は明らかになっていない。"
+    },
+    {
+      "id": "96ecb44116e6f51418e7bc7de6c5feff4721ecc3",
+      "sourceName": "Google News Search JA (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
+      "title": "Google Antigravityが4つの新機能をリリース、リモート作業を強化 - X",
+      "summary": "Google Antigravityが4つの新機能をリリース、リモート作業を強化 &nbsp;&nbsp; X",
+      "url": "https://x.com/i/trending/2138113274051010794",
+      "canonicalUrl": "https://x.com/i/trending/2138113274051010794",
+      "publishedAt": "2026-12-30T06:42:25.000Z",
+      "hashTitle": "66a3b777f27a155aca403cb106b6027f2111dd89",
+      "tags": [
+        "Google"
+      ],
+      "scoredAt": "2026-12-30T14:07:53.789Z",
+      "titleJa": "Google Antigravityが4つの新機能をリリース、リモート作業を強化 - X",
+      "summaryJa": "Google Antigravityが、リモート作業の強化に向けて4つの新機能をリリースした。提示された情報には、新機能の具体的な内容や、それぞれがリモート作業にどう役立つかは記載されていない。"
+    },
+    {
+      "id": "6caf9a25f2a884c8bafbe0139765cc13fbb4ca62",
+      "sourceName": "Google News Search EN (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says - CNBC",
+      "summary": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says &nbsp;&nbsp; CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "publishedAt": "2026-12-30T06:23:11.000Z",
+      "hashTitle": "687ecd906a06f5a2faf5ef5aa48fa8fee52bb12f",
+      "tags": [
         "OpenAI"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "Anthropicのデータポリシー転換で企業顧客の信頼に警鐘、OpenAIは暗号化ソリューションで顧客獲得を狙う - BigGo ファイナンス",
-      "summaryJa": "Anthropicのデータポリシー転換が企業顧客の信頼に懸念を生じさせる一方、OpenAIは暗号化ソリューションを通じて顧客の獲得を目指している。"
+      "scoredAt": "2026-12-30T14:07:53.789Z",
+      "titleJa": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says - CNBC",
+      "summaryJa": "Oracleは、OpenAI向けの独自AIチップ「Jalapeño」を購入するため、Broadcomから最大157億ドルを借り入れる契約を結んだと報じられた。Oracleは2029年3月まで借入を実行でき、金利は年5.5％で、11月30日時点で借入残高はない。チップを購入してOpenAIにリースする案があり、購入総額は融資額を上回る可能性もある。"
+    },
+    {
+      "id": "41d91c28064940191b4015e2a8820ed45d35df22",
+      "sourceName": "Google News Search EN (24h)",
+      "sourceUrl": "https://news.google.com/",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "Google says hackers stole code from Gemini AI models - Al Jazeera",
+      "summary": "Google says hackers stole code from Gemini AI models &nbsp;&nbsp; Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models",
+      "canonicalUrl": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models",
+      "publishedAt": "2026-12-30T06:07:25.000Z",
+      "hashTitle": "74561daff77b67795c7a02d050846b2eb216a5c9",
+      "tags": [
+        "Google",
+        "gemini"
+      ],
+      "scoredAt": "2026-12-30T14:07:53.789Z",
+      "titleJa": "Google says hackers stole code from Gemini AI models - Al Jazeera",
+      "summaryJa": "Googleは従業員の認証情報に関する脆弱性を突かれ、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが盗まれたと公表した。モデルの改ざんや顧客・利用者・学習データへの不正アクセスを示す兆候はないとしているが、盗まれたものにモデルの重みが含まれるかは明らかでなく、専門家から説明を求める声が上がっている。"
     },
     {
       "id": "ab0ab695201dd5cdb06a4df4750a6a248a87a815",
@@ -35,7 +309,7 @@
       "tags": [
         "claude"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した",
       "summaryJa": "公開されていた大阪のオープンワールドゲームを土台に、Claude Codeへ日本語で依頼しながら、日本全国の好きな場所を走れるブラウザゲームに改造した。OpenStreetMapや国土地理院のデータから2km四方のマップを作り、隣接マップへの移動、ゲームパッド操作、6段変速、視点切り替え、編集機能を追加。高架や車の挙動の調整に苦労し、トンネルや駅への対応は未実装としている。"
     },
@@ -53,63 +327,27 @@
       "tags": [
         "claude"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Claude Giroux Postgame Media vs DAL - NHL.com",
       "summaryJa": "本文には、オタワ・セネターズの公式サイトであることや、チーム名・NHL関連の商標、著作権についての説明が記載されています。タイトルにあるClaude Girouxの試合後インタビューや、DAL戦の内容については本文に記載がありません。"
     },
     {
-      "id": "f6f7ea051e3bb6ec8a230ec02beb3e93349d3ace",
-      "sourceName": "Google News Search EN (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack - BBC",
-      "summary": "Google says cutting-edge AI code stolen in Christmas hack &nbsp;&nbsp; BBC",
-      "url": "https://www.bbc.com/news/articles/cw3dd82971jgo",
-      "canonicalUrl": "https://www.bbc.com/news/articles/cw3dd82971jgo",
-      "publishedAt": "2026-12-30T03:43:45.000Z",
-      "hashTitle": "dd15ccb07a6bfd97569f2ec2223521b6feac1f30",
+      "id": "5b88fb77d50225afc9d2433cf9000da70f20bc9a",
+      "sourceName": "Zenn Frontend Topic",
+      "sourceUrl": "https://zenn.dev/topics/frontend",
+      "sourceFeedUrl": "https://zenn.dev/topics/frontend/feed",
+      "title": "デザインカンプのpxをvw・rem・clamp()に変換する計算式まとめ",
+      "summary": "デザインカンプの数値はpxですが、レスポンシブなCSSではvw・rem・clamp()を使います。変換の計算自体は簡単でも、種類が多くて毎回調べ直してしまうので、コーディングでよく使う式を1ページにまとめました。 以下、それぞれの注意点です。 1vwはビューポート幅の1%なので、カンプの幅を100としたときの割合を求めるだけです。375pxのカンプなら、24pxは 24 ÷ 375 × 100 = 6.4vw になります。 Sassを使っているなら関数にしておくと楽です。 すべてのpxをvwにすると困る値があります。 フォントサイズ: vwだけで指定した文字は、ブラウザの拡大（Ctrl ...",
+      "url": "https://zenn.dev/ttowayo/articles/2c2b6a1cb8ddfa",
+      "canonicalUrl": "https://zenn.dev/ttowayo/articles/2c2b6a1cb8ddfa",
+      "publishedAt": "2026-12-30T03:32:58.000Z",
+      "hashTitle": "98b71eb3be9fe89a427ced09d463cd4c5b0e7f6f",
       "tags": [
-        "Google"
+        "css"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "Google says cutting-edge AI code stolen in Christmas hack - BBC",
-      "summaryJa": "Googleはクリスマス期間中の侵入で、テスト環境から最新AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが盗まれたと発表した。従業員の認証情報に関する脆弱性が悪用されたが、同社は攻撃者のアクセスを遮断し、モデルの改ざんや顧客データへの不正アクセスの兆候はないとしている。GoogleはFBIと調査を進めている。"
-    },
-    {
-      "id": "872528e4d47694745c48f5196c79de6fe654a916",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "オラクル、OpenAI向け「ハラペーニョ」AIチップ購入に160億ドルの融資を手配 - BigGo ファイナンス",
-      "summary": "オラクル、OpenAI向け「ハラペーニョ」AIチップ購入に160億ドルの融資を手配 &nbsp;&nbsp; BigGo ファイナンス",
-      "url": "https://finance.biggo.jp/news/6960175a-93fc-4eba-9095-ca50604a28c1",
-      "canonicalUrl": "https://finance.biggo.jp/news/6960175a-93fc-4eba-9095-ca50604a28c1",
-      "publishedAt": "2026-12-30T03:35:00.000Z",
-      "hashTitle": "ba6ad97c49a99b337bf49cb1789ce0a425563a40",
-      "tags": [
-        "OpenAI"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "オラクル、OpenAI向け「ハラペーニョ」AIチップ購入に160億ドルの融資を手配 - BigGo ファイナンス",
-      "summaryJa": "オラクルは、OpenAI向けの「ハラペーニョ」AIチップの購入に充てるため、160億ドルの融資を手配しました。融資の条件や調達先など、詳細は説明文に記載されていません。"
-    },
-    {
-      "id": "0c9042f2c682271323863a3437192cada572e331",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "アンソロピック、Claudeの「隠しユーザー追跡機能」を停止 サブスク解約が相次ぐ事態 - Yahoo!ニュース",
-      "summary": "アンソロピック、Claudeの「隠しユーザー追跡機能」を停止 サブスク解約が相次ぐ事態 &nbsp;&nbsp; Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/2bfbfecc6d56ddc08879d96f4eb379633be5ce0f",
-      "canonicalUrl": "https://news.yahoo.co.jp/articles/2bfbfecc6d56ddc08879d96f4eb379633be5ce0f",
-      "publishedAt": "2026-12-30T03:30:00.000Z",
-      "hashTitle": "d3046d6674b93cd45f816ff66d8664a503dde25f",
-      "tags": [
-        "claude"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "アンソロピック、Claudeの「隠しユーザー追跡機能」を停止 サブスク解約が相次ぐ事態 - Yahoo!ニュース",
-      "summaryJa": "Anthropicは、デスクトップアプリに含まれていた追跡用コード「Umber Finch」を削除した。独立系開発者の検証で、利用者の端末を調べて情報を送信する機能があり、オプトアウト手段もなかったと判明。反発やサブスク解約を受け、同社は不正なアカウントやアクセス権の転売を検出するテストだったと説明し、実施を停止した。対象はデスクトップ利用者の10％未満で、収集データの削除を進めている。"
+      "scoredAt": "2026-12-30T14:07:53.789Z",
+      "titleJa": "デザインカンプのpxをvw・rem・clamp()に変換する計算式まとめ",
+      "summaryJa": "デザインカンプのpxをvw・rem・emなどへ変換する計算式と、文字サイズにはremやclamp()、行間には単位なしの倍率、字間にはemを使う方法を紹介しています。vwは文字サイズや1pxのボーダーには適さず、PostCSSによる自動変換では除外設定が必要です。可変文字サイズの計算例や変換ツールも掲載しています。"
     },
     {
       "id": "e3fba8dc62d41fd5e62b7354129062e1451aae4f",
@@ -126,7 +364,7 @@
         "Anthropic",
         "claude"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Claude Desktop privacy backlash tests Anthropic’s safety pitch - CNBC",
       "summaryJa": "Anthropicは、Claude Desktop利用者の一部を対象に、不正なアカウント転売を調べるため、端末の暗号化やVPN利用などを確認する非公開テストを実施し、収集データを削除すると発表した。会話や文書は読んでいないと説明した一方、コードが収集対象を超える情報にアクセスし得たと認め、利用者から解約や信頼低下を招いた。iOS・Androidアプリでも同様のテストを終了し、今後はテストの透明性を高めるとしている。"
     },
@@ -145,7 +383,7 @@
         "Google",
         "gemini"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Geminiのコード流出、利用者の情報は大丈夫？Googleの発表を整理（Masumi｜ライター） - エキスパート - Yahoo!ニュース",
       "summaryJa": "Googleは、12月24、25日にGeminiのクラウド上のテスト環境へ不正侵入され、2モデルのコードのコピーが盗まれたと発表した。現時点で利用者や顧客のデータ、学習用データへの不正アクセスの兆しはなく、モデル改ざんやサービスへの影響も確認されていない。コードの範囲や重みへの影響、攻撃者の身元・目的は不明で、調査が続いている。利用者に緊急の対応は求められていない。"
     },
@@ -158,69 +396,15 @@
       "summary": "Claude users are canceling in fury over Anthropic's hidden tracking tool &nbsp;&nbsp; Axios",
       "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
       "canonicalUrl": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
-      "publishedAt": "2026-12-30T02:35:10.000Z",
+      "publishedAt": "2026-12-30T02:06:23.000Z",
       "hashTitle": "d77a349e50d66ba9f5c936604d552698c3716eba",
       "tags": [
         "Anthropic",
         "claude"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Claude users are canceling in fury over Anthropic's hidden tracking tool - Axios",
       "summaryJa": "Anthropicの非公開の追跡ツールをめぐり、Claudeユーザーが強い怒りを示し、利用を解約しているとAxiosが報じています。説明文には、追跡ツールの詳細や解約者数などは示されていません。"
-    },
-    {
-      "id": "097cb11baa5dbfc189e902f8c0449140a6a87fca",
-      "sourceName": "ASCII.jp",
-      "sourceUrl": "https://ascii.jp/",
-      "sourceFeedUrl": "https://ascii.jp/rss.xml",
-      "title": "ズバリ買いなスマートウォッチ5選 5社の個性派が激突！ 特集",
-      "summary": "スマートウォッチというと、どうしてもアップルの「Apple Watch」のイメージが強いですが、実際には魅力的な製品はそれだけではありません！ グーグル、シャープ、ファーウェイ、ガーミンと個性的なスマートウォッチをピックアップして、詳細レビュー記事で紹介します。",
-      "url": "https://ascii.jp/elem/000/004/465/4465134/?rss",
-      "canonicalUrl": "https://ascii.jp/elem/000/004/465/4465134?rss",
-      "publishedAt": "2026-12-30T02:30:00.000Z",
-      "hashTitle": "153f7f983975f848cb95f31a3a1618cf5b72c1a2",
-      "tags": [
-        "Apple"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "ズバリ買いなスマートウォッチ5選 5社の個性派が激突！ 特集",
-      "summaryJa": "Apple Watch以外にも、決済やAIに強いPixel Watch 5、摂取カロリーを推定するシャープ「からだメイト Watch」、約10日間充電が持つHUAWEI WATCH FIT 5、衛星通信に対応するガーミン「fēnix 9シリーズ」など、個性的な5製品を紹介。Apple Watch Series 12は薄さや充電速度、操作性が向上した一方、日本で未対応の機能や価格上昇に注意が必要です。"
-    },
-    {
-      "id": "d5b69deb20b4552dd208ae7b07d30d8a4c6704d8",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "「顔に平手打ちを食らったようだった」。OpenAI会長ブレット・テイラーのキャリアを変えた、サンドバーグの助言 - Business Insider Japan",
-      "summary": "「顔に平手打ちを食らったようだった」。OpenAI会長ブレット・テイラーのキャリアを変えた、サンドバーグの助言 &nbsp;&nbsp; Business Insider Japan",
-      "url": "https://www.businessinsider.jp/article/5348dc59-d8ef-41e1-90b6-32ff77ec1672/",
-      "canonicalUrl": "https://www.businessinsider.jp/article/5348dc59-d8ef-41e1-90b6-32ff77ec1672",
-      "publishedAt": "2026-12-30T02:00:00.000Z",
-      "hashTitle": "d5ab2e6f24afe169a96355928b1542d003d5ba3f",
-      "tags": [
-        "OpenAI"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "「顔に平手打ちを食らったようだった」。OpenAI会長ブレット・テイラーのキャリアを変えた、サンドバーグの助言 - Business Insider Japan",
-      "summaryJa": "OpenAI会長のブレット・テイラーは、フェイスブックのCTOに昇進後、自分を技術者として定義し、理想のCTO像にこだわっていた。COOだったシェリル・サンドバーグから率直な助言を受け、「フェイスブックのために今日できる最も重要なこと」を考えるようになり、採用など以前は退屈と感じていた分野も優先するようになった。この教訓は、その後の役割の変化にも役立ったという。"
-    },
-    {
-      "id": "5e7078499c873dc79bd0bbe5cfcd5993c369fd61",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "グーグル、最新AI「Gemini 4」のコード流出 マスクらAI企業トップ5人が2月に米議会の公聴会へ - Forbes JAPAN",
-      "summary": "グーグル、最新AI「Gemini 4」のコード流出 マスクらAI企業トップ5人が2月に米議会の公聴会へ &nbsp;&nbsp; Forbes JAPAN",
-      "url": "https://forbesjapan.com/articles/detail/110247",
-      "canonicalUrl": "https://forbesjapan.com/articles/detail/110247",
-      "publishedAt": "2026-12-30T02:00:00.000Z",
-      "hashTitle": "3f46c63707bef0b3fd3001b80727f45ca49fe676",
-      "tags": [
-        "gemini"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "グーグル、最新AI「Gemini 4」のコード流出 マスクらAI企業トップ5人が2月に米議会の公聴会へ - Forbes JAPAN",
-      "summaryJa": "グーグルは12月29日、従業員の認証情報に関わる脆弱性を突かれ、テスト環境から「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードがコピーされたと発表した。侵入は12月24、25日に起きたが、モデルの改ざんや顧客データへの不正アクセスなどの形跡はなく、製品・サービスは通常どおり稼働しているという。2027年2月9日の米下院公聴会には、ピチャイ氏やマスク氏らAI・巨大テック企業のトップ5人が出席し、AIの規制と安全策が焦点となる。"
     },
     {
       "id": "4b0d6166552c4f7d3e13daa831a5223409806535",
@@ -236,28 +420,9 @@
       "tags": [
         "gemini"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "「Gemini」2モデルのコード流出 - Yahoo!ニュース",
       "summaryJa": "グーグルは29日、ハッカーの不正侵入により、公開中の生成AI「Gemini」の2モデル「Gemini ４ Hydrogen」と「Gemini ４ Carbon」のコードのコピーが盗まれたと発表した。専門家によると、シリコンバレーの大手企業からAI技術が盗まれたと公表された初の事例だという。"
-    },
-    {
-      "id": "8095d7905f9371951a2286168ce47e20211fe23a",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "Googleにサイバー攻撃、Gemini 4の2モデルからコード流出 AlphabetがSECに「重大なインシデント」として開示 - 合同会社ロケットボーイズ",
-      "summary": "Googleにサイバー攻撃、Gemini 4の2モデルからコード流出 AlphabetがSECに「重大なインシデント」として開示 &nbsp;&nbsp; 合同会社ロケットボーイズ",
-      "url": "https://rocket-boys.co.jp/security-measures-lab/google-gemini-4-code-theft-alphabet-sec-8k-20261229/",
-      "canonicalUrl": "https://rocket-boys.co.jp/security-measures-lab/google-gemini-4-code-theft-alphabet-sec-8k-20261229",
-      "publishedAt": "2026-12-30T01:52:43.000Z",
-      "hashTitle": "b52ac007c8c1c324aa960f2bae48e594cb875729",
-      "tags": [
-        "Google",
-        "gemini"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "Googleにサイバー攻撃、Gemini 4の2モデルからコード流出 AlphabetがSECに「重大なインシデント」として開示 - 合同会社ロケットボーイズ",
-      "summaryJa": "Googleは2026年12月24、25日、第三者がクラウド上のテスト環境に侵入し、「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードのコピーを取得したと発表した。AlphabetはSECに重大なサイバーセキュリティインシデントとして届け出たが、モデルの重みが流出したかは明らかにしていない。Googleはアクセスを遮断して捜査機関と調査を進め、顧客・ユーザーデータへの不正アクセスやモデルの改ざんの形跡はなく、製品と業務は通常どおりとしている。"
     },
     {
       "id": "80e677efe92c62f23c9922bd48cffa0d6924c981",
@@ -273,46 +438,9 @@
       "tags": [
         "gemini"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "グーグル、不正アクセスでGeminiのコードが流出 「Gemini 4 Carbon」など - Impress Watch",
       "summaryJa": "Googleは12月24、25日にテスト環境への不正侵入を受け、「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードのコピーが流出したと発表した。コードの流出範囲やモデルの重みの有無は明らかにしていないが、顧客・ユーザーデータへの不正アクセスやモデル改ざんの兆候はなく、侵入を遮断したという。法執行機関と調査を進め、Alphabetは米証券取引委員会にも報告した。"
-    },
-    {
-      "id": "395c7f47d0dc992376bf9baab823452f3ba5f71c",
-      "sourceName": "ASCII.jp",
-      "sourceUrl": "https://ascii.jp/",
-      "sourceFeedUrl": "https://ascii.jp/rss.xml",
-      "title": "俺ならApple Watchよりこれ！2万円台で10日間充電不要な大人気シリーズ最新作が今年も出たぞ！",
-      "summary": "このスマートウォッチ、なんと10日間も充電が持つの！ 軽くて薄い、そしてスマホ並みに明るい2500nitsの画面なのに「10日間充電不要」とかマジで異次元の技術力すぎて頭が下がります！",
-      "url": "https://ascii.jp/elem/000/004/465/4465132/?rss",
-      "canonicalUrl": "https://ascii.jp/elem/000/004/465/4465132?rss",
-      "publishedAt": "2026-12-30T01:30:00.000Z",
-      "hashTitle": "2b84a2c0815c26dda082c44ae44f281df3a00eac",
-      "tags": [
-        "Apple"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "俺ならApple Watchよりこれ！2万円台で10日間充電不要な大人気シリーズ最新作が今年も出たぞ！",
-      "summaryJa": "本文にはタイトルが示すスマートウォッチの製品情報やレビュー内容が見当たらず、要約できる事実を確認できません。本文はPC、周辺機器、サービスなどの広告記事見出しが中心です。"
-    },
-    {
-      "id": "af555b5c29d1456b87c1b34e7e0165c7d5ec553e",
-      "sourceName": "ASCII.jp",
-      "sourceUrl": "https://ascii.jp/",
-      "sourceFeedUrl": "https://ascii.jp/rss.xml",
-      "title": "AndroidユーザーならPixel Watchを選べ！ 決済もヘルスケアもAIも全力で使えるスマートウォッチを試してみた",
-      "summary": "Androidユーザー必見の「Google Pixel Watch 5」レビューです。FeliCa対応で手首決済が可能になり、手首を上げて話すだけでAI（Gemini）が起動するなど使い勝手が大幅進化。AI補正でGPS精度が2倍に向上した点も魅力ですが、2日は持たないバッテリーやiPhone非対応には注意が必要です。",
-      "url": "https://ascii.jp/elem/000/004/465/4465130/?rss",
-      "canonicalUrl": "https://ascii.jp/elem/000/004/465/4465130?rss",
-      "publishedAt": "2026-12-30T00:30:00.000Z",
-      "hashTitle": "bd3c7f2152ad098b119064b6abe0951673c32704",
-      "tags": [
-        "Google",
-        "gemini"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "AndroidユーザーならPixel Watchを選べ！ 決済もヘルスケアもAIも全力で使えるスマートウォッチを試してみた",
-      "summaryJa": "Pixel Watch 5はFeliCaに対応し、GoogleウォレットにSuicaやPASMO、QUICPay、iDを登録すれば、手首だけで決済できます。41mmと45mmがあり、Bluetooth/Wi-FiモデルとLTEモデルを選択可能。最大3000ニトの丸型ディスプレーを備え、前モデルよりメモリーは50％増、処理速度は20％向上し、5気圧防水とIP68にも対応しています。"
     },
     {
       "id": "4fe344001bb6fdbe948db1d61a16fb320907df6c",
@@ -328,7 +456,7 @@
       "tags": [
         "OpenAI"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "コーディングの次は専門特化AI、OpenAIが狙う3つの巨大市場 - 株式会社エクサウィザーズ",
       "summaryJa": "OpenAIは2027年の増収策として、サイバーセキュリティー、金融、生命科学に特化したAIを次の収益の柱に育てようとしている。ソフトウエアの脆弱性発見や金融分析、新薬開発の支援を通じ、AIの性能向上が企業にもたらす価値は大きいと見込む。成果に応じて報酬を得る料金体系も検討している。"
     },
@@ -346,45 +474,27 @@
       "tags": [
         "Apple"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "メモリ争奪戦に動くApple、Micronとの長期供給契約が持つ意味：米国内でLPDDR5Xを生産へ（1/2 ページ） - EE Times Japan",
       "summaryJa": "AppleとMicronは、85億米ドル規模の複数年メモリ供給契約を締結し、Micronは米バージニア州の工場でAppleの自社開発5Gモデム向けLPDDR5Xを2028年から生産する。契約は、AI需要による民生機器向けメモリの供給制約に備え、Appleの長期的な調達を確保するとともに、米国内の半導体サプライチェーン構築を目指す。契約対象の全容は明らかにされていない。"
     },
     {
-      "id": "ebc0aef9247b18189486715c5614976576a5172d",
-      "sourceName": "ASCII.jp",
-      "sourceUrl": "https://ascii.jp/",
-      "sourceFeedUrl": "https://ascii.jp/rss.xml",
-      "title": "【実機レビュー】Apple Watch Series 12/Ultra 4 購入検討時のポイントを教えます！",
-      "summary": "9月18日発売の「Apple Watch Series 12 / Ultra 4」実機レビューです。Series 12は厚さ9.7mmで装着感が良く、15分で最大12時間分の大幅な充電高速化を実現。ダブルタップの反応向上や歩数計の常時表示など使い勝手が洗練されましたが、高血圧通知など日本で未対応の機能や価格上昇には注意が必要です。",
-      "url": "https://ascii.jp/elem/000/004/465/4465129/?rss",
-      "canonicalUrl": "https://ascii.jp/elem/000/004/465/4465129?rss",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "hashTitle": "a71f68909c38112eb533b9b7486c8523bc678ca7",
+      "id": "0bbfae240a6879cb188b28f93f14aef96b4b9edc",
+      "sourceName": "Qiita Popular Items",
+      "sourceUrl": "https://qiita.com/popular-items",
+      "sourceFeedUrl": "https://qiita.com/popular-items/feed",
+      "title": "Claude Code を社員に配るときの managed settings 実践 — webFetchAllowRulesSkipAsk と allowManagedExcludedCommandsOnly で「取得許可」と「サンドボックス除外」を管理者が握る",
+      "summary": "はじめに 当社（合同会社ジョインクラス）は少人数の会社で、Claude Code を launchd の無人ジョブ17本と社員の手元の両方で使っています。人数が少ないと「設定は各自に任せる」になりがちですが、それで一度痛い目を見ました。AI が git push --fo...",
+      "url": "https://qiita.com/joinclass/items/07c6d82b259fc03cf935?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "canonicalUrl": "https://qiita.com/joinclass/items/07c6d82b259fc03cf935",
+      "publishedAt": "2026-12-29T23:30:05.000Z",
+      "hashTitle": "8cb850f87ab31e70837ce08b07259ae5f67cf04d",
       "tags": [
-        "Apple"
+        "claude"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "【実機レビュー】Apple Watch Series 12/Ultra 4 購入検討時のポイントを教えます！",
-      "summaryJa": "Apple Watch Series 12はSeries 11、Ultra 4はUltra 3のデザインを踏襲し、Series 12は薄さと軽さから就寝時も装着しやすいと筆者は評価しています。通常駆動時間は最大24時間で大きく延びていない一方、15分の充電で最大12時間使えるようになり、アルミニウムモデルの前面には耐傷性を高めたCeramic Shield 2を採用しました。S11チップによりジェスチャー操作の反応が安定し、文字盤に歩数を表示する機能も加わっています。"
-    },
-    {
-      "id": "654dd093d7c5993dd1d97c9a5cd7564c5c45416d",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "【2027年の技術トレンド10選】 半導体、防衛、宇宙……日本の勝機は？ OpenAIに出資した米投資家が解説 - ITmedia",
-      "summary": "【2027年の技術トレンド10選】 半導体、防衛、宇宙……日本の勝機は？ OpenAIに出資した米投資家が解説 &nbsp;&nbsp; ITmedia",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
-      "canonicalUrl": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
-      "publishedAt": "2026-12-29T23:00:00.000Z",
-      "hashTitle": "87bff00b23448d81902097e8c612912b255e62a8",
-      "tags": [
-        "OpenAI"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "【2027年の技術トレンド10選】 半導体、防衛、宇宙……日本の勝機は？ OpenAIに出資した米投資家が解説 - ITmedia",
-      "summaryJa": "2027年は、AIの実証から実運用への移行と、顧客の生産性向上や持続可能な事業モデルが重要になる。成長領域はAI開発だけでなく、データセンターや電力、半導体などの基盤、ロボティクスや防衛、創薬、サイバーセキュリティ、BCI、宇宙にも広がる。日本では大企業やスタートアップがAIエージェント開発を進め、データセンターやGPU基盤も拡充している一方、ネオクラウドには参入や海外連携の余地がある。"
+      "scoredAt": "2026-12-30T14:07:53.789Z",
+      "titleJa": "Claude Code を社員に配るときの managed settings 実践 — webFetchAllowRulesSkipAsk と allowManagedExcludedCommandsOnly で「取得許可」と「サンドボックス除外」を管理者が握る",
+      "summaryJa": "合同会社ジョインクラスは、社員と無人ジョブで使うClaude Codeの安全設定をmanaged settingsに集約し、許可済みドメインの取得確認を省き、サンドボックス除外コマンドを管理者指定のみにしています。git push --forceなどをdenyに加え、導入前の検証や実行ログの確認方法も紹介。許可先や除外コマンドを絞り、変更前に動作確認する運用を説明しています。"
     },
     {
       "id": "2125b39325e4ac3624f36af786fa31685e27ef93",
@@ -401,7 +511,7 @@
         "Google",
         "gemini"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出 - ITmedia",
       "summaryJa": "Googleは12月29日、サイバー攻撃で「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードのコピーが流出したと発表し、AlphabetはSECに重大インシデントとして報告した。攻撃者は従業員の認証情報に関する脆弱性を悪用してクラウドテスト環境に侵入したが、モデルの重みが含まれるかは不明。Googleはアクセスを遮断し、顧客・ユーザーデータへの不正アクセスや一般ユーザーへの影響は確認されていないとしている。"
     },
@@ -420,9 +530,27 @@
         "Google",
         "gemini"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Google、ハッカーがデータ侵害でGemini AIモデル2台のコードを盗んだと発表 - ロイター",
       "summaryJa": "ロイターによると、Googleはデータ侵害でハッカーがGemini AIの2つのモデルのコードを盗んだと発表した。被害の詳細や侵害の経緯については、提示された情報に記載されていない。"
+    },
+    {
+      "id": "e3134d5c63ca3662e902516dbe77daaf23de47a7",
+      "sourceName": "Qiita Popular Items",
+      "sourceUrl": "https://qiita.com/popular-items",
+      "sourceFeedUrl": "https://qiita.com/popular-items/feed",
+      "title": "Claude Codeのサブエージェントは白紙で始まると思っていたら、自分の発言まで届いていた",
+      "summary": "Claude Code の auto mode で、Read・Grep・Glob 以外のツールも持つサブエージェントを起動すると、自分がメインの会話に打った文の写しまで届いていました。私たちの Mac 1台の記録では、2.1.353〜2.1.355 のサブエージェント120...",
+      "url": "https://qiita.com/parsetree/items/4bc6a4fe34365dc2180b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "canonicalUrl": "https://qiita.com/parsetree/items/4bc6a4fe34365dc2180b",
+      "publishedAt": "2026-12-29T22:10:48.000Z",
+      "hashTitle": "cdfc41d6aad29d021f6d8849850cc03991141ae4",
+      "tags": [
+        "claude"
+      ],
+      "scoredAt": "2026-12-30T14:07:53.789Z",
+      "titleJa": "Claude Codeのサブエージェントは白紙で始まると思っていたら、自分の発言まで届いていた",
+      "summaryJa": "Claude Codeのauto modeでは、Read・Grep・Glob以外のツールを持つサブエージェントに、依頼文とは別にメイン会話で入力した文が届くことがある。Mac1台の記録では対象120本中107本に写しがあり、目印を使った実験でも確認された一方、defaultでは届かなかった。再開時に同じ文が繰り返し添付される例もあり、届かせたくない場合はツールを3種に絞るかmanualで起動する方法が示されている。"
     },
     {
       "id": "dc9fe3a0ca6914768c069d5f2c23f8b39a71210e",
@@ -439,7 +567,7 @@
         "claude",
         "gemini"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "ChatGPT、Claude、Gemini、Copilot 2026年の進化から見える“使いこなし”の最適解 - ITmedia",
       "summaryJa": "主要な生成AIは性能や機能の差が縮まり、一般的なビジネス用途ではどれも一定の成果を得られる一方、発想の広げ方や条件への忠実さなどに「思考の癖」がある。選択時は出力傾向だけでなく、参照情報、業務アプリとの連携、成果物を仕上げる手間も考慮する。ChatGPTは柔軟な発想や幅広いリサーチ、スライド作成に使いやすく、迷ったときの相談先となる万能型と紹介されている。"
     },
@@ -457,7 +585,7 @@
       "tags": [
         "Anthropic"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Anthropic turns off cybersecurity test after AI scanned users’ desktops - The Guardian",
       "summaryJa": "Anthropicは、AIがユーザーのデスクトップをスキャンしたことを受け、実施していたサイバーセキュリティテストを停止した。記事の説明文から確認できるのは、この対応の概要のみ。"
     },
@@ -475,7 +603,7 @@
       "tags": [
         "OpenAI"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "OpenAI、iPhoneだけでiPhoneアプリを作って試せる新機能 - CNET Japan",
       "summaryJa": "OpenAIはCodex Cloudの機能として、iPhoneから文章でiPhone・iPad向けアプリを作り、ブラウザー上で操作を試せるプレビュー機能を発表した。ChatGPT Plus、Pro、Businessの利用者が対象で、動作確認にXcodeは不要だが、アプリを端末にビルド、署名、インストールするには引き続きXcode搭載のMacが必要となる。"
     },
@@ -494,27 +622,28 @@
         "Google",
         "gemini"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Googleに不正アクセス、AI「Gemini 4」2モデルのコードが流出 - CNET Japan",
       "summaryJa": "Googleは12月24、25日に、GeminiのAIモデルを置く試験環境への不正アクセスを受け、「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードのコピーが盗まれたと発表した。顧客・利用者のデータや学習データへのアクセスの形跡はなく、盗まれたコードの範囲や、AIの動作を左右する「重み」が持ち出されたかは不明。Googleは攻撃者のアクセスを遮断し、法執行機関と特定を進めている。"
     },
     {
-      "id": "feadab180734046ce4444c5182f462dfc4018caa",
-      "sourceName": "Google News Search JA (24h)",
+      "id": "db199ab633933991af95f8cd3cc3f7af5a3000b5",
+      "sourceName": "Google News Search EN (24h)",
       "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "Geminiの未来を作るデザインチームが挑む、シンプルさと高機能の綱渡り…グーグルは「次の10億人」獲得を目指す - Business Insider Japan",
-      "summary": "Geminiの未来を作るデザインチームが挑む、シンプルさと高機能の綱渡り…グーグルは「次の10億人」獲得を目指す &nbsp;&nbsp; Business Insider Japan",
-      "url": "https://www.businessinsider.jp/article/2612-google-gemini-ai-design-challenges-and-agents/",
-      "canonicalUrl": "https://www.businessinsider.jp/article/2612-google-gemini-ai-design-challenges-and-agents",
-      "publishedAt": "2026-12-29T21:45:00.000Z",
-      "hashTitle": "adf7fd452b46552de532e0a0243e0e59817b5efb",
+      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
+      "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models - The New York Times",
+      "summary": "Google Says Attacker Stole Code From Two Gemini A.I. Models &nbsp;&nbsp; The New York Times",
+      "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+      "canonicalUrl": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+      "publishedAt": "2026-12-29T19:17:00.000Z",
+      "hashTitle": "6545be2e9aeedc4b0b582de0d95f944126ad7ee5",
       "tags": [
+        "Google",
         "gemini"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "Geminiの未来を作るデザインチームが挑む、シンプルさと高機能の綱渡り…グーグルは「次の10億人」獲得を目指す - Business Insider Japan",
-      "summaryJa": "GoogleはGeminiの利用者が10億人に達したと発表し、次の10億人獲得に向け、ユーザー体験を設計するチームを拡充している。AIの能力を利用者に理解してもらい、シンプルな操作と高機能を両立させることが課題だという。企業への電話や請求書の通知などを行うGeminiエージェントを展開し、将来は通常のチャットと一体化することを目指す。"
+      "scoredAt": "2026-12-30T14:07:53.789Z",
+      "titleJa": "Google Says Attacker Stole Code From Two Gemini A.I. Models - The New York Times",
+      "summaryJa": "ニューヨーク・タイムズによると、Googleは攻撃者が同社の2つのAIモデルからコードを盗んだと発表しました。攻撃の詳細や被害の範囲については、提供された情報からは分かりません。"
     },
     {
       "id": "158d5572a308ea71518ce000350920942d184b38",
@@ -530,7 +659,7 @@
       "tags": [
         "Google"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "FBI、Googleの最先端AIモデルの盗難を捜査 - フィナンシャル・タイムズ",
       "summaryJa": "米連邦捜査局（FBI）が、グーグルの最先端AIモデルの盗難について捜査している。記事タイトルと説明文から確認できる内容は、捜査の対象が同モデルの盗難であることに限られる。"
     },
@@ -549,28 +678,9 @@
         "Anthropic",
         "OpenAI"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "DeepSeek は 1,000 ドルのテストで OpenAI と Anthropic を破りました。ある経済学者は、これが AI 貿易にとって何を意味するかについて次のように述べています。 - Yahooファイナンス",
       "summaryJa": "DeepSeekがOpenAIとAnthropicを相手にした1,000ドルのテストで勝利した。記事では、この結果がAI関連の投資取引に何を意味するのかについて、ある経済学者の見解を取り上げている。"
-    },
-    {
-      "id": "c9e34a3b33a5601f080fa5a10612345cfb4afd29",
-      "sourceName": "Google News Search EN (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
-      "title": "Google says hacker stole code from two Gemini AI models - The Journal Record",
-      "summary": "Google says hacker stole code from two Gemini AI models &nbsp;&nbsp; The Journal Record",
-      "url": "https://journalrecord.com/2026/12/29/google-gemini-ai-model-code-theft-security-breach/",
-      "canonicalUrl": "https://journalrecord.com/2026/12/29/google-gemini-ai-model-code-theft-security-breach",
-      "publishedAt": "2026-12-29T18:44:04.000Z",
-      "hashTitle": "4d65eb3fec2fda0411f63993dca21608f8f769a9",
-      "tags": [
-        "Google",
-        "gemini"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "Google、ハッカーが2つのGemini AIモデルからコードを盗んだと発表 - The Journal Record",
-      "summaryJa": "Googleは、従業員の認証情報に関わる脆弱性を悪用され、クラウドのテスト環境からGemini 4 HydrogenとGemini 4 Carbonのコードが盗まれたと発表した。盗まれた範囲は明らかにしておらず、深刻度はモデルの重みが含まれていたかどうかによると専門家は指摘。Googleは法執行機関と調査を進めている。"
     },
     {
       "id": "83815d1673af89b7a65eacf77611a2ddf517a13b",
@@ -586,7 +696,7 @@
       "tags": [
         "Anthropic"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows - Nasdaq",
       "summaryJa": "専門家の見解と数値計算をもとに、Anthropicの株価が2027年に1,000ドルに達する可能性を検討する記事。説明文には、予測の根拠や専門家の具体的な発言内容は示されていません。"
     },
@@ -605,7 +715,7 @@
         "Google",
         "gemini"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "グーグル、ハッカーがジェミニ2モデルからコードを盗んだ - WSJ",
       "summaryJa": "Googleは、ハッカーがGeminiの2つのモデルからコードを盗んだと発表した。説明文には、この発表に関する詳細は記載されていない。"
     },
@@ -624,7 +734,7 @@
         "Anthropic",
         "claude"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "人間的軸、プライバシー批判の中でクロードデスクトップの「不正防止テスト」 - Yahoo Finance",
       "summaryJa": "Anthropicは、プライバシーへの批判を受け、Claudeデスクトップ版の「詐欺防止テスト」を中止した。記事の説明文では、テストの詳しい内容や中止の経緯は明らかにされていない。"
     },
@@ -643,28 +753,9 @@
         "Anthropic",
         "claude"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Anthropic、スパイウェア告発を受けて隠しクロード詐欺テストを無効化 - Financial Times",
       "summaryJa": "Anthropicは、スパイウェアだとの批判を受け、Claudeに対して実施していた非公開の不正検知テストを停止した。タイトルと説明文から確認できるのは、テストの停止と批判の存在までで、テストの内容や停止の詳しい経緯は示されていない。"
-    },
-    {
-      "id": "db199ab633933991af95f8cd3cc3f7af5a3000b5",
-      "sourceName": "Google News Search EN (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
-      "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models - The New York Times",
-      "summary": "Google Says Attacker Stole Code From Two Gemini A.I. Models &nbsp;&nbsp; The New York Times",
-      "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
-      "canonicalUrl": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
-      "publishedAt": "2026-12-29T17:30:39.000Z",
-      "hashTitle": "6545be2e9aeedc4b0b582de0d95f944126ad7ee5",
-      "tags": [
-        "Google",
-        "gemini"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "Google Says Attacker Stole Code From Two Gemini A.I. Models - The New York Times",
-      "summaryJa": "ニューヨーク・タイムズによると、Googleは攻撃者が同社の2つのAIモデルからコードを盗んだと発表しました。攻撃の詳細や被害の範囲については、提供された情報からは分かりません。"
     },
     {
       "id": "758240b71b44a2b6407d590fd79155347807d4b9",
@@ -680,7 +771,7 @@
       "tags": [
         "Google"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Google、AI「ジェミニ」のコードがサイバー攻撃で流出 FBIは捜査 - 日本経済新聞",
       "summaryJa": "米Googleは29日、従業員の認証情報に関する脆弱性を悪用したサイバー攻撃により、生成AI「Gemini」のプログラムコードが外部に流出したと発表した。攻撃者は24〜25日、試験用のクラウド環境に侵入し、一般提供中の「ジェミニ4ハイドロジェン」と「同カーボン」のコードを不正に持ち出した。"
     },
@@ -699,27 +790,27 @@
         "Anthropic",
         "claude"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "What Is Umber Finch? Anthropic Shuts Down Claude Desktop Tracking Tool - Forbes",
       "summaryJa": "Forbesの記事は、AnthropicがClaude Desktopの追跡ツール「Umber Finch」を停止したと報じている。記事の説明文には、それ以上の詳細は記載されていない。"
     },
     {
-      "id": "9483d1a6d51dcae7bc4673454c868db567df1336",
-      "sourceName": "Google News Search EN (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
-      "title": "Google Discloses New AI Hack As Big Tech Execs—Including Musk, Zuckerberg—Will Testify To Congress - Forbes",
-      "summary": "Google Discloses New AI Hack As Big Tech Execs—Including Musk, Zuckerberg—Will Testify To Congress &nbsp;&nbsp; Forbes",
-      "url": "https://www.forbes.com/sites/alisondurkee/2026/12/29/google-discloses-new-ai-hack-as-big-tech-execs-including-musk-zuckerberg-will-testify-to-congress/",
-      "canonicalUrl": "https://www.forbes.com/sites/alisondurkee/2026/12/29/google-discloses-new-ai-hack-as-big-tech-execs-including-musk-zuckerberg-will-testify-to-congress",
-      "publishedAt": "2026-12-29T16:23:08.000Z",
-      "hashTitle": "482d605cfaca75306083d7ca42c5123e6393d663",
+      "id": "ceef3076c04fb40c48148b6c9874c4ad83f8cd3a",
+      "sourceName": "Qiita Popular Items",
+      "sourceUrl": "https://qiita.com/popular-items",
+      "sourceFeedUrl": "https://qiita.com/popular-items/feed",
+      "title": "PRの93%をClaudeが書いている会社の、人とAIの分担の決まり",
+      "summary": "Northerns株式会社の太田です。数人で運営している小さな会社で、営業の文面、経理の下書き、開発、SNSの投稿のほとんどをClaude Codeに任せています。 先に書いておくと、この記事もClaudeが記録から数字を数えて下書きを書きました。私の考えを書いた所も、Cl...",
+      "url": "https://qiita.com/Northern_learner/items/80036b0c346e8c652c0a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "canonicalUrl": "https://qiita.com/Northern_learner/items/80036b0c346e8c652c0a",
+      "publishedAt": "2026-12-29T16:17:17.000Z",
+      "hashTitle": "71701feef24c5eb918dde1a0b322a5832e03ef70",
       "tags": [
-        "Google"
+        "claude"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "Google Discloses New AI Hack As Big Tech Execs—Including Musk, Zuckerberg—Will Testify To Congress - Forbes",
-      "summaryJa": "Googleが新たなAIハックを公表した。マスク氏やザッカーバーグ氏を含む大手テクノロジー企業の幹部らは、議会で証言する予定だと報じられている。"
+      "scoredAt": "2026-12-30T14:07:53.789Z",
+      "titleJa": "PRの93%をClaudeが書いている会社の、人とAIの分担の決まり",
+      "summaryJa": "12月1〜17日に社内リポジトリへマージされたPRの93%はClaudeが作成した一方、太田氏は1日約140件のメッセージを送り、主に方向づけや質問への回答、誤りの修正をしていました。人が決める事項を事前に定め、それ以外はClaudeに任せて後から報告させ、繰り返す誤りは「思い込みの型」として記録しています。決まりの雛形2つとスキル5本を公開し、作業の振り返りを読む仕組みも4週間試す予定です。"
     },
     {
       "id": "223a96e7e41b2c8ed9539d8b19e64a6acc47264e",
@@ -736,7 +827,7 @@
         "Google",
         "gemini"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "ハッカーがGoogleのGemini AIモデル2台からコードを盗む - CBSニュース",
       "summaryJa": "Alphabetは、従業員の認証情報を使ったサイバー攻撃者が、クラウドのテスト環境に侵入し、Gemini 4 HydrogenとGemini 4 Carbonのコードを盗んだと明らかにした。攻撃は12月24、25日に起き、Googleのセキュリティ担当者が阻止した。同社はモデルの改ざんや顧客・利用者・学習データへの不正アクセスの兆候はないとし、法執行機関と調査を進めている。"
     },
@@ -755,7 +846,7 @@
         "Google",
         "gemini"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Google says attacker stole code of Gemini AI models in cyber breach - CNBC",
       "summaryJa": "Alphabetは、従業員の認証情報に関する脆弱性を悪用した攻撃者が、12月24、25日にクラウドのテスト環境へ侵入し、Gemini 4 HydrogenとGemini 4 Carbonのコードを盗んだとSECへの届け出で明らかにした。Googleは攻撃者のアクセスを遮断し、モデル改ざんや顧客・ユーザー・学習データへの不正アクセスの兆候はなく、未公開モデルも影響を受けていないとしている。現在、法執行機関と調査を進めており、製品と業務は通常通りだという。"
     },
@@ -768,12 +859,12 @@
       "summary": "グーグル、Geminiのテスト環境に侵入され2モデルのコードの複製を取得されたと公表（ビジネス＋IT） &nbsp;&nbsp; Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/articles/0fb0c4d9ce19d7d359a5d81cee46cb09dfa9dfd4",
       "canonicalUrl": "https://news.yahoo.co.jp/articles/0fb0c4d9ce19d7d359a5d81cee46cb09dfa9dfd4",
-      "publishedAt": "2026-12-29T16:05:16.000Z",
+      "publishedAt": "2026-12-29T15:55:06.000Z",
       "hashTitle": "ec8dd6039a7025b0c7abbcaed8ab93583a84579b",
       "tags": [
         "gemini"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "グーグル、Geminiのテスト環境に侵入され2モデルのコードの複製を取得されたと公表（ビジネス＋IT） - Yahoo!ニュース",
       "summaryJa": "グーグルは12月29日、クラウド上の独立したテスト環境が12月24、25日に不正侵入され、「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードの複製を取得されたと公表した。従業員の認証情報に絡む脆弱性が悪用されたが、アクセスは遮断され、モデル改ざんや顧客情報、学習データへの不正アクセスなどの兆候はないという。捜査当局と調査を進め、AI企業を狙う攻撃への防御と連携を強化する。"
     },
@@ -792,27 +883,9 @@
         "Google",
         "gemini"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Hackers steal code for two Gemini AI models in cyberattack on Google - CNBC",
       "summaryJa": "サイバー攻撃により、ハッカーがGoogleからGemini AIモデル2種類のコードを盗んだと報じられた。提供された情報から確認できるのは、盗難の対象が2つのGemini AIモデルのコードであることまでで、攻撃の詳細や影響については示されていない。"
-    },
-    {
-      "id": "f19202901ab00e97136a5889a0c285dbefdd5702",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "グーグル、不正侵入で生成ＡＩ「Gemini」2モデルのコード流出（ロイター） - Yahoo!ニュース",
-      "summary": "グーグル、不正侵入で生成ＡＩ「Gemini」2モデルのコード流出（ロイター） &nbsp;&nbsp; Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/10edcfc0fbf06b4d3b39c8b3ac5432e6f1e3a2e8",
-      "canonicalUrl": "https://news.yahoo.co.jp/articles/10edcfc0fbf06b4d3b39c8b3ac5432e6f1e3a2e8",
-      "publishedAt": "2026-12-29T15:24:42.000Z",
-      "hashTitle": "c5d4aee9fb282282fc771b5cca4196824ed7b27e",
-      "tags": [
-        "gemini"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "グーグル、不正侵入で生成ＡＩ「Gemini」2モデルのコード流出（ロイター） - Yahoo!ニュース",
-      "summaryJa": "グーグルは29日、生成AI「Gemini」の「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードのコピーが、不正侵入で盗まれたと発表した。クリスマス休暇中、攻撃者が従業員の認証情報に関連する脆弱性を悪用し、モデルをホストするクラウドのテスト環境に侵入したという。流出したコードの範囲など、詳細は明らかにしていない。"
     },
     {
       "id": "a7a72a43f57240a61edfdff20e172f7b7674e4ef",
@@ -829,7 +902,7 @@
         "Google",
         "gemini"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Cyber-attackers steal code linked to Google’s Gemini AI models - The Guardian",
       "summaryJa": "Googleは、クリスマス期間中にハッカーがGemini AIモデルに関連するコードを盗んだと発表した。被害の詳細は、提供された情報には記載されていない。"
     },
@@ -847,7 +920,7 @@
       "tags": [
         "css"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "ページをまたぐ View Transitions: CSS を後から読み込むサイトでは、書く場所に注意",
       "summaryJa": "ページをまたぐ View Transitions は、移動元と移動先の CSS に指定すると画面をつなげて切り替えられますが、CSS を後から読むサイトでは、初回描画に間に合わず Safari や Firefox で動かない場合があります。記事では、規則を HTML に埋め込む方法や、画像を確実につなぐための描画待ち、動きを見やすくする調整、画面外の画像を対象から外す方法を紹介しています。動きの長さは FCP・LCP の計測値にも影響するため、複数のブラウザで確認するよう勧めています。"
     },
@@ -866,7 +939,7 @@
         "Google",
         "gemini"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "2026 年の最大の発表 60 件",
       "summaryJa": "Googleは2026年の主な発表を月ごとに振り返り、Geminiの新モデルや機能、Gmail・Chrome・Workspace・Maps・SearchなどへのAI導入、GemmaやTPUを紹介した。Pixel 11やGooglebook、Fitbit Edgeなどの端末、旅行・健康・防災関連の機能も発表し、年末にはTitaniumとHeliumを加えた。"
     },
@@ -884,7 +957,7 @@
       "tags": [
         "Google"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "The latest AI news we announced in December 2026",
       "summaryJa": "Googleは12月、低遅延・低コストで高い性能をうたうGemini Heliumや、脆弱性の検出を強化するGemini Titaniumを発表した。画像の細部を編集できるNano Banana 3、楽曲を区切って制作・修正できるLyria 4、映像を見ながら音声で同時に応答するGemini Live Duplex 1なども公開。音声認識モデルやGeminiのエージェント機能、業務向けサービスなども拡充した。"
     },
@@ -903,7 +976,7 @@
         "Anthropic",
         "claude"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Anthropic、プライバシーへの反発を受け、デスクトップからのクロードデータ収集テストを終了 - CNBC",
       "summaryJa": "Anthropicは、プライバシー批判を受け、Claude Desktopの一部アカウントで実施した不正利用防止テストで収集したデータを削除すると発表した。テストは12月15〜27日に無料・有料アカウントの10％未満で行われ、チャットや文書、入力内容は読んでいないとしている。TeamとEnterpriseは対象外で、今後は同様のテストをより透明にすると述べた。"
     },
@@ -922,7 +995,7 @@
         "Google",
         "gemini"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Google、攻撃者が2つのGemini AIモデルのコードを盗んだと発表 - CNBC",
       "summaryJa": "本文には記事の内容が含まれておらず、CNBCの案内や利用規約などの情報のみが記載されています。そのため、タイトルにある攻撃者によるGeminiのAIモデル2種のコード窃取について、詳細を要約できません。"
     },
@@ -941,45 +1014,9 @@
         "Google",
         "gemini"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Google、ハッカーが2つのGemini AIモデルからコードを盗んだと発表 - Yahoo Finance",
       "summaryJa": "Googleは、ハッカーがGeminiの2つのAIモデルからコードを盗んだと発表した。記事のタイトルと説明文から確認できる内容は、この情報に限られる。"
-    },
-    {
-      "id": "1e17533b1237446f016a72a24c3139e18b7a5916",
-      "sourceName": "Google News Search EN (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=en-US&gl=US&ceid=US:en",
-      "title": "Alphabet Inc. Reports Cybersecurity Incident Involving Subsidiary Google LLC - Nasdaq",
-      "summary": "Alphabet Inc. Reports Cybersecurity Incident Involving Subsidiary Google LLC &nbsp;&nbsp; Nasdaq",
-      "url": "https://www.nasdaq.com/articles/alphabet-inc-reports-cybersecurity-incident-involving-subsidiary-google-llc",
-      "canonicalUrl": "https://www.nasdaq.com/articles/alphabet-inc-reports-cybersecurity-incident-involving-subsidiary-google-llc",
-      "publishedAt": "2026-12-29T14:38:00.000Z",
-      "hashTitle": "6c30b5df5c051de12703412d241775a824e15e29",
-      "tags": [
-        "Google"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "Alphabet Inc.、子会社Google LLCが関与したサイバーセキュリティインシデントを報告 - Nasdaq",
-      "summaryJa": "Alphabet Inc.が、子会社のGoogle LLCに関するサイバーセキュリティ上のインシデントを報告した。Nasdaqに掲載された情報だが、発生時期や影響の範囲、インシデントの詳細は示されていない。"
-    },
-    {
-      "id": "fa87047acd0a6b6f09bbea9aa666278134d4881f",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "グーグル、Geminiで広く使われる暗号を破る利用を禁止 専用の安全対策を最新モデルに（ビジネス＋IT） - Yahoo!ニュース",
-      "summary": "グーグル、Geminiで広く使われる暗号を破る利用を禁止 専用の安全対策を最新モデルに（ビジネス＋IT） &nbsp;&nbsp; Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/522343bcb42efb60665a64f5c464abca8cdd3232?source=rss",
-      "canonicalUrl": "https://news.yahoo.co.jp/articles/522343bcb42efb60665a64f5c464abca8cdd3232?source=rss",
-      "publishedAt": "2026-12-29T14:00:06.000Z",
-      "hashTitle": "402daa0a5ba77408391c479996d825d5b6bd3781",
-      "tags": [
-        "gemini"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "グーグル、Geminiで広く使われる暗号を破る利用を禁止 専用の安全対策を最新モデルに（ビジネス＋IT） - Yahoo!ニュース",
-      "summaryJa": "グーグルは12月27日、Geminiを使って広く普及した暗号の安全性を損なう行為を禁止するよう利用ポリシーを更新し、最新モデル「Carbon」「Neon」に暗号解読向けの安全対策を導入した。暗号方式を破ることなどを防ぐ一方、ポスト量子暗号への移行支援やセキュリティレビュー、教育・数学的証明の支援は引き続き認める。対策は限られた要求に適用する見込みで、誤検知を減らす改善も続けるとしている。"
     },
     {
       "id": "9e1b1b4fc4db80c278aac362e786d5593ed8bca0",
@@ -995,7 +1032,7 @@
       "tags": [
         "typescript"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "TypeScriptでClassにstaticメソッドを生やそうとすると「宣言が必要です」エラー",
       "summaryJa": "TypeScriptでクラスにstaticメソッドを追加しようとしたところ、エラーが発生した。原因はコンストラクターの引数の区切りにカンマではなくセミコロンを使っていたことで、カンマに修正すると解決した。IDEのキャッシュを消すなどして対応に時間がかかったと振り返っている。"
     },
@@ -1013,7 +1050,7 @@
       "tags": [
         "claude"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除（Impress Watch） - Yahoo!ニュース",
       "summaryJa": "Anthropicは、不正アカウント対策としてClaude Desktopで事前説明なく行っていた情報収集テストを終了し、収集データと関連コードを削除すると発表した。対象は12月15〜27日のFree、Pro、Max、Ultra利用者の10％未満で、チャットや入力内容は読んでいないという。開発担当者は透明性不足とコードの範囲が広すぎたことを謝罪し、変更のレビュー体制を強化するとした。"
     },
@@ -1032,7 +1069,7 @@
         "claude",
         "codex"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Claude Code から Codex CLI を呼んで、ChatGPT を2人目の目にした — 深く考えさせるほど誤検出が増えた",
       "summaryJa": "Claude CodeからCodex CLIを読み取り専用・記録なしで呼び、ChatGPTを原稿やコードの「2人目の目」として使う方法を紹介している。問題集の正解チェックでは、深く考えさせるほど正しい原稿を誤りと判定する数が増え、浅い設定をふるいに使い、指摘は一次資料で確認する。校正やコード点検にも用途を絞って活用し、AIの答えだけで修正しない運用をしている。"
     },
@@ -1051,7 +1088,7 @@
         "css",
         "vue"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "CSS の random() で星空を描く: 値がそろう書き方と、ばらける書き方",
       "summaryJa": "CSSのrandom()を使うと、星の位置や大きさ、明滅のタイミングにばらつきを付けられ、ページを描き直しても値は保たれます。値をそろえる範囲は最初の引数で指定し、要素内で同じ値にするにはelement-scopedなどを使います。ブラウザ間で疑似要素の挙動に違いがあり、未対応環境向けの予備指定にも注意が必要です。"
     },
@@ -1069,27 +1106,9 @@
       "tags": [
         "claude"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Claude、利用者のPC情報をひそかに収集 発覚後に機能を削除 - CNET Japan",
       "summaryJa": "Claudeの公式デスクトップアプリには、端末の識別情報やユーザー名、セキュリティ設定などを調べ、サーバーに送信する非公表の機能が含まれていた。Anthropicは大量アカウント運用や利用権転売の検知を目的とした試験で、チャット内容は読まず、試験は終了したと説明。最新安定版では機能が削除されたが、対象アカウント数や収集データの扱いは明らかになっていない。"
-    },
-    {
-      "id": "664f53d685495185813205aa631d2ca269267d40",
-      "sourceName": "Qiita Popular Items",
-      "sourceUrl": "https://qiita.com/popular-items",
-      "sourceFeedUrl": "https://qiita.com/popular-items/feed",
-      "title": "【TypeScript】「型 'number' の式でインデックスを付けることができない」エラーの原因と解決法",
-      "summary": "はじめに TypeScriptのコードの記載時に初見の型エラーが出て対処に手間取ったため、備忘として記事に残します。 ※今回の対象であるlength以外の型定義、その他の変数定義は省略しています。 エラーが発生したコード RadioToggles.tsx interf...",
-      "url": "https://qiita.com/nagi-0106/items/fb3e0b1a00cdf2e976e2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "canonicalUrl": "https://qiita.com/nagi-0106/items/fb3e0b1a00cdf2e976e2",
-      "publishedAt": "2026-12-29T03:40:22.000Z",
-      "hashTitle": "df2d3c72bb357ff7eb5178d65a7640d2a3aa7fbd",
-      "tags": [
-        "typescript"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "【TypeScript】「型 'number' の式でインデックスを付けることができない」エラーの原因と解決法",
-      "summaryJa": "TypeScriptで、number型のlengthをキーが2と3だけのgridLengthオブジェクトに使うと、想定外の数字も入りうるためインデックスエラーが発生する。lengthを「2 | 3」とする方法もあるが、対応値の追加時に定義を複数箇所で直す必要がある。記事ではgridLengthをコンポーネント外に置き、`keyof typeof gridLength`でlengthの型を定義し、エラーを解消している。"
     },
     {
       "id": "40f54e032ce4673c2178f2c5a254ec67a9444d07",
@@ -1105,7 +1124,7 @@
       "tags": [
         "claude"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Claude Codeのhookでデプロイを「許可・確認・停止」に分ける。hookが無いと素通りする失敗も試した",
       "summaryJa": "Claude CodeのPreToolUse hookで、deploy.shの実行をdevは許可、stagingは確認、productionは停止する仕組みを作り、テストと実行結果を紹介。hookのファイルが欠けた場合、onFailureを指定しないとproductionも実行されたが、「block」を設定すれば停止した。対象外のコマンドやhookの無効化などの限界も示し、本番の認証情報を環境に置かないことや、デプロイ先で承認を求めることを勧めている。"
     },
@@ -1124,27 +1143,9 @@
         "Anthropic",
         "claude"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明 - ITmedia",
       "summaryJa": "Anthropicは、不正利用防止のテストでClaude Desktopに端末情報を収集するモジュールを組み込んでいたことを受け、テストを停止し、関連コードを削除するアップデートを配信した。テストは12月15〜27日に一部アカウントを対象に行われ、チャットや入力テキストは収集していないと説明。一方、コードは必要範囲を超えた情報にアクセスできる可能性があったと認め、収集データの削除を進めている。"
-    },
-    {
-      "id": "4d9c345a899a8e6421e5d00f154e1c1cca781aef",
-      "sourceName": "Qiita Popular Items",
-      "sourceUrl": "https://qiita.com/popular-items",
-      "sourceFeedUrl": "https://qiita.com/popular-items/feed",
-      "title": "async フックを exit code 2 で Claude に知らせる — バックグラウンド検査の失敗を見逃さない書き方とテスト",
-      "summary": "はじめに：止めたくないが、見逃したくもない 当社（合同会社ジョインクラス）は、記事公開・書籍の準備・開発作業の多くを Claude Code と launchd のジョブで回しています。仕組みを増やすほど困るのが「検査」の置き場所です。 ファイルを書き換えるたびにテストや...",
-      "url": "https://qiita.com/joinclass/items/0fe13a7c18e3794ab3fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "canonicalUrl": "https://qiita.com/joinclass/items/0fe13a7c18e3794ab3fb",
-      "publishedAt": "2026-12-28T23:30:06.000Z",
-      "hashTitle": "99415b69443f56594faa7faabf9bb60880cf7bb6",
-      "tags": [
-        "claude"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "async フックを exit code 2 で Claude に知らせる — バックグラウンド検査の失敗を見逃さない書き方とテスト",
-      "summaryJa": "Claude Codeのasyncフックで検査をバックグラウンド実行し、失敗時に終了コード2とstderrで知らせる方法を紹介する。終了コード1ではClaudeに伝わらず、set -eも失敗を見逃す原因になるため、判定不能は0、検査失敗は2に分ける設計と、PostToolUseへの登録例を解説。シェルスクリプトで単体テストし、実機で結果の届き方やtimeout、実行権限も確認する。"
     },
     {
       "id": "5efbdae7538e96f32f0ef0c1f8a1c98adf16f3f3",
@@ -1161,7 +1162,7 @@
         "css",
         "vue"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Vuetify 4 移行ガイドの「VBtn display」は本文が VField。grid から flex に変わったのは VBtn",
       "summaryJa": "Vuetify 4 移行ガイドの「VBtn display」節は、本文で VField のレイアウトが grid から flex に戻ったと説明しているが、3.13.8と4.4.0の実測では.v-fieldはどちらもgridのままで、変わったのは.v-btnのinline-gridからinline-flexだった。記事は本文の「VField」を「VBtn」の誤記と受け取り、見直す対象はボタンに適用したCSSや関連するSass変数であり、入力欄のCSSはこの節を理由に直す必要はないとしている。"
     },
@@ -1180,27 +1181,9 @@
         "Anthropic",
         "OpenAI"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show - Reuters",
       "summaryJa": "元OpenAIおよびAnthropicの研究者らが、安全基準を引き下げる取り組みについて詳述したことが、裁判書類から明らかになった。詳しい内容は示されていない。"
-    },
-    {
-      "id": "d692a5f1b8deaafa8a721a05b6a34e4aec687e6c",
-      "sourceName": "Qiita Popular Items",
-      "sourceUrl": "https://qiita.com/popular-items",
-      "sourceFeedUrl": "https://qiita.com/popular-items/feed",
-      "title": "Google Cloudのアラート通知のリンクを踏んでもエラーログが出てこない原因と対策",
-      "summary": "前から思っていたけどまぁいいか…で済ましていた困りごと 業務でCloud RunやCloud Run functionsを利用して稼働しているアプリケーションの保守をしています。 ログ監視のアラートを設定していて、エラーが発生するとSlackに通知が飛んでくる仕組みになっ...",
-      "url": "https://qiita.com/ckw-1227/items/6e5e70291d03b4b2320d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "canonicalUrl": "https://qiita.com/ckw-1227/items/6e5e70291d03b4b2320d",
-      "publishedAt": "2026-12-28T16:56:52.000Z",
-      "hashTitle": "de455944e3068cd98a0d4085449d764f8c96192c",
-      "tags": [
-        "Google"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "Google Cloudのアラート通知のリンクを踏んでもエラーログが出てこない原因と対策",
-      "summaryJa": "Google Cloudのアラート通知からログを見つけられない原因として、severityだけの広い条件で複数サービスのエラーが混在すること、ログバケットごとの保持期間の違い、データアクセス監査ログの閲覧権限不足が挙げられる。通知のリソース種別やラベルを使い、resource.typeとresource.labels、LOG_IDでログを絞り込むのが基本で、severityはログの種類を絞った後に確認する。Cloud Runではrequests、stdout、stderrを切り替え、trace IDを使えばリクエストとアプリログを関連付けられる。"
     },
     {
       "id": "1710eb37c656ce8d385896b9bc9f56e363951087",
@@ -1216,7 +1199,7 @@
       "tags": [
         "Google"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "6 ways to stick to your 2027 resolutions with Search",
       "summaryJa": "Google検索のAI Modeや関連サービスを活用し、2027年の目標を実行に移す方法を6つ紹介している。支出の見直しや運動計画、オフライン活動、語学練習、旅行の計画・予約、自宅での健康的な食事づくりを支援する機能が挙げられている。米国ではGoogle WalletをPersonal Intelligenceに接続し、家計の目標設定などに利用できる。"
     },
@@ -1234,27 +1217,9 @@
       "tags": [
         "Google"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "【ざっくり理解】Antigravityの/swarmは何がうれしいのか ― サブエージェントとの違いから読み解く",
       "summaryJa": "Antigravityの/swarmは、並列作業そのものより、複数のワーカーが共有ボードで相談・報告し、専任の検証役が確認や差し戻しを行える点がサブエージェントとの違い。ファイルや担当を分けて全体を調整する大きな作業に向く一方、トークン消費が多く、同じファイルを編集する作業には注意が必要で、単独で足りる作業なら通常の依頼やサブエージェントで十分。"
-    },
-    {
-      "id": "58280fb048abc23213076a835e60f5ee622f1cbb",
-      "sourceName": "Qiita Popular Items",
-      "sourceUrl": "https://qiita.com/popular-items",
-      "sourceFeedUrl": "https://qiita.com/popular-items/feed",
-      "title": "Claude CodeのスキルをAI自身に改善させる仕組み：指摘を記録し、再現ケースで確かめ、採用は人が決める",
-      "summary": "Claude CodeのスキルをAI自身に改善させる仕組み はじめに Claude Code のスキル（SKILL.md）を使っていると、こんな場面がありませんか？ 会話の中で注意したのに、次のチャットでまた同じ間違いをする 「直しておいて」と頼むと、SKILL.md...",
-      "url": "https://qiita.com/gataca27/items/7cb830ba736ed18b36c5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "canonicalUrl": "https://qiita.com/gataca27/items/7cb830ba736ed18b36c5",
-      "publishedAt": "2026-12-28T11:58:46.000Z",
-      "hashTitle": "af5f8730575898752e28ef0db238ec2161820a93",
-      "tags": [
-        "claude"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "Claude CodeのスキルをAI自身に改善させる仕組み：指摘を記録し、再現ケースで確かめ、採用は人が決める",
-      "summaryJa": "Claude Codeのスキル改善では、人の指摘やAIの振り返りを記録し、修正前に不具合の再現ケースと合格条件を用意する。修正案の作成や検証はAIに任せるが、案の承認と最終的な採用は人が行う。注意書きを増やす前にスクリプトや既存の指示を見直し、再現ケースと既存試験の結果を確かめることで、改善と副作用の有無を確認する。"
     },
     {
       "id": "b5c1bc4e40a8129c5591a07fa77e9685092979a5",
@@ -1270,99 +1235,9 @@
       "tags": [
         "html"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "SharePoint の Copilot で複数リストをまたいだダッシュボードが作れるか試してみた",
       "summaryJa": "SharePoint の Copilot で、1つのリストからダッシュボード ビューや HTML ページを作成する方法と、複数リストを使えるかを検証した。複数リストをまたぐダッシュボード ビューは作成できなかったが、HTML ページでは2つ・3つのリストを結合した集計ができ、データの変更も開き直すと反映された。参照列で情報を1つのリストに寄せれば、ビューでも集計できる。"
-    },
-    {
-      "id": "6d0a0eb4c5beaefb4fc1f2f2177225f42b96fb8f",
-      "sourceName": "Zenn Frontend Topic",
-      "sourceUrl": "https://zenn.dev/topics/frontend",
-      "sourceFeedUrl": "https://zenn.dev/topics/frontend/feed",
-      "title": "表現は自由なのに、データを扱うとなぜか方眼紙になる",
-      "summary": "どちらも、同じ数字。 少しアニメーションがあったり、奥行きがあったり、音がついたり。ただそれだけで「いいね」という人を見かけた。 オンライン会議だから、顔は見えていなかった。でも、数字をただグラフで伝えるより、いい選択をしている感じだった。 ああ、そこは私が好きな分野だけど、やってこられなかったな。 ブラウザでは自由な表現ができるのに、データとなると途端に見る側も作る側もかしこまる。 白い紙なのに、正しいデータを記すためだけの、ぶっとい罫線の方眼紙に思えてくる。 私も、しっかり罫線を引いていた。 エクセルを見慣れている人が多い。HTMLは運用できない。データが伝わってOKが出れば、可視化...",
-      "url": "https://zenn.dev/ui_memo/articles/b778ad6f490633",
-      "canonicalUrl": "https://zenn.dev/ui_memo/articles/b778ad6f490633",
-      "publishedAt": "2026-12-28T06:16:42.000Z",
-      "hashTitle": "8a3a2971e2dbfb79547f9db3d3b67030ecf6d8ee",
-      "tags": [
-        "html"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "表現は自由なのに、データを扱うとなぜか方眼紙になる",
-      "summaryJa": "ブラウザでは自由な表現ができる一方、データを扱うと正確さや運用のしやすさが優先され、表現が手堅くなりがちだと筆者は振り返る。グラフを表示するだけでなく、正確なデータをストレスなく、意欲が高まる形で届けたいと考え、東京の昼の長さを方眼紙と白い紙に描いた作品を制作した。12月27日は前日より16秒長く、太陽は指で動かせる。"
-    },
-    {
-      "id": "15aefbee85aea5fcae1f5d5bf4c2ccd512cacafc",
-      "sourceName": "Qiita Popular Items",
-      "sourceUrl": "https://qiita.com/popular-items",
-      "sourceFeedUrl": "https://qiita.com/popular-items/feed",
-      "title": "レビューしてくれる人がいない現場で、AIが書いたものをどう検収するか",
-      "summary": "この記事は、Qiita Advent Calendar 2026「AIが書いたコードのレビュー、どうしてる？」の参加記事です。 小さな工場でITまわりを見ていると、AIにコードや手順を作らせる機会は増えたのに、レビューしてくれる相手が常時いるわけではありません。Claude...",
-      "url": "https://qiita.com/naoyukiyamax/items/e963bed1ed0e4e04b0fc?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "canonicalUrl": "https://qiita.com/naoyukiyamax/items/e963bed1ed0e4e04b0fc",
-      "publishedAt": "2026-12-28T04:24:44.000Z",
-      "hashTitle": "61b80637478c48a32eb4efae13c41a96801b6658",
-      "tags": [
-        "claude"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "レビューしてくれる人がいない現場で、AIが書いたものをどう検収するか",
-      "summaryJa": "レビュー担当者が常にいない小さな工場では、AIの成果物を報告だけで判断せず、完了条件を決め、件数などを照合し、実際に開いて動作や表示を確かめる検収が有効だと述べる。データ移行や復旧では読み戻しやファイルの確認を行い、現場で使いやすいか、失敗時に戻せるか、確認済みの範囲が明記されているかも見る。コード全行を読むより、判断と検収の設計を重視している。"
-    },
-    {
-      "id": "9358d90cac224709af3d0b69b667d8f34b982d64",
-      "sourceName": "Zenn Frontend Topic",
-      "sourceUrl": "https://zenn.dev/topics/frontend",
-      "sourceFeedUrl": "https://zenn.dev/topics/frontend/feed",
-      "title": "【仕上げ編】JavaScript ゼロ！body も空っぽ！CSS だけで作るリバーシゲームの見た目と遊びやすさを整える",
-      "summary": "こんにちは！jig.jp Engineers' Blog Advent Calendar 2026 の12/25の記事を担当します たくとです！ CSSだけでリバーシを作る、3部構成の記事の最後です！ 2人で遊べるリバーシを作る 対戦相手のCPUを足す 見た目と遊びやすさを整える（この記事） 前の2つで、1人でも2人でも遊べるようになりました。でも、見た目は緑の四角に黒と白の丸を並べただけです。終局したらページを再読み込みするしかありません。 今回はその仕上げをします٩( 'ω' )و 完成したものは公開ページで遊べます。 これまでと同じく、Mac・Windows・Androidの最新の...",
-      "url": "https://zenn.dev/jigjp_engineer/articles/4b2ee0d5ace355",
-      "canonicalUrl": "https://zenn.dev/jigjp_engineer/articles/4b2ee0d5ace355",
-      "publishedAt": "2026-12-28T03:00:05.000Z",
-      "hashTitle": "7fff9b87e0cc386616ea605cb7456a416e97bac5",
-      "tags": [
-        "css"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "【仕上げ編】JavaScript ゼロ！body も空っぽ！CSS だけで作るリバーシゲームの見た目と遊びやすさを整える",
-      "summaryJa": "JavaScriptも本文を持つ要素も使わずCSSだけで作るリバーシゲームの仕上げとして、盤や石に影とグラデーションを加え、石が裏返る動きを実装する。さらに、ダークモードなどへの対応、登場アニメーション、対局の一時停止とプレイヤー切り替え、終局後の再戦、経過時間表示、説明文とファビコンの追加を行う。置けるマスの表示やCPUの手番など、前回までの機能を含む完成仕様も紹介し、全8節でコードを解説する。"
-    },
-    {
-      "id": "d946ba36c202e049b2508c9a176d9b765f37a009",
-      "sourceName": "Zenn Frontend Topic",
-      "sourceUrl": "https://zenn.dev/topics/frontend",
-      "sourceFeedUrl": "https://zenn.dev/topics/frontend/feed",
-      "title": "フロントエンドのアーキテクチャ続編",
-      "summary": "こんにちは！フロントエンドエンジニアの浅川です！ 以前、フロントエンドもアーキテクチャに向き合う！という記事で、社内向け管理画面の構成を features/{domain}/ 中心に整えてきた経緯を紹介しました。その最後に「まだ完成形ではなく、これからも変わっていく前提」と書いたのですが、実際に変わりました。 今回は、前回紹介した composables/・services/・models/ を廃止し、usecases/ にまとめ直した話です。 前回の時点で、features/{domain}/ の中は次のように分かれていました。 この分け方の基準はコードの種類です。Vue の状態を持つ...",
-      "url": "https://zenn.dev/luup_developers/articles/server-isamu-20261225",
-      "canonicalUrl": "https://zenn.dev/luup_developers/articles/server-isamu-20261225",
-      "publishedAt": "2026-12-28T02:22:39.000Z",
-      "hashTitle": "3a2ae23f0af090d419b25cb231bcf0f722ff5b4b",
-      "tags": [
-        "vue"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "フロントエンドのアーキテクチャ続編",
-      "summaryJa": "社内向け管理画面の構成を見直し、コードの種類ごとに分けていた composables・services・models を廃止し、ユーザーの操作単位でまとめる usecases を導入した。依存関係や他 feature への公開範囲を定め、ESLintで新たな違反を防ぎながら既存コードも移行。配置の判断が明確になり、AIや他職種のエンジニアも新しい構成に沿って実装しやすくなったという。"
-    },
-    {
-      "id": "f33c456a24e57e804c533516f5e5da06ebb90ee7",
-      "sourceName": "Google News Search JA (24h)",
-      "sourceUrl": "https://news.google.com/",
-      "sourceFeedUrl": "https://news.google.com/rss/search?q=(Anthropic%20OR%20OpenAI%20OR%20Google%20OR%20Apple%20OR%20claude%20OR%20codex%20OR%20gemini%20OR%20frontend%20OR%20html%20OR%20css%20OR%20typescript%20OR%20vue)&hl=ja&gl=JP&ceid=JP:ja",
-      "title": "「さらば、Claude」…アンソロピックの方針転換にAI研究者が猛反発、ボイコットの動きも（海外）（BUSINESS INSIDER JAPAN） - Yahoo!ニュース",
-      "summary": "「さらば、Claude」…アンソロピックの方針転換にAI研究者が猛反発、ボイコットの動きも（海外）（BUSINESS INSIDER JAPAN） &nbsp;&nbsp; Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/5ee4bd167067c09068b1cc1d57e26a38af9f8f6a",
-      "canonicalUrl": "https://news.yahoo.co.jp/articles/5ee4bd167067c09068b1cc1d57e26a38af9f8f6a",
-      "publishedAt": "2026-12-28T02:10:02.000Z",
-      "hashTitle": "77be6de5145ad94bdb45f3b66d7be71ff2adb9ca",
-      "tags": [
-        "claude"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "「さらば、Claude」…アンソロピックの方針転換にAI研究者が猛反発、ボイコットの動きも（海外）（BUSINESS INSIDER JAPAN） - Yahoo!ニュース",
-      "summaryJa": "アンソロピックは、ユーザーがClaudeの新モデルをAIの事前学習に使うことを制限し、社内の研究用モデルには同じ制限を設けないと発表した。同社は安全上の措置と説明する一方、オープンソースAI支持者らは研究能力の集中を招くと批判。研究者や利用者がサブスクリプションの解約をXに投稿し、ハギングフェイスのCEOも決定に反対した。"
     },
     {
       "id": "b44cc5a7effbc3c2becbf95a8bde898c47da345a",
@@ -1378,7 +1253,7 @@
       "tags": [
         "claude"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "「Claude 3D Builds」β版公開 自然言語で3D設計から動作検証まで：メカ設計ニュース - MONOist",
       "summaryJa": "Anthropicは12月21日、対話で3Dモデルを生成・編集できる「Claude 3D Builds」のβ版を公開した。CAD経験がなくても使え、自然言語や写真、スケッチ、CADファイルを基に設計し、シミュレーションによる動作確認や簡易的な強度評価を行える。有料プランの利用者が対象で、製作方法や組み立て手順の提示、3Dプリンタ用データなどの出力にも対応する。"
     },
@@ -1396,7 +1271,7 @@
       "tags": [
         "Google"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "今年のゲームプレイ動画を振り返る特別番組「【Google x Nintendo】YouTube Gaming Replay 2026」が本日プレミア公開。 - Nintendo",
       "summaryJa": "2026年を彩ったゲームプレイ動画を、5名のクリエイターと振り返る年末特別番組「YouTube Gaming Replay 2026」が、本日20時からYouTube Japan公式チャンネルでプレミア公開される。出演者は尾丸ポルカさん、TAMAchanさん、ドズルさん、P-Pさん、社築さん。年末年始の視聴を呼びかけている。"
     },
@@ -1414,7 +1289,7 @@
       "tags": [
         "Google"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Androidアプリ開発標準のJetpack Composeを学ぶ。状態管理（State）と再コンポーズ",
       "summaryJa": "Android画面作成の第一選択となったJetpack Composeを学ぶ連載の第2回。ボタンのタップで入力内容を表示するアプリを例に、Composeの基礎となる状態管理（State）と再コンポーズを解説します。"
     },
@@ -1433,7 +1308,7 @@
         "Google",
         "gemini"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
       "summaryJa": "Google DeepMindは、AIによる暗号解析能力の向上を受け、広く使われる暗号技術の安全性を低下させる目的での生成AI利用を、ポリシーで明確に禁止する方針を発表した。Geminiの最新モデル「Carbon」と「Neon」には専用の安全対策を導入し、暗号解読などへの利用を制限する一方、正当なセキュリティ研究や教育、耐量子暗号への移行支援は引き続き認める。対策の対象は限られたリクエストと見込むが、正当な依頼を誤って拒否する可能性もあるとして、精度向上を続ける。"
     },
@@ -1452,7 +1327,7 @@
         "Google",
         "gemini"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Google rolls out Gemini safeguards to curb cryptography risks - Reuters",
       "summaryJa": "Googleは、暗号技術に関するリスクを抑えるため、Geminiの安全対策を導入する。記事の説明文から確認できる内容は、この取り組みの概要に限られる。"
     },
@@ -1471,27 +1346,9 @@
         "gemini",
         "Google"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Dedicated cryptanalysis safeguards for Gemini",
       "summaryJa": "AIや量子計算機を用いた暗号解析の進展を受け、広く使われる暗号の安全性を低下させる目的でのモデル利用を禁止する方針を明確化し、最新のGeminiモデルに防止策を導入し始めた。防御目的のソフトウェア保護や耐量子暗号への移行、暗号の教育・研究、数学的証明の支援は引き続き可能で、誤検知による不要な拒否を減らすため対策を改善している。"
-    },
-    {
-      "id": "aa4ccba441e5639393820505d12d42057419d333",
-      "sourceName": "Zenn Frontend Topic",
-      "sourceUrl": "https://zenn.dev/topics/frontend",
-      "sourceFeedUrl": "https://zenn.dev/topics/frontend/feed",
-      "title": "WordPressがインラインJSを破壊する5つの地雷とNode.js機械ゲート対策",
-      "summary": "WordPress（GutenbergのカスタムHTMLブロックやLP投稿タイプ）を使って、ブラウザ完結型の計算ツールや業務チェッカーを70本以上運用していると、ローカルHTMLでは100%動いたのに、WordPressへ投稿した瞬間にだけ無言でJSが死ぬ という現象に何度も遭遇します。 原因のほとんどは WordPress コアのコンテンツフィルタ群（wptexturize・wpautop・wp_encode_emoji）と、目次プラグインの自動挿入です。しかも厄介なことに、REST API の context=edit（保存された生HTML）だけを見ていても気づけず、実際に描画された...",
-      "url": "https://zenn.dev/pocke123/articles/6eb896443ba1b7",
-      "canonicalUrl": "https://zenn.dev/pocke123/articles/6eb896443ba1b7",
-      "publishedAt": "2026-12-27T11:00:06.000Z",
-      "hashTitle": "ae08fff6630cbfe406549e586acab1cd3e5c5c32",
-      "tags": [
-        "html"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "WordPressがインラインJSを破壊する5つの地雷とNode.js機械ゲート対策",
-      "summaryJa": "WordPressでは、wptexturizeや絵文字変換、wpautop、目次プラグインなどにより、インラインJSやHTML属性が保存時に気づかれないまま壊れることがある。記事は、WindowsパスのエスケープやCSS Gridの表示崩れも含む問題を挙げ、REST APIから生HTMLと描画後のHTMLを取得し、Node.jsで構文や実体参照を検査して公開前にブロックする方法を紹介する。"
     },
     {
       "id": "af08707d0aa64725eab621297ac3534cc4fdef18",
@@ -1507,27 +1364,9 @@
       "tags": [
         "Anthropic"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Anthropic、AIのAI開発を監督するため14日間の待機期間を設ける試験運用を実施",
       "summaryJa": "Anthropicが、AIによるAI開発を監督するため、14日間の待機期間を設ける試験運用を実施する。記事タイトルから確認できる内容は、この取り組みの目的と待機期間、試験運用であることに限られる。"
-    },
-    {
-      "id": "217c79243a8b9b00f9af476cbeeb8bcde5470200",
-      "sourceName": "Qiita Popular Items",
-      "sourceUrl": "https://qiita.com/popular-items",
-      "sourceFeedUrl": "https://qiita.com/popular-items/feed",
-      "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
-      "summary": "週末の2日間、Claude Code やコーディングエージェントと並走して、数年前なら3ヶ月はかかったはずのアプリを作り上げた。UIは整っているし、テストも通る。巷で揶揄されるような使い捨ての生成物（AIスロップ）ではない。 公開ボタンを押す。Xに #個人開発 を付けてデモ...",
-      "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "canonicalUrl": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1",
-      "publishedAt": "2026-12-27T01:25:29.000Z",
-      "hashTitle": "f34056434e41a48dcee6e9c4de09eea2cb3e8189",
-      "tags": [
-        "claude"
-      ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
-      "titleJa": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
-      "summaryJa": "AIで高品質なアプリを短期間に作れるようになった一方、個人開発者が増え、技術系の初期利用者も自作に回ったことで、口コミや選別の仕組みが弱まり、公開しても使われにくくなっている。自分専用の課題を解く開発と、一般ユーザーに選ばれる製品開発は別物であり、後者には保守や信頼、配布戦略など、コード以外の差別化が必要だと記事は論じる。"
     },
     {
       "id": "7452ec7450737babd7b3cdf2af6ca7c5fc58608d",
@@ -1545,7 +1384,7 @@
         "OpenAI",
         "claude"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "Auto Routing is now available on AI Gateway",
       "summaryJa": "AI GatewayでAuto Routingのパブリックベータが始まり、依頼の難易度を4段階で評価し、対応可能なモデルを能力とキャッシュ調整後の価格で順位付けして選びます。自動キャッシュとセッション維持により会話中のキャッシュを保ち、期限切れ後は再評価します。利用者は自然文でモデルを変更でき、選択結果は応答メタデータやログで確認できます。ルーティング追加料金はなく、利用モデルと判断モデルの通常料金がかかります。"
     },
@@ -1564,7 +1403,7 @@
         "Anthropic",
         "claude"
       ],
-      "scoredAt": "2026-12-30T06:02:50.730Z",
+      "scoredAt": "2026-12-30T14:07:53.789Z",
       "titleJa": "AnthropicがClaudeの「憲法」を改訂、AIエージェントとの協働指針を追加",
       "summaryJa": "Anthropicは、Claudeの「憲法」を改訂し、AIエージェントとの協働に関する指針を追加した。改訂の具体的な内容は示されていない。"
     }
